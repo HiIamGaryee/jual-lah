@@ -113,7 +113,7 @@ export default function ProfitSimulatorPage(): JSX.Element {
         description={t('profit.simulator.description')}
       />
 
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-[3fr_2fr]">
+      <div className="grid min-w-0 grid-cols-1 gap-5 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
         <div className="flex flex-col gap-4">
           <Card variant="cream-light" padding="lg">
             <CardContent className="gap-4">

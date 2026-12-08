@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026.12.1",
+  "templates": [
+    {
+      "templateId": "T01",
+      "localizedName": { "ms": "Combo Padu", "en": "Bold Combo", "zh": "醒目套餐" },
+      "localizedDescription": { "ms": "Latar oren, tajuk besar bertingkat dan harga combo yang menonjol.", "en": "Orange background, large stacked headlines and a prominent combo price.", "zh": "橙色背景、大号叠排标题与醒目的套餐价格。" },
+      "supportedPromotionIds": ["P01", "P05", "P12", "P13", "P23"],
+      "defaultPalette": { "background": "#EC6541", "text": "#131313", "accent": "#00283D", "pricePanel": "#F7F2ED" },
+      "supportedFormats": ["ig_square", "ig_portrait", "ig_story", "wa_status", "landscape", "a4_portrait"],
+      "supportedTextFields": ["businessName", "headline", "description", "productNames", "price", "originalPrice", "savings", "dates", "conditions", "cta", "contact"],
+      "photoSlotCount": 1,
+      "decorativeVariant": "circles",
+      "previewVariant": "orange",
+      "enabled": true
+    },
+    {
+      "templateId": "T02",
+      "localizedName": { "ms": "Harga Besar", "en": "Big Price", "zh": "超大价格" },
+      "localizedDescription": { "ms": "Latar biru gelap dengan harga dan kuantiti bersaiz besar.", "en": "Navy background with oversized price and quantity typography.", "zh": "深蓝背景，配超大价格与数量字体。" },
+      "supportedPromotionIds": ["P06", "P26", "P28", "P02", "P03"],
+      "defaultPalette": { "background": "#00283D", "text": "#F7F2ED", "accent": "#EC6541", "pricePanel": "#EC6541" },
+      "supportedFormats": ["ig_square", "ig_portrait", "ig_story", "wa_status", "landscape", "a4_portrait"],
+      "supportedTextFields": ["businessName", "headline", "description", "productNames", "price", "originalPrice", "savings", "dates", "conditions", "cta", "contact"],
+      "photoSlotCount": 0,
+      "decorativeVariant": "bigPrice",
+      "previewVariant": "navy",
+      "enabled": true
+    },
+    {
+      "templateId": "T03",
+      "localizedName": { "ms": "Edisi Hadiah", "en": "Gift Edition", "zh": "赠品特辑" },
+      "localizedDescription": { "ms": "Latar krim cerah, ilustrasi hadiah dan syarat pembelian yang jelas.", "en": "Light cream background, gift illustration and clear qualifying conditions.", "zh": "浅奶油色背景、礼物插图与清晰的购买条件。" },
+      "supportedPromotionIds": ["P07", "P21", "P02", "P03"],
+      "defaultPalette": { "background": "#F7F2ED", "text": "#131313", "accent": "#F9815E", "pricePanel": "#00283D" },
+      "supportedFormats": ["ig_square", "ig_portrait", "ig_story", "wa_status", "landscape", "a4_portrait"],
+      "supportedTextFields": ["businessName", "headline", "description", "productNames", "price", "originalPrice", "savings", "dates", "conditions", "cta", "contact"],
+      "photoSlotCount": 1,
+      "decorativeVariant": "gift",
+      "previewVariant": "cream-light",
+      "enabled": true
+    },
+    {
+      "templateId": "T04",
+      "localizedName": { "ms": "Jualan Kilat", "en": "Flash Sale", "zh": "限时闪购" },
+      "localizedDescription": { "ms": "Latar hitam, ilustrasi kilat oren dan tempoh kempen sebenar.", "en": "Black background, orange lightning illustration and the real campaign period.", "zh": "黑色背景、橙色闪电插图与真实活动日期。" },
+      "supportedPromotionIds": ["P08", "P09", "P10", "P11", "P24"],
+      "defaultPalette": { "background": "#131313", "text": "#F7F2ED", "accent": "#EC6541", "pricePanel": "#EC6541" },
+      "supportedFormats": ["ig_square", "ig_portrait", "ig_story", "wa_status", "landscape", "a4_portrait"],
+      "supportedTextFields": ["businessName", "headline", "description", "productNames", "price", "originalPrice", "savings", "dates", "conditions", "cta", "contact"],
+      "photoSlotCount": 1,
+      "decorativeVariant": "lightning",
+      "previewVariant": "black",
+      "enabled": true
+    },
+    {
+      "templateId": "T05",
+      "localizedName": { "ms": "Pilih & Padan", "en": "Mix & Match", "zh": "自由搭配" },
+      "localizedDescription": { "ms": "Latar krim dengan grid foto produk 2×2 dan penerangan pilihan.", "en": "Cream background with a two-by-two product photo grid and a simple selection explanation.", "zh": "奶油色背景，2×2 产品照片网格与简单选择说明。" },
+      "supportedPromotionIds": ["P04", "P29", "P19"],
+      "defaultPalette": { "background": "#E4D8CF", "text": "#131313", "accent": "#EC6541", "pricePanel": "#00283D" },
+      "supportedFormats": ["ig_square", "ig_portrait", "ig_story", "wa_status", "landscape", "a4_portrait"],
+      "supportedTextFields": ["businessName", "headline", "description", "productNames", "price", "originalPrice", "savings", "dates", "conditions", "cta", "contact"],
+      "photoSlotCount": 4,
+      "decorativeVariant": "grid",
+      "previewVariant": "cream",
+      "enabled": true
+    },
+    {
+      "templateId": "T06",
+      "localizedName": { "ms": "Kelab Setia", "en": "Loyalty Club", "zh": "会员回馈" },
+      "localizedDescription": { "ms": "Latar koral dengan elemen cop ganjaran dan syarat tebusan yang jelas.", "en": "Coral background with reward stamp elements and clear redemption conditions.", "zh": "珊瑚色背景，配奖励印章元素与清晰的兑换条件。" },
+      "supportedPromotionIds": ["P15", "P16", "P17", "P18", "P14"],
+      "defaultPalette": { "background": "#F9815E", "text": "#131313", "accent": "#00283D", "pricePanel": "#F7F2ED" },
+      "supportedFormats": ["ig_square", "ig_portrait", "ig_story", "wa_status", "landscape", "a4_portrait"],
+      "supportedTextFields": ["businessName", "headline", "description", "productNames", "price", "originalPrice", "savings", "dates", "conditions", "cta", "contact"],
+      "photoSlotCount": 0,
+      "decorativeVariant": "stamps",
+      "previewVariant": "coral",
+      "enabled": true
+    },
+    {
+      "templateId": "T07",
+      "localizedName": { "ms": "Premium Minimal", "en": "Minimal Premium", "zh": "简约高级" },
+      "localizedDescription": { "ms": "Latar krim cerah, tipografi editorial dan ruang foto premium.", "en": "Light cream background, editorial typography and a premium photo area.", "zh": "浅奶油色背景、杂志风排版与高级产品照片区。" },
+      "supportedPromotionIds": ["P22", "P30", "P27", "P20"],
+      "defaultPalette": { "background": "#F7F2ED", "text": "#00283D", "accent": "#131313", "pricePanel": "#E4D8CF" },
+      "supportedFormats": ["ig_square", "ig_portrait", "ig_story", "wa_status", "landscape", "a4_portrait"],
+      "supportedTextFields": ["businessName", "headline", "description", "productNames", "price", "originalPrice", "savings", "dates", "conditions", "cta", "contact"],
+      "photoSlotCount": 1,
+      "decorativeVariant": "minimal",
+      "previewVariant": "cream-light",
+      "enabled": true
+    },
+    {
+      "templateId": "T08",
+      "localizedName": { "ms": "Peniaga Tersuai", "en": "Custom Merchant", "zh": "商家自定义" },
+      "localizedDescription": { "ms": "Susun atur oren, biru gelap dan krim yang fleksibel dengan ruang foto besar.", "en": "Flexible orange, navy and cream layout with a large product photo area.", "zh": "灵活的橙、深蓝与奶油色布局，配大幅产品照片区。" },
+      "supportedPromotionIds": ["P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P09", "P10", "P11", "P12", "P13", "P14", "P15", "P16", "P17", "P18", "P19", "P20", "P21", "P22", "P23", "P24", "P25", "P26", "P27", "P28", "P29", "P30"],
+      "defaultPalette": { "background": "#00283D", "text": "#F7F2ED", "accent": "#EC6541", "pricePanel": "#E4D8CF" },
+      "supportedFormats": ["ig_square", "ig_portrait", "ig_story", "wa_status", "landscape", "a4_portrait"],
+      "supportedTextFields": ["businessName", "headline", "description", "productNames", "price", "originalPrice", "savings", "dates", "conditions", "cta", "contact"],
+      "photoSlotCount": 1,
+      "decorativeVariant": "blocks",
+      "previewVariant": "navy",
+      "enabled": true
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { productsService } from '../services/products.service';
-import { subscribeProducts } from '../repositories/local-products.repository';
+import { localProductsRepository, subscribeProducts } from '../repositories/local-products.repository';
 import type {
   Product, ProductQueryParams, ProductSummary, ProductListResult,
 } from '../types/product.types';
@@ -127,4 +127,15 @@ export function useProductSummary() {
   }, [fetchSummary]);
 
   return { summary, status, error, refresh: fetchSummary };
+}
+
+function readProducts(): { products: Product[]; error: boolean } {
+  try { return { products: localProductsRepository.readAll(), error: false }; } catch { return { products: [], error: true }; }
+}
+
+/** All local products (archived included) for freshness checks; refreshes on product changes. */
+export function useAllProducts(): { products: Product[]; error: boolean } {
+  const [state, setState] = useState(readProducts);
+  useEffect(() => subscribeProducts(() => setState(readProducts())), []);
+  return state;
 }

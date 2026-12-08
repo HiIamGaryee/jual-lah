@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useSearchParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { BUSINESS_CATEGORY_IDS, SALES_GOAL_IDS, type BusinessCategoryId, type SalesGoalId } from '@jual-lah/shared';
@@ -10,13 +10,15 @@ import type { Product } from '@/features/products/types/product.types';
 import { builderDraftStore } from '@/features/builder/hooks/useBuilderDraftStore';
 import { recommendationService } from '../services/recommendation.service';
 import { PromptPreview } from './PromptPreview';
-import { AIRecommendationPanel } from './AIRecommendationPanel';
+import { AIRecommendationPanel, type AcceptedCopy } from './AIRecommendationPanel';
+import { builderOrigin } from '@/features/saved-promotions/saved-promotions.service';
 import { fetchPromotionLibrary } from '@/features/promotions/services/promotion-knowledge.service';
 import { parseMoneySen, formatMoney } from '@/utils/money';
 import { PageHeader } from '@/components/navigation/headers';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
+import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from '@/components/ui/select';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogFooter } from '@/components/ui/dialog';
 
 const goalLabels = ['goalSellMore','goalAov','goalAttract','goalClearStock','goalProfit','goalRepeat'] as const;
@@ -32,6 +34,7 @@ function parseBps(value: string): number | null {
 export default function RecommendationsPage(): JSX.Element {
   const { t } = useTranslation('common');
   const navigate = useNavigate();
+  const acceptedCopy = useRef<AcceptedCopy | null>(null);
   const [params] = useSearchParams();
   const workspace = useWorkspaceStore((state) => state.workspace);
   const locale = useUiStore((state) => state.locale);
@@ -94,10 +97,13 @@ export default function RecommendationsPage(): JSX.Element {
     try {
       if (!result) throw new Error('RECOMMENDATION_OUTDATED');
       await recommendationService.transferToBuilder(candidate, mode, result.merchantContext);
+      const copy = acceptedCopy.current;
+      builderOrigin.set({ savedPromotionId: null, source: copy ? 'ai_assisted' : 'rule_based', marketingCopy: copy?.marketingCopy ?? null, productIds: candidate.productIds, psychologyIds: copy?.psychologyIds ?? [], referenceIds: copy?.referenceIds ?? [] });
       setIncoming(null); navigate('/app/builder');
     } catch { setIncoming(null); setError(t('recommendations.transferError')); }
   };
-  const chooseCandidate = (candidate: RecommendationCandidate) => {
+  const chooseCandidate = (candidate: RecommendationCandidate, copy: AcceptedCopy | null = null) => {
+    acceptedCopy.current = copy;
     if (builderDraftStore.get().blocks.length) setIncoming(candidate);
     else void transfer(candidate, 'replace');
   };
@@ -106,15 +112,11 @@ export default function RecommendationsPage(): JSX.Element {
 
   return <div className="flex flex-col gap-5 pb-8">
     <PageHeader title={t('recommendations.title')} description={t('recommendations.description')} />
-    <div className="grid gap-5 xl:grid-cols-[minmax(290px,400px)_1fr]">
+    <div className="grid min-w-0 gap-5 xl:grid-cols-[minmax(0,400px)_minmax(0,1fr)]">
       <Card variant="cream-light" padding="lg" className="h-fit gap-4">
         <h2 className="text-section-heading">{t('recommendations.contextTitle')}</h2>
-        <label className="flex flex-col gap-1.5 text-small-text font-semibold">{t('recommendations.businessType')}
-          <select className="min-h-11 rounded-[var(--radius-input)] border border-input bg-card px-3" value={businessType ?? ''} onChange={(event) => { setBusinessType((event.target.value || null) as BusinessCategoryId | null); invalidate(); }}><option value="">{t('recommendations.unknown')}</option>{BUSINESS_CATEGORY_IDS.map((id) => <option key={id} value={id}>{t(`categories.${id}`)}</option>)}</select>
-        </label>
-        <label className="flex flex-col gap-1.5 text-small-text font-semibold">{t('recommendations.salesGoal')}
-          <select className="min-h-11 rounded-[var(--radius-input)] border border-input bg-card px-3" value={goal} onChange={(event) => { setGoal(event.target.value as SalesGoalId); invalidate(); }}><option value="">{t('recommendations.chooseGoal')}</option>{SALES_GOAL_IDS.map((id, index) => <option key={id} value={id}>{t(`promotions.goals.${goalLabels[index]}`)}</option>)}</select>
-        </label>
+        <div className="flex flex-col gap-2 text-small-text font-semibold"><span id="recommendation-business-label">{t('recommendations.businessType')}</span><Select value={businessType ?? 'unknown'} onValueChange={(value) => { setBusinessType(value === 'unknown' ? null : value as BusinessCategoryId); invalidate(); }}><SelectTrigger aria-labelledby="recommendation-business-label"><SelectValue /></SelectTrigger><SelectContent side="bottom" sideOffset={8} collisionPadding={8}><SelectItem value="unknown">{t('recommendations.unknown')}</SelectItem>{BUSINESS_CATEGORY_IDS.map((id) => <SelectItem key={id} value={id}>{t(`categories.${id}`)}</SelectItem>)}</SelectContent></Select></div>
+        <div className="flex flex-col gap-2 text-small-text font-semibold"><span id="recommendation-goal-label">{t('recommendations.salesGoal')}</span><Select value={goal || 'choose'} onValueChange={(value) => { setGoal(value === 'choose' ? '' : value as SalesGoalId); invalidate(); }}><SelectTrigger aria-labelledby="recommendation-goal-label"><SelectValue /></SelectTrigger><SelectContent side="bottom" sideOffset={8} collisionPadding={8}><SelectItem value="choose">{t('recommendations.chooseGoal')}</SelectItem>{SALES_GOAL_IDS.map((id, index) => <SelectItem key={id} value={id}>{t(`promotions.goals.${goalLabels[index]}`)}</SelectItem>)}</SelectContent></Select></div>
         <fieldset className="flex flex-col gap-2"><legend className="mb-2 text-small-text font-semibold">{t('recommendations.products')}</legend>
           {productError ? <p role="alert" className="text-small-text text-feedback-error">{t('recommendations.productError')}</p> : products.length === 0 ? <p className="text-small-text">{t('recommendations.noProducts')} <Link className="text-accent underline" to="/app/products">{t('recommendations.addProduct')}</Link></p> : products.map((product) => <label key={product.id} className="flex min-h-11 items-center gap-3 rounded-[var(--radius-card-sm)] bg-card px-3 text-small-text"><input type="checkbox" checked={selectedIds.includes(product.id)} onChange={() => select(product.id)} className="size-4 accent-brand-primary" /><span className="min-w-0 flex-1 truncate">{product.name}</span><span className="text-caption">{formatMoney(product.sellingPriceSen)}</span></label>)}
         </fieldset>
@@ -136,7 +138,7 @@ export default function RecommendationsPage(): JSX.Element {
           {result.candidates.length === 0 && <Card variant="cream-light" padding="lg"><h2 className="text-card-heading">{t('recommendations.emptyTitle')}</h2><p className="text-small-text">{t('recommendations.emptyHint')}</p></Card>}
           {result.candidates.map((candidate) => <Card key={candidate.id} variant="cream-light" padding="lg" className="gap-3">
             <div><p className="text-caption font-bold uppercase text-accent">{candidate.classification === 'recommended_candidate' ? t('recommendations.recommended') : t('recommendations.alternative')}</p><h2 className="text-card-heading">{name(candidate)}</h2><p className="text-small-text text-muted-foreground">{candidate.productIds.map((id) => products.find((product) => product.id === id)?.name ?? id).join(' + ')}</p></div>
-            <div className="grid gap-2 rounded-[var(--radius-card-sm)] bg-brand-navy p-4 text-brand-cream sm:grid-cols-2 lg:grid-cols-4"><div><p className="text-caption">{t('recommendations.revenue')}</p><strong>{candidate.financialResult?.revenueSen == null ? '—' : formatMoney(candidate.financialResult.revenueSen)}</strong></div><div><p className="text-caption">{t('recommendations.contribution')}</p><strong>{candidate.financialResult?.contributionSen == null ? '—' : formatMoney(candidate.financialResult.contributionSen)}</strong></div><div><p className="text-caption">{t('recommendations.margin')}</p><strong>{candidate.financialResult?.contributionMarginBps == null ? '—' : `${(candidate.financialResult.contributionMarginBps / 100).toFixed(2)}%`}</strong></div><div><p className="text-caption">{t('recommendations.savings')}</p><strong>{candidate.financialResult?.customerSavingsSen == null ? '—' : formatMoney(candidate.financialResult.customerSavingsSen)}</strong></div></div>
+            <div className="grid min-w-0 gap-2 rounded-[var(--radius-card-sm)] bg-brand-navy p-4 text-brand-cream sm:grid-cols-2 2xl:grid-cols-4"><div><p className="text-caption">{t('recommendations.revenue')}</p><strong>{candidate.financialResult?.revenueSen == null ? '—' : formatMoney(candidate.financialResult.revenueSen)}</strong></div><div><p className="text-caption">{t('recommendations.contribution')}</p><strong>{candidate.financialResult?.contributionSen == null ? '—' : formatMoney(candidate.financialResult.contributionSen)}</strong></div><div><p className="text-caption">{t('recommendations.margin')}</p><strong>{candidate.financialResult?.contributionMarginBps == null ? '—' : `${(candidate.financialResult.contributionMarginBps / 100).toFixed(2)}%`}</strong></div><div><p className="text-caption">{t('recommendations.savings')}</p><strong>{candidate.financialResult?.customerSavingsSen == null ? '—' : formatMoney(candidate.financialResult.customerSavingsSen)}</strong></div></div>
             <p className="text-small-text">{t('recommendations.score', { score: candidate.score?.score ?? 0, coverage: candidate.score?.coverage ?? 0 })}</p>
             {candidate.assumptions.map((assumption) => <p key={assumption} className="text-caption text-muted-foreground">{explain(assumption)}</p>)}
             {candidate.warnings.map((warning) => <p key={warning} role="status" className="text-caption text-feedback-warning">{explain(warning.toLowerCase())}</p>)}
@@ -147,7 +149,7 @@ export default function RecommendationsPage(): JSX.Element {
         </>}
       </div>
     </div>
-    {result && <AIRecommendationPanel result={result} onUse={chooseCandidate} />}
+    {result && <AIRecommendationPanel result={result} onUse={(candidate, copy) => chooseCandidate(candidate, copy)} />}
     {result && <details className="rounded-[var(--radius-card)] bg-brand-navy text-brand-cream"><summary className="min-h-11 cursor-pointer px-5 py-4 text-small-heading">{t('promptPreview.title')}</summary><div className="px-2 pb-2"><PromptPreview result={result} /></div></details>}
     <Dialog open={incoming !== null} onOpenChange={(open) => { if (!open) setIncoming(null); }}><DialogContent><DialogHeader><DialogTitle>{t('recommendations.draftChoiceTitle')}</DialogTitle><DialogDescription>{t('recommendations.draftChoiceHint')}</DialogDescription></DialogHeader><DialogFooter><Button variant="outline" onClick={() => setIncoming(null)}>{t('common.cancel')}</Button><Button variant="outline" onClick={() => { if (incoming) void transfer(incoming, 'add'); }}>{t('recommendations.addToDraft')}</Button><Button onClick={() => { if (incoming) void transfer(incoming, 'replace'); }}>{t('recommendations.replaceDraft')}</Button></DialogFooter></DialogContent></Dialog>
   </div>;

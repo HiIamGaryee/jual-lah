@@ -9,6 +9,7 @@ import {
 import { useWorkspaceStore } from '@/stores/workspace.store';
 import { fetchPromotionLibrary } from '@/features/promotions/services/promotion-knowledge.service';
 import { useProducts, useProductSummary } from '@/features/products/hooks/useProducts';
+import { useSavedPromotions } from '@/features/saved-promotions/saved-promotions.repository';
 import { formatMoney } from '@/utils/money';
 import { useUiStore } from '@/stores/ui.store';
 import { PageHeader, SectionHeader } from '@/components/navigation/headers';
@@ -43,15 +44,15 @@ const SALES_OBJECTIVES: Array<{
 const VALID_GOALS = new Set(SALES_OBJECTIVES.map((o) => o.goalId));
 
 /**
- * Member homepage: practical-first dashboard. All metrics are truthful —
- * product/saved-promotion modules are pending (Steps 06/13), shown as
- * explicit unavailable states, never as fake zeros.
+ * Member homepage: practical-first dashboard. All metrics come from real
+ * local records; unreadable storage is shown as an error, never a fake zero.
  */
 export default function MemberHomePage(): JSX.Element {
   const { t } = useTranslation('common');
   const user = useWorkspaceStore((state) => state.workspace);
   const locale = useUiStore((state) => state.locale);
   const productSummary = useProductSummary();
+  const saved = useSavedPromotions();
   const navigate = useNavigate();
   const [helpDismissed, setHelpDismissed] = useState(() => {
     try { return localStorage.getItem(HELP_DISMISSED_KEY) === 'true'; } catch { return false; }
@@ -86,7 +87,7 @@ export default function MemberHomePage(): JSX.Element {
   }, []);
 
   return (
-    <div className="flex flex-col gap-6 pb-4 pt-2 md:pt-0">
+    <div className="flex w-full min-w-0 flex-col gap-6 pb-4 pt-2 md:pt-0">
       <PageHeader
         title={t('member.home.greeting', { name: firstName })}
         description={
@@ -97,17 +98,17 @@ export default function MemberHomePage(): JSX.Element {
       />
 
       {/* Hero + summary cards */}
-      <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
+      <div className="grid min-w-0 grid-cols-1 gap-4 xl:grid-cols-[minmax(0,1.85fr)_minmax(0,1fr)]">
         <motion.section
           variants={slideUp}
           initial="hidden"
           animate="visible"
-          className="relative overflow-hidden rounded-[var(--radius-hero)] bg-brand-primary text-brand-black lg:col-span-7"
+          className="relative min-h-[220px] min-w-0 overflow-hidden rounded-[var(--radius-hero)] bg-brand-primary text-brand-black md:min-h-[240px] xl:min-h-[280px]"
         >
           <PatternConcentricCircles className="opacity-70" color="rgba(19,19,19,0.12)" />
           <PatternStars className="opacity-40" color="rgba(247,242,237,0.5)" />
-          <div className="relative z-10 flex flex-col gap-4 p-6 sm:p-8 lg:flex-row lg:items-center">
-            <div className="flex flex-1 flex-col gap-3">
+          <div className="relative z-10 flex min-w-0 flex-col gap-4 p-6 sm:p-8 xl:flex-row xl:items-center">
+            <div className="flex min-w-0 flex-1 flex-col gap-3">
               <span className="text-caption font-bold uppercase tracking-widest opacity-70">
                 {t('member.home.heroEyebrow')}
               </span>
@@ -122,7 +123,7 @@ export default function MemberHomePage(): JSX.Element {
                 </Button>
               </div>
             </div>
-            <div className="relative mx-auto hidden h-40 w-40 shrink-0 lg:block">
+            <div className="relative mx-auto hidden h-40 w-40 shrink-0 xl:block">
               <IllustrationPriceTag className="h-32 w-32" aria-hidden />
               <IllustrationSparkle className="absolute -right-2 -top-2 h-12 w-12" aria-hidden />
               <IllustrationCoins className="absolute -bottom-2 -left-3 h-14 w-14" aria-hidden />
@@ -131,10 +132,10 @@ export default function MemberHomePage(): JSX.Element {
         </motion.section>
 
         {/* Summary cards — truthful module status */}
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
-          <Card variant="cream-light" className="justify-between" padding="md">
-            <div className="flex items-center justify-between">
-              <span className="text-small-heading">{t('member.summary.products')}</span>
+        <div className="grid min-w-0 grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-1">
+          <Card variant="cream-light" className="w-full justify-between gap-3" padding="md">
+            <div className="flex min-w-0 items-center justify-between gap-2">
+              <span className="min-w-0 break-words text-small-heading">{t('member.summary.products')}</span>
               <IconContainer variant="cream" size="sm"><Plus aria-hidden /></IconContainer>
             </div>
             {productSummary.status === 'loading' && <p className="text-financial text-brand-cream" aria-label={t('common.loading')}>···</p>}
@@ -145,15 +146,14 @@ export default function MemberHomePage(): JSX.Element {
             </Button>
           </Card>
 
-          <Card variant="navy" className="justify-between" padding="md">
-            <div className="flex items-center justify-between">
-              <span className="text-small-heading">{t('member.summary.saved')}</span>
+          <Card variant="navy" className="w-full justify-between gap-3" padding="md">
+            <div className="flex min-w-0 items-center justify-between gap-2">
+              <span className="min-w-0 break-words text-small-heading">{t('member.summary.saved')}</span>
               <IconContainer variant="black" size="sm"><IllustrationSparkle className="h-4 w-4" /></IconContainer>
             </div>
-            {/* Saved promotions ship in Step 13 — unavailable, not zero. */}
-            <p className="text-caption text-brand-cream/70" role="status">
-              {t('member.summary.modulePending')}
-            </p>
+            {saved.status === 'error'
+              ? <p className="text-small-text font-semibold text-brand-secondary" role="status">{t(`saved.errors.${saved.code}`)}</p>
+              : <p className="text-financial tabular-nums" data-testid="saved-count">{saved.items.filter((item) => item.status !== 'archived').length}</p>}
             <Button asChild variant="navy" size="sm" className="self-start">
               <Link to="/app/saved">{t('member.summary.viewSaved')}</Link>
             </Button>
@@ -162,9 +162,9 @@ export default function MemberHomePage(): JSX.Element {
       </div>
 
       {/* Sales objectives */}
-      <section className="flex flex-col gap-3">
+      <section className="flex min-w-0 flex-col gap-3">
         <SectionHeader title={t('member.objectives.title')} as="h2" />
-        <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <div className="grid min-w-0 grid-cols-1 gap-3 min-[360px]:grid-cols-2 xl:grid-cols-4">
           {SALES_OBJECTIVES.map((objective) => {
             const Icon = objective.icon;
             return (
@@ -178,15 +178,15 @@ export default function MemberHomePage(): JSX.Element {
                 }
                 aria-label={t(`member.objectives.${objective.titleKey}`)}
               >
-                <div className="flex items-center gap-3">
+                <div className="flex min-w-0 items-center gap-3">
                   <IconContainer variant={objective.variant === 'coral' ? 'cream' : 'orange'} size="md">
                     <Icon aria-hidden />
                   </IconContainer>
                   <div className="flex min-w-0 flex-col">
-                    <span className="truncate text-small-heading">
+                    <span className="break-words text-small-heading">
                       {t(`member.objectives.${objective.titleKey}`)}
                     </span>
-                    <span className="truncate text-caption opacity-75">
+                    <span className="break-words text-caption opacity-75">
                       {t(`member.objectives.${objective.descKey}`)}
                     </span>
                   </div>
@@ -200,7 +200,7 @@ export default function MemberHomePage(): JSX.Element {
       </section>
 
       {/* Promotion ideas preview */}
-      <section className="flex flex-col gap-3">
+      <section className="flex min-w-0 flex-col gap-3">
         <SectionHeader
           title={t('member.ideasPreview.title')}
           action={
@@ -243,11 +243,7 @@ export default function MemberHomePage(): JSX.Element {
       {/* Saved promotions preview — pending state */}
       <section className="flex flex-col gap-3">
         <SectionHeader title={t('member.savedPreview.title')} as="h2" />
-        <Card variant="cream-light" padding="md">
-          <p className="text-small-text text-muted-foreground" role="status">
-            {t('member.savedPreview.pendingDesc')}
-          </p>
-        </Card>
+        <SavedPreview />
       </section>
 
       {/* Dismissible help card */}
@@ -303,3 +299,18 @@ function ProductPreview(): JSX.Element {
 }
 
 export { VALID_GOALS };
+
+/** Most recently updated non-archived saved promotions, or a truthful empty state. */
+function SavedPreview(): JSX.Element {
+  const { t } = useTranslation('common');
+  const saved = useSavedPromotions();
+  if (saved.status === 'error') return <p role="status" className="text-small-text text-feedback-error">{t(`saved.errors.${saved.code}`)}</p>;
+  const recent = saved.items.filter((item) => item.status !== 'archived').sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)).slice(0, 4);
+  if (!recent.length) return <Card variant="cream-light" padding="md"><p className="text-small-text text-muted-foreground" role="status">{t('member.savedPreview.emptyDesc')}</p></Card>;
+  return <div className="grid min-w-0 grid-cols-1 gap-2 sm:grid-cols-2">
+    {recent.map((item) => <Link key={item.id} to={`/app/poster?promotionId=${item.id}`} className="flex min-w-0 flex-col gap-1 rounded-[var(--radius-card-sm)] bg-card p-3 transition-colors hover:bg-brand-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+      <span className="truncate text-small-text font-bold">{item.campaignName}</span>
+      <span className="text-caption text-muted-foreground">{t(`saved.status.${item.status}`)} · {new Date(item.updatedAt).toLocaleDateString()}</span>
+    </Link>)}
+  </div>;
+}

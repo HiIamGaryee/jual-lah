@@ -72,6 +72,14 @@ describe('OnboardingPage', () => {
     expect(screen.getByLabelText('Nama Bisnes')).toBeInTheDocument();
     // 10 selectable category cards
     expect(screen.getAllByRole('button', { pressed: false }).length).toBeGreaterThanOrEqual(10);
+    expect(screen.getByRole('combobox', { name: 'Matlamat jualan utama' })).toBeInTheDocument();
+    expect(document.querySelector('select')).toBeNull();
+    const food = screen.getByRole('button', { name: 'Makanan' });
+    expect(food).toHaveClass('h-[108px]', 'min-w-0', 'border-[1.5px]');
+    expect(food.parentElement).toHaveClass('grid-cols-2', 'min-[360px]:grid-cols-3', 'gap-3');
+    for (const icon of ['utensils', 'cup-soda', 'cake-slice', 'shirt', 'gem', 'shopping-basket', 'sparkles', 'scissors', 'briefcase-business', 'store']) {
+      expect(document.querySelector(`.lucide-${icon}`)).toBeInTheDocument();
+    }
     cleanup();
   });
 
@@ -106,6 +114,16 @@ describe('OnboardingPage', () => {
     expect(food).toHaveAttribute('aria-pressed', 'true');
     fireEvent.click(food);
     expect(food).toHaveAttribute('aria-pressed', 'false');
+    cleanup();
+  });
+
+  it('keeps all six goals in the Radix menu and saves the selected identifier', async () => {
+    render(<MemoryRouter><OnboardingPage /></MemoryRouter>);
+    fireEvent.click(screen.getByRole('combobox', { name: 'Matlamat jualan utama' }));
+    expect(await screen.findAllByRole('option')).toHaveLength(7);
+    fireEvent.click(screen.getByRole('option', { name: 'Tambah Nilai Pembelian' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Simpan' }));
+    await waitFor(() => expect(useWorkspaceStore.getState().workspace.primarySalesGoal).toBe('increase_average_order_value'));
     cleanup();
   });
 });

@@ -8,7 +8,7 @@ import { cn } from '@/lib/utils';
  * Flat colored surfaces distinguish content; borders are used sparingly.
  * Surface variants map to the design system's card roles.
  */
-const cardVariants = cva('rounded-[var(--radius-card)] transition-shadow', {
+const cardVariants = cva('min-w-0 rounded-[var(--radius-card)] transition-shadow', {
   variants: {
     variant: {
       default: 'bg-card text-card-foreground',

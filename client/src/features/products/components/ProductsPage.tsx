@@ -111,7 +111,7 @@ export default function ProductsPage(): JSX.Element {
       />
 
       {/* Summary cards */}
-      <div className="grid grid-cols-3 gap-3">
+      <div className="grid min-w-0 grid-cols-1 gap-3 min-[480px]:grid-cols-3">
         <SummaryCard
           label={t('products.summary.totalActive')}
           value={summary.status === 'ready' ? summary.summary?.totalActive : null}

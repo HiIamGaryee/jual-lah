@@ -6,7 +6,7 @@
   "description": "Jual Lah! frontend — Buat Promo. Kira Untung. Terus Jual.",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit -p tsconfig.build.json && vite build",
+    "build": "npm run build -w @jual-lah/shared && tsc --noEmit -p tsconfig.build.json && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.build.json && tsc --noEmit -p tsconfig.api.json",
     "test": "vitest run",

@@ -7,6 +7,8 @@ import {
 } from 'lucide-react';
 import { usePromotionBuilder } from '../hooks/usePromotionBuilder';
 import { builderDraftStore, useDraftStatus } from '../hooks/useBuilderDraftStore';
+import { builderOrigin } from '@/features/saved-promotions/saved-promotions.service';
+import { SavePromotionDialog } from '@/features/saved-promotions/SavePromotionDialog';
 import { DynamicFieldRenderer } from './DynamicFieldRenderer';
 import { visibleFieldKeys } from '../utils/field-dependencies';
 import { PageHeader } from '@/components/navigation/headers';
@@ -55,6 +57,7 @@ export default function BuilderPage(): JSX.Element {
   const urlHandled = useRef(false);
   const [incomingType, setIncomingType] = useState<PromotionId | null>(null);
   const draftStatus = useDraftStatus();
+  const [saveOpen, setSaveOpen] = useState(false);
 
   // Library entry: /app/builder?type=P01 → add the selected promotion once.
   useEffect(() => {
@@ -132,7 +135,7 @@ export default function BuilderPage(): JSX.Element {
 
   if (draftStatus === 'invalid') {
     return <ErrorState title={t('builder.localDraft.invalid')} description={t('builder.localDraft.invalidHint')} onRetry={() => {
-      if (window.confirm(t('builder.localDraft.replaceConfirmation'))) builderDraftStore.clear();
+      if (window.confirm(t('builder.localDraft.replaceConfirmation'))) { builderDraftStore.clear(); builderOrigin.clear(); }
     }} />;
   }
 
@@ -144,21 +147,25 @@ export default function BuilderPage(): JSX.Element {
         description={t('builder.description')}
       />
 
-      <div className="flex items-center justify-between gap-3 text-caption text-muted-foreground">
+      <div className="flex flex-wrap items-center justify-between gap-3 text-caption text-muted-foreground">
         <span role="status">{t(`builder.localDraft.${draftStatus}`)}</span>
+        <div className="flex flex-wrap gap-2">
         <Button variant="ghost" size="sm" onClick={() => {
-          if (builder.draft.blocks.length === 0 && !builder.draft.name.trim() || window.confirm(t('builder.localDraft.replaceConfirmation'))) builderDraftStore.clear();
+          if (builder.draft.blocks.length === 0 && !builder.draft.name.trim() || window.confirm(t('builder.localDraft.replaceConfirmation'))) { builderDraftStore.clear(); builderOrigin.clear(); }
         }}>{t('builder.localDraft.newDraft')}</Button>
+        <Button variant="outline" size="sm" onClick={() => setSaveOpen(true)} disabled={!builder.draft.name.trim() && builder.draft.blocks.length === 0}>{t('saved.actions.saveDraft')}</Button>
+        </div>
       </div>
+      <SavePromotionDialog open={saveOpen} onOpenChange={setSaveOpen} draft={builder.draft} evaluation={null} />
       <Dialog open={incomingType !== null} onOpenChange={(open) => { if (!open) setIncomingType(null); }}>
         <DialogContent><DialogHeader><DialogTitle>{t('builder.localDraft.incomingTitle')}</DialogTitle><DialogDescription>{t('builder.localDraft.incomingDescription')}</DialogDescription></DialogHeader><DialogFooter>
           <DialogClose asChild><Button variant="ghost">{t('common.cancel')}</Button></DialogClose>
           <Button variant="outline" onClick={() => { if (incomingType) builder.addBlock(incomingType); setIncomingType(null); }}>{t('builder.localDraft.addToDraft')}</Button>
-          <Button variant="primary" onClick={() => { if (incomingType) { builderDraftStore.clear(); builder.addBlock(incomingType); } setIncomingType(null); }}>{t('builder.localDraft.startNew')}</Button>
+          <Button variant="primary" onClick={() => { if (incomingType) { builderDraftStore.clear(); builderOrigin.clear(); builder.addBlock(incomingType); } setIncomingType(null); }}>{t('builder.localDraft.startNew')}</Button>
         </DialogFooter></DialogContent>
       </Dialog>
 
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-[3fr_2fr]">
+      <div className="grid min-w-0 grid-cols-1 gap-5 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
         {/* LEFT: campaign + blocks */}
         <div className="flex flex-col gap-4">
           {/* Campaign information */}

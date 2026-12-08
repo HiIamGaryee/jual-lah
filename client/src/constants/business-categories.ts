@@ -1,32 +1,17 @@
-/**
- * Business categories shared by onboarding, settings and future product forms.
- * IDs must match `BUSINESS_CATEGORY_IDS` in server/src/schemas/auth.schema.ts.
- */
+import { Utensils, CupSoda, CakeSlice, Shirt, Gem, ShoppingBasket, Sparkles, Scissors, BriefcaseBusiness, Store } from 'lucide-react';
+
+/** Stable category IDs shared by local onboarding and business settings. */
 export const BUSINESS_CATEGORIES = [
-  { id: 'food', labelKey: 'food', icon: 'utensils' },
-  { id: 'beverage', labelKey: 'beverage', icon: 'cup' },
-  { id: 'bakery', labelKey: 'bakery', icon: 'cookie' },
-  { id: 'clothing', labelKey: 'clothing', icon: 'shirt' },
-  { id: 'accessories', labelKey: 'accessories', icon: 'gem' },
-  { id: 'grocery', labelKey: 'grocery', icon: 'shoppingBasket' },
-  { id: 'beauty', labelKey: 'beauty', icon: 'sparkles' },
-  { id: 'handmade', labelKey: 'handmade', icon: 'handHeart' },
-  { id: 'services', labelKey: 'services', icon: 'wrench' },
-  { id: 'other', labelKey: 'other', icon: 'store' },
+  { id: 'food', labelKey: 'food', icon: Utensils },
+  { id: 'beverage', labelKey: 'beverage', icon: CupSoda },
+  { id: 'bakery', labelKey: 'bakery', icon: CakeSlice },
+  { id: 'clothing', labelKey: 'clothing', icon: Shirt },
+  { id: 'accessories', labelKey: 'accessories', icon: Gem },
+  { id: 'grocery', labelKey: 'grocery', icon: ShoppingBasket },
+  { id: 'beauty', labelKey: 'beauty', icon: Sparkles },
+  { id: 'handmade', labelKey: 'handmade', icon: Scissors },
+  { id: 'services', labelKey: 'services', icon: BriefcaseBusiness },
+  { id: 'other', labelKey: 'other', icon: Store },
 ] as const;
 
 export type BusinessCategoryId = (typeof BUSINESS_CATEGORIES)[number]['id'];
-
-/** Lucide icon components per category. */
-export const CATEGORY_ICONS = {
-  utensils: 'Utensils',
-  cup: 'CupSoda',
-  cookie: 'Cookie',
-  shirt: 'Shirt',
-  gem: 'Gem',
-  shoppingBasket: 'ShoppingBasket',
-  sparkles: 'Sparkles',
-  handHeart: 'HandHeart',
-  wrench: 'Wrench',
-  store: 'Store',
-} as const;

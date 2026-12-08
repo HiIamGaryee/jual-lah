@@ -96,7 +96,6 @@
     "summary": {
       "products": "我的产品",
       "saved": "已存促销",
-      "modulePending": "此模块即将推出。",
       "viewProducts": "查看产品",
       "viewSaved": "查看促销"
     },
@@ -110,7 +109,7 @@
       "attractDesc": "新顾客",
       "moreProfit": "更赚钱",
       "moreProfitDesc": "守住利润",
-      "pendingNote": "规则促销建议现已可用。AI 建议仍计划在第 12 步推出。",
+      "pendingNote": "规则促销建议现已可用。AI 辅助需完成服务配置并启用后才能使用。",
       "goal_increase_sales_volume": "卖更多",
       "goal_clear_inventory": "清库存",
       "goal_attract_new_customers": "吸引顾客",
@@ -132,7 +131,7 @@
     },
     "savedPreview": {
       "title": "我的促销",
-      "pendingDesc": "保存的促销将在保存模块实现后显示（第 13 步）。"
+      "emptyDesc": "尚无已保存促销。在利润检查中保存后即可在此看到。"
     },
     "help": {
       "title": "刚开始？",
@@ -1126,7 +1125,7 @@
     "workspaceId": "工作区 ID",
     "persistence": "存储状态",
     "backupTitle": "备份与恢复",
-    "backupNotice": "清除浏览器数据前请导出 JSON 备份。导入会在确认后替换此工作区和商品。",
+    "backupNotice": "已保存促销与您的产品一起存储在此浏览器中。清除浏览器数据前请导出 JSON 备份。备份文件不包含海报照片。",
     "export": "导出备份",
     "import": "导入备份",
     "exportFailed": "无法导出本地数据。",
@@ -1145,7 +1144,10 @@
       "unavailable": "浏览器存储不可用",
       "write-failed": "更改未保存"
     },
-    "missingDraftProducts": "草稿中有 {{count}} 个缺失的产品引用。导入后请修正选择。"
+    "missingDraftProducts": "草稿中有 {{count}} 个缺失的产品引用。导入后请修正选择。",
+    "savedCount": "已保存促销",
+    "notInBackup": "未包含（旧版备份——保留当前已保存促销）",
+    "photosNotIncluded": "发现 {{count}} 个海报照片引用。JSON 备份不包含照片文件，导入后请重新添加。"
   },
   "knowledgeReferences": {
     "title": "促销灵感。",
@@ -1255,10 +1257,31 @@
     "title": "AI 促销建议",
     "disclosure": "生成 AI 建议时，所选商品名称、成本、价格、商家类型、目标和限制会发送给 AI 服务商。点击下方按钮前不会发送数据。",
     "reviewNotice": "使用前请检查所有促销文案。财务结果由应用计算，而非 AI。",
-    "generate": "生成 AI 促销方案", "cancel": "取消", "requesting": "正在请求 AI 建议…", "copy": "复制文案", "copyLabel": "促销文案", "caption": "社交媒体文案", "cta": "行动号召", "details": "条件与步骤", "conditions": "条件", "steps": "步骤", "assumptions": "假设", "psychology": "消费者概念", "references": "商业参考", "warnings": "提醒",
+    "generate": "生成 AI 促销方案",
+    "cancel": "取消",
+    "requesting": "正在请求 AI 建议…",
+    "copy": "复制文案",
+    "copyLabel": "促销文案",
+    "caption": "社交媒体文案",
+    "cta": "行动号召",
+    "details": "条件与步骤",
+    "conditions": "条件",
+    "steps": "步骤",
+    "assumptions": "假设",
+    "psychology": "消费者概念",
+    "references": "商业参考",
+    "warnings": "提醒",
     "usage": "服务商令牌：输入 {{input}}，输出 {{output}}",
     "fallback": "AI 暂时不可用。仍可使用规则推荐。",
-    "errors": { "AI_DISABLED": "AI 尚未启用。仍可使用规则推荐。", "AI_GUARD_NOT_READY": "AI 尚未开放公开使用。", "AI_NOT_CONFIGURED": "AI 尚未配置。", "AI_RATE_LIMITED": "已达到 AI 使用限制，请稍后再试。", "AI_TIMEOUT": "AI 请求超时。", "AI_INVALID_RESPONSE": "AI 回复无效。仍可使用本地推荐。", "AI_CANCELLED": "请求已取消。已发送的请求仍可能产生费用。" }
+    "errors": {
+      "AI_DISABLED": "AI 尚未启用。仍可使用规则推荐。",
+      "AI_GUARD_NOT_READY": "AI 尚未开放公开使用。",
+      "AI_NOT_CONFIGURED": "AI 尚未配置。",
+      "AI_RATE_LIMITED": "已达到 AI 使用限制，请稍后再试。",
+      "AI_TIMEOUT": "AI 请求超时。",
+      "AI_INVALID_RESPONSE": "AI 回复无效。仍可使用本地推荐。",
+      "AI_CANCELLED": "请求已取消。已发送的请求仍可能产生费用。"
+    }
   },
   "promptPreview": {
     "title": "提示词预览",
@@ -1274,5 +1297,295 @@
     "estimateNotice": "仅为 token 估算；ILMU 模型上限尚未核实。",
     "OPTIONAL_CONTEXT_REDUCED": "为符合大小限制，已缩减可选内容。",
     "summary": "版本 {{version}} · {{products}} 件产品 · {{rules}} 条规则 · {{psychology}} 个概念 · {{references}} 个案例 · {{candidates}} 个候选 · 约 {{tokens}} token"
+  },
+  "saved": {
+    "title": "已保存促销。",
+    "description": "保存并管理老板的所有生意促销。",
+    "summaryLabel": "已保存促销概览",
+    "summary": {
+      "active": "有效促销",
+      "ready": "已就绪",
+      "draft": "草稿",
+      "archived": "已归档"
+    },
+    "search": "搜索已保存促销",
+    "searchPlaceholder": "按名称、产品或类型搜索",
+    "statusFilter": "按状态筛选",
+    "typeFilter": "按促销类型筛选",
+    "allTypes": "所有促销类型",
+    "sortLabel": "排序促销",
+    "status": {
+      "all": "全部",
+      "draft": "草稿",
+      "ready": "已就绪",
+      "archived": "已归档"
+    },
+    "sort": {
+      "updated_desc": "最近更新",
+      "created_desc": "最近创建",
+      "name_asc": "名称 A–Z",
+      "name_desc": "名称 Z–A"
+    },
+    "freshness": {
+      "current": "计算为最新",
+      "outdated": "计算可能已过时",
+      "needs_review": "需要检查",
+      "not_calculated": "尚未计算"
+    },
+    "source": {
+      "manual": "手动创建",
+      "rule_based": "来自规则建议",
+      "ai_assisted": "来自 AI 辅助建议（已由您审核）"
+    },
+    "fields": {
+      "price": "促销价",
+      "contribution": "贡献",
+      "margin": "贡献率",
+      "lastContribution": "上次贡献",
+      "lastMargin": "上次贡献率",
+      "totalCost": "可变成本合计",
+      "period": "期间",
+      "updated": "更新于",
+      "cost": "成本",
+      "sellingPrice": "售价"
+    },
+    "actions": {
+      "view": "查看",
+      "edit": "编辑",
+      "duplicate": "复制",
+      "recalculate": "重新计算",
+      "poster": "制作海报",
+      "archive": "归档",
+      "restore": "恢复",
+      "delete": "删除",
+      "savePromotion": "保存促销",
+      "saveDraft": "保存为草稿",
+      "createPoster": "制作海报"
+    },
+    "actionsLabel": "{{name}} 的操作",
+    "copySuffix": "（副本）",
+    "noBlocks": "尚无促销模块",
+    "noDescription": "无描述。",
+    "changedProducts": "上次计算后已变更的产品",
+    "missingProducts": "已删除的产品（保留原名称）",
+    "archivedProducts": "已归档的产品",
+    "snapshot": {
+      "title": "{{date}} 的历史计算",
+      "note": "这是保存的快照，并非当前结果。依赖前请重新计算。"
+    },
+    "recalc": {
+      "title": "已按当前产品重新计算",
+      "description": "共享财务引擎已使用您当前的产品成本和售价重新运行。",
+      "previous": "之前的贡献",
+      "current": "更新后的贡献",
+      "notCalculated": "当前产品无法完整计算此优惠，已保留为草稿。",
+      "priceUnchanged": "您的促销价和优惠设置没有被更改。"
+    },
+    "delete": {
+      "title": "删除此已保存促销？",
+      "description": "“{{name}}”将从此浏览器移除。产品和其他促销不受影响。仅此促销使用的海报照片也会被删除。"
+    },
+    "edit": {
+      "title": "替换当前编辑器草稿？",
+      "description": "在编辑器中打开此促销将替换您正在处理的草稿。",
+      "confirm": "在编辑器中打开"
+    },
+    "empty": {
+      "title": "尚无已保存促销",
+      "description": "先建立促销、检查利润，然后在此保存。",
+      "action": "建立促销"
+    },
+    "noResults": {
+      "title": "没有匹配的促销",
+      "description": "请尝试其他搜索或筛选。"
+    },
+    "toast": {
+      "duplicated": "促销已复制",
+      "archived": "促销已归档",
+      "restored": "促销已恢复",
+      "deleted": "促销已删除"
+    },
+    "dialog": {
+      "title": "保存促销",
+      "updateTitle": "更新已保存促销",
+      "description": "仅保存在此浏览器中。不会发布，也不会在店内自动执行。",
+      "name": "促销名称",
+      "descriptionField": "描述（可选）",
+      "start": "开始日期",
+      "end": "结束日期",
+      "periodInvalid": "请填写两个日期，结束日期不可早于开始日期。",
+      "statusLabel": "保存状态",
+      "readyHint": "计划已成功计算，可保存为“已就绪”。",
+      "draftOnlyHint": "没有成功的利润计算时，只能保存为草稿。",
+      "snapshotNote": "数字以带日期的快照保存，之后会与您的产品重新核对。",
+      "saveDraft": "保存为草稿",
+      "saveReady": "保存促销",
+      "saved": "促销已保存在此浏览器",
+      "updated": "已保存促销已更新"
+    },
+    "errors": {
+      "SAVED_NOT_FOUND": "此已保存促销已不存在。",
+      "SAVED_DATA_INVALID": "此浏览器中的已保存促销数据已损坏，未作更改。",
+      "SAVED_STORAGE_UNAVAILABLE": "浏览器存储不可用。",
+      "SAVED_WRITE_FAILED": "无法保存。浏览器存储可能已满或被阻止。",
+      "SAVED_INVALID": "部分促销信息无效。",
+      "READY_NOT_ALLOWED": "只有成功计算的促销才能标记为“已就绪”。",
+      "PERIOD_INVALID": "请检查活动日期。",
+      "NO_SCENARIO": "此草稿没有可重复的已保存计算。请在编辑器中打开并先检查利润。",
+      "PRODUCT_ARCHIVED": "此促销中的某个产品已归档。请在编辑器中检查。",
+      "PRODUCT_NOT_FOUND": "此促销中的某个产品已被删除。请在编辑器中检查。",
+      "INVALID_DRAFT": "此促销无法在编辑器中打开。",
+      "DRAFT_SAVE_FAILED": "无法保存编辑器草稿。",
+      "DRAFT_DATA_INVALID": "当前编辑器草稿已损坏。",
+      "corruptHint": "您的数据未被改动。请在设置中恢复备份，再考虑清除浏览器数据。",
+      "productsUnreadable": "无法读取产品记录，因此无法检查计算是否最新。"
+    }
+  },
+  "poster": {
+    "title": "海报制作。",
+    "description": "几个步骤为老板的生意制作促销海报。",
+    "source": "海报内容来源",
+    "manualSource": "手动海报（未经财务验证）",
+    "builderSource": "当前编辑器检查：{{name}}",
+    "invalidPromotion": "找不到所请求的已保存促销。请在下方选择来源。",
+    "verified": "优惠数字与上次成功计算一致。",
+    "revalidate": "优惠需要重新验证——数字已被编辑或产品已变更。",
+    "manualNotice": "手动输入的内容。价格和声明未经财务验证。",
+    "backToBuilder": "检查优惠",
+    "privateSummary": "私人财务摘要",
+    "privateNote": "仅您可见，绝不会出现在海报图片中。",
+    "aiCopy": "已审核的 AI 辅助文案",
+    "savedCopy": "已保存的营销文案",
+    "copyPicks": {
+      "title": "使用标题",
+      "shortDescription": "使用简短描述",
+      "customerFacingCopy": "使用顾客文案",
+      "callToAction": "使用行动号召",
+      "offerConditions": "使用条件"
+    },
+    "sections": {
+      "template": "模板",
+      "format": "尺寸",
+      "content": "内容",
+      "colours": "颜色",
+      "typography": "字体排版",
+      "photos": "产品照片"
+    },
+    "formats": {
+      "igSquare": "Instagram 方形",
+      "igPortrait": "Instagram 竖版",
+      "igStory": "Instagram 快拍",
+      "waStatus": "WhatsApp 状态",
+      "landscape": "横版",
+      "a4Portrait": "A4 竖版"
+    },
+    "a4Note": "像素尺寸约等于 300 DPI 的 A4。文件中未嵌入打印 DPI 元数据。",
+    "fields": {
+      "businessName": "商家名称",
+      "headline": "标题",
+      "description": "辅助描述",
+      "productNames": "产品名称（每行一个）",
+      "price": "促销价",
+      "originalPrice": "原价（仅限真实价格）",
+      "savings": "顾客节省",
+      "dates": "活动日期",
+      "conditions": "优惠条件",
+      "cta": "行动号召",
+      "contact": "联系方式（可选）"
+    },
+    "onePerLine": "每行一个条件。条件绝不会被截断——放不下时请缩短。",
+    "palettes": {
+      "template": "模板颜色",
+      "original": "Jual Lah 原色",
+      "midnight": "午夜",
+      "softCream": "柔和奶油",
+      "boldOrange": "醒目橙",
+      "custom": "商家自定义"
+    },
+    "colours": {
+      "background": "背景",
+      "text": "主要文字",
+      "accent": "强调色",
+      "pricePanel": "价格面板"
+    },
+    "hexLabel": "{{field}} 十六进制颜色",
+    "typography": {
+      "headlineScale": "标题大小（{{value}}%）",
+      "bodyScale": "正文大小（{{value}}%）",
+      "headlineScaleLabel": "标题大小",
+      "bodyScaleLabel": "正文大小",
+      "left": "左对齐",
+      "center": "居中",
+      "weight700": "粗体",
+      "weight800": "特粗",
+      "uppercase": "标题大写"
+    },
+    "noPhotoSlots": "此模板没有照片区域。",
+    "photoRules": "JPEG、PNG 或 WebP，最大 5 MB。照片仅保存在此设备。",
+    "photoSlot": "照片 {{index}}",
+    "addPhoto": "添加照片",
+    "replacePhoto": "替换",
+    "removePhoto": "移除照片",
+    "photoMissing": "照片缺失",
+    "fit": {
+      "fit": "适应",
+      "fill": "填满"
+    },
+    "focusX": "水平位置",
+    "focusY": "垂直位置",
+    "sessionOnlyPhotos": "照片无法永久保存在此浏览器中，关闭页面后将会消失。",
+    "missingPhotos": "此设备上找不到 {{count}} 张已保存照片。导出前请移除或重新添加。",
+    "previewLabel": "海报预览，导出尺寸 {{width}} × {{height}} 像素",
+    "previewUnavailable": "此浏览器无法预览。",
+    "exportSize": "导出尺寸：{{width}} × {{height}} 像素",
+    "reviewConfirm": "我已检查海报。所有价格、节省金额、日期和条件对我的店都属实。",
+    "exportType": "图片类型",
+    "types": {
+      "png": "PNG",
+      "jpeg": "JPG"
+    },
+    "quality": "JPG 质量：{{value}}%",
+    "qualityLabel": "JPG 质量",
+    "download": "下载图片",
+    "saveSettings": "保存海报设置",
+    "builderSaveHint": "请先保存促销，才能保留这些海报设置。",
+    "downloadNote": "下载由浏览器处理。请检查下载文件夹以确认文件已保存。",
+    "labels": {
+      "savings": "节省",
+      "cta": "马上订购！"
+    },
+    "toast": {
+      "settingsSaved": "海报设置已保存在此浏览器",
+      "downloadStarted": "图片已生成——开始下载"
+    },
+    "issues": {
+      "HEADLINE_REQUIRED": "请添加标题。",
+      "LOW_CONTRAST": "文字在此背景上可能难以阅读，请选择更强的对比。",
+      "UNVERIFIED_PRICE": "此价格为手动输入，未经财务验证。",
+      "UNVERIFIED_ORIGINAL_PRICE": "只显示您确实收取过的原价。",
+      "FINANCIAL_TERMS_EDITED": "价格或节省金额与计算结果不同。请在编辑器中重新验证。",
+      "STALE_FINANCIALS": "上次计算后产品已变更。分享前请重新计算。",
+      "TEXT_OVERFLOW": "文字放不下：{{fields}}。请缩短后再导出。",
+      "CLAIM_REVIEW": "请确认“{{phrase}}”属实。自动检查无法发现所有误导性声明。"
+    },
+    "errors": {
+      "IMAGE_TOO_LARGE": "照片超过 5 MB。",
+      "IMAGE_UNSUPPORTED": "仅支持 JPEG、PNG 或 WebP 照片。",
+      "IMAGE_DECODE_FAILED": "无法读取此照片。",
+      "IMAGE_DIMENSIONS_TOO_LARGE": "照片尺寸过大。",
+      "ASSET_STORAGE_UNAVAILABLE": "此浏览器无法存储照片。",
+      "ASSET_WRITE_FAILED": "无法保存照片。",
+      "ASSET_NOT_FOUND": "此设备上找不到照片。",
+      "settingsSaveFailed": "无法保存海报设置。您的海报仍保持打开。"
+    },
+    "exportErrors": {
+      "INVALID_CONFIGURATION": "请修正标出的海报问题后再试。",
+      "MISSING_IMAGE": "有照片缺失。请移除或重新添加后再试。",
+      "FONT_UNAVAILABLE": "字体无法加载。请刷新页面后再试。",
+      "CANVAS_UNAVAILABLE": "此浏览器无法生成图片。请换个浏览器。",
+      "CANVAS_RENDER_FAILED": "生成失败。请尝试较小的尺寸，例如 Instagram 竖版。",
+      "BLOB_FAILED": "无法生成图片，可能受内存限制。请尝试较小尺寸或 JPG。",
+      "DOWNLOAD_UNSUPPORTED": "此浏览器不支持下载。"
+    }
   }
 }

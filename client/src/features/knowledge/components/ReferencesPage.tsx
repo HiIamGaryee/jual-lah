@@ -47,7 +47,7 @@ export default function ReferencesPage(): JSX.Element {
 
   return <div className="flex flex-col gap-5">
     <PageHeader title={t('knowledgeReferences.title')} description={t('knowledgeReferences.description')} />
-    <div className="grid gap-3 sm:grid-cols-[1fr_180px_180px]">
+    <div className="grid min-w-0 gap-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,180px)_minmax(0,180px)]">
       <label className="relative"><Search aria-hidden className="pointer-events-none absolute left-3 top-3 size-5 text-muted-foreground" /><Input aria-label={t('knowledgeReferences.search')} value={search} onChange={(event) => setSearch(event.target.value)} placeholder={t('knowledgeReferences.search')} className="pl-10" /></label>
       <select aria-label={t('knowledgeReferences.businessFilter')} value={business} onChange={(event) => setBusiness(event.target.value)} className="min-h-11 rounded-[var(--radius-input)] border border-input bg-card px-3 text-small-text"><option value="">{t('knowledgeReferences.allBusinesses')}</option>{BUSINESS_CATEGORY_IDS.map((id) => <option key={id} value={id}>{t(`categories.${id}`)}</option>)}</select>
       <select aria-label={t('knowledgeReferences.promotionFilter')} value={promotion} onChange={(event) => setPromotion(event.target.value)} className="min-h-11 rounded-[var(--radius-input)] border border-input bg-card px-3 text-small-text"><option value="">{t('knowledgeReferences.allPromotions')}</option>{PROMOTION_IDS.map((id) => <option key={id} value={id}>{promotionName(id)}</option>)}</select>

@@ -77,7 +77,7 @@ describe('local recommendation workflow', () => {
     seed();
     render(<MemoryRouter initialEntries={['/app/recommendations?goal=clear_inventory']}><Routes><Route path="/app/recommendations" element={<RecommendationsPage />} /></Routes></MemoryRouter>);
     expect(screen.getByRole('heading', { name: 'Cari Idea Promo.' })).toBeInTheDocument();
-    expect((screen.getByLabelText('Matlamat jualan') as HTMLSelectElement).value).toBe('clear_inventory');
+    expect(screen.getByRole('combobox', { name: 'Matlamat jualan' })).toHaveTextContent('Habiskan Stok');
     fireEvent.click(screen.getByRole('checkbox', { name: /Nasi Lemak/ }));
     fireEvent.click(screen.getByRole('checkbox', { name: /Teh Ais/ }));
     fireEvent.change(screen.getByLabelText(/Margin sasaran minimum/), { target: { value: '30' } });

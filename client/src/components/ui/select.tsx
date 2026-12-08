@@ -14,14 +14,14 @@ const SelectTrigger = React.forwardRef<
   <SelectPrimitive.Trigger
     ref={ref}
     className={cn(
-      'flex h-12 w-full items-center justify-between gap-2 rounded-[var(--radius-input)] border border-input bg-brand-cream-light px-4 text-base text-foreground transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 [&>span]:truncate [&>span]:text-left',
+      'flex min-h-12 w-full items-center justify-between gap-2 rounded-[14px] border border-input bg-brand-cream-light px-4 py-3 text-sm font-medium text-brand-black transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary disabled:cursor-not-allowed disabled:opacity-50 [&>span]:min-w-0 [&>span]:truncate [&>span]:text-left',
       className,
     )}
     {...props}
   >
     {children}
     <SelectPrimitive.Icon asChild>
-      <ChevronDown className="h-5 w-5 shrink-0 opacity-60" />
+      <ChevronDown className="size-4 shrink-0 opacity-70" />
     </SelectPrimitive.Icon>
   </SelectPrimitive.Trigger>
 ));
@@ -35,14 +35,14 @@ const SelectContent = React.forwardRef<
     <SelectPrimitive.Content
       ref={ref}
       className={cn(
-        'relative z-50 max-h-96 min-w-[10rem] overflow-hidden rounded-[var(--radius-input)] border border-border bg-card text-card-foreground shadow-[var(--shadow-level-2)]',
-        position === 'popper' && 'data-[side=bottom]:translate-y-1.5 data-[side=top]:-translate-y-1.5',
+        'relative z-50 max-h-96 min-w-[10rem] overflow-hidden rounded-2xl border border-border bg-brand-cream-light text-brand-black shadow-[var(--shadow-level-2)]',
+        position === 'popper' && 'w-[var(--radix-select-trigger-width)]',
         className,
       )}
       position={position}
       {...props}
     >
-      <SelectPrimitive.Viewport className="p-1.5">{children}</SelectPrimitive.Viewport>
+      <SelectPrimitive.Viewport className="flex flex-col gap-1 p-1.5">{children}</SelectPrimitive.Viewport>
     </SelectPrimitive.Content>
   </SelectPrimitive.Portal>
 ));
@@ -67,14 +67,14 @@ const SelectItem = React.forwardRef<
   <SelectPrimitive.Item
     ref={ref}
     className={cn(
-      'relative flex min-h-11 w-full cursor-default select-none items-center rounded-[var(--radius-badge)] py-2 pl-11 pr-3 text-small-text outline-none transition-colors focus:bg-brand-cream data-[disabled]:pointer-events-none data-[disabled]:opacity-50 data-[state=checked]:font-semibold',
+      'relative flex min-h-11 w-full cursor-default select-none items-center rounded-[10px] px-3.5 py-3 pr-9 text-sm text-brand-black outline-none transition-colors data-[highlighted]:bg-brand-cream data-[highlighted]:text-brand-black data-[disabled]:pointer-events-none data-[disabled]:opacity-50 data-[state=checked]:bg-brand-primary data-[state=checked]:font-semibold data-[state=checked]:data-[highlighted]:bg-brand-primary',
       className,
     )}
     {...props}
   >
-    <span className="absolute left-3 flex h-5 w-5 items-center justify-center">
+    <span className="absolute right-3 flex size-4 items-center justify-center">
       <SelectPrimitive.ItemIndicator>
-        <Check className="h-4 w-4 text-accent" />
+        <Check className="size-4 text-brand-black" />
       </SelectPrimitive.ItemIndicator>
     </span>
     <SelectPrimitive.ItemText>{children}</SelectPrimitive.ItemText>

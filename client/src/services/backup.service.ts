@@ -5,12 +5,18 @@ import { localProductsSchema, localProductsRepository, notifyProductsChanged } f
 import { useUiStore } from '@/stores/ui.store';
 import i18n from '@/config/i18n';
 import { draftSchema, builderDraftStore } from '@/features/builder/hooks/useBuilderDraftStore';
+import { savedPromotionsSchema } from '@/features/saved-promotions/saved-promotion.schema';
+import { notifySavedPromotionsChanged } from '@/features/saved-promotions/saved-promotions.repository';
+import { posterPreferencesSchema } from '@/features/posters/poster.schema';
 
 const backupSchema = z.object({
   format: z.literal('jual-lah-backup'), schemaVersion: z.literal(1), exportedAt: z.string().datetime(),
   workspace: workspaceSchema, products: localProductsSchema,
   preferences: z.object({ preferredLanguage: z.enum(['ms', 'en', 'zh']) }).strict(),
   draft: draftSchema.nullable().optional(),
+  // Step 13 additions — optional so earlier backups remain valid. Photos are referenced by id only.
+  savedPromotions: savedPromotionsSchema.optional(),
+  posterPreferences: posterPreferencesSchema.nullable().optional(),
 }).strict();
 
 export type LocalBackup = z.infer<typeof backupSchema>;
@@ -26,9 +32,13 @@ export function createBackup(): LocalBackup {
   if (builderDraftStore.getStatus() === 'unsaved' && !builderDraftStore.flush()) throw new Error('DRAFT_NOT_PERSISTED');
   const draft = readVersioned(STORAGE_KEYS.builderDraft, draftSchema);
   if (draft.status === 'invalid' || draft.status === 'unavailable') throw new Error('DRAFT_NOT_READABLE');
+  const saved = readVersioned(STORAGE_KEYS.savedPromotions, savedPromotionsSchema);
+  if (saved.status === 'invalid' || saved.status === 'unavailable') throw new Error('SAVED_NOT_READABLE');
+  const poster = readVersioned(STORAGE_KEYS.posterPreferences, posterPreferencesSchema);
   return backupSchema.parse({
     format: 'jual-lah-backup', schemaVersion: 1, exportedAt: new Date().toISOString(),
     workspace: stored.data, products, preferences: { preferredLanguage: stored.data.preferredLanguage }, draft: draft.status === 'ok' ? draft.data : null,
+    savedPromotions: saved.status === 'ok' ? saved.data : [], posterPreferences: poster.status === 'ok' ? poster.data : null,
   });
 }
 
@@ -62,14 +72,11 @@ export function restoreBackup(backup: LocalBackup): void {
   localProductsRepository.readAll(); // rejects invalid or unavailable current product records
   const currentDraft = readVersioned(STORAGE_KEYS.builderDraft, draftSchema);
   if (currentDraft.status === 'invalid' || currentDraft.status === 'unavailable') throw new Error('DRAFT_DATA_UNREADABLE');
-  let previousWorkspace: string | null;
-  let previousProducts: string | null;
-  let previousDraft: string | null;
+  const keys = [STORAGE_KEYS.workspace, STORAGE_KEYS.products, STORAGE_KEYS.builderDraft, STORAGE_KEYS.savedPromotions, STORAGE_KEYS.posterPreferences] as const;
+  let previous: Record<(typeof keys)[number], string | null>;
   try {
-    previousWorkspace = localStorage.getItem(STORAGE_KEYS.workspace);
-    previousProducts = localStorage.getItem(STORAGE_KEYS.products);
-    previousDraft = localStorage.getItem(STORAGE_KEYS.builderDraft);
-    localStorage.setItem(RECOVERY_KEY, JSON.stringify({ workspace: previousWorkspace, products: previousProducts, draft: previousDraft, capturedAt: new Date().toISOString() }));
+    previous = Object.fromEntries(keys.map((key) => [key, localStorage.getItem(key)])) as typeof previous;
+    localStorage.setItem(RECOVERY_KEY, JSON.stringify({ workspace: previous[STORAGE_KEYS.workspace], products: previous[STORAGE_KEYS.products], draft: previous[STORAGE_KEYS.builderDraft], savedPromotions: previous[STORAGE_KEYS.savedPromotions], posterPreferences: previous[STORAGE_KEYS.posterPreferences], capturedAt: new Date().toISOString() }));
   } catch { throw new Error('BACKUP_RECOVERY_FAILED'); }
   const restoreRaw = (key: string, value: string | null) => value === null ? localStorage.removeItem(key) : localStorage.setItem(key, value);
   let saved = writeVersioned(STORAGE_KEYS.products, validated.products) && writeVersioned(STORAGE_KEYS.workspace, validated.workspace);
@@ -78,17 +85,23 @@ export function restoreBackup(backup: LocalBackup): void {
       try { localStorage.removeItem(STORAGE_KEYS.builderDraft); } catch { saved = false; }
     } else saved = writeVersioned(STORAGE_KEYS.builderDraft, validated.draft);
   }
+  // Older backups without these sections leave current saved promotions and poster preferences untouched.
+  if (saved && validated.savedPromotions !== undefined) saved = writeVersioned(STORAGE_KEYS.savedPromotions, validated.savedPromotions);
+  if (saved && validated.posterPreferences) saved = writeVersioned(STORAGE_KEYS.posterPreferences, validated.posterPreferences);
   if (!saved) {
-    try {
-      restoreRaw(STORAGE_KEYS.products, previousProducts);
-      restoreRaw(STORAGE_KEYS.workspace, previousWorkspace);
-      restoreRaw(STORAGE_KEYS.builderDraft, previousDraft);
-    } catch { throw new Error('BACKUP_ROLLBACK_FAILED'); }
+    try { keys.forEach((key) => restoreRaw(key, previous[key])); } catch { throw new Error('BACKUP_ROLLBACK_FAILED'); }
     throw new Error('BACKUP_WRITE_FAILED');
   }
   useWorkspaceStore.setState({ workspace: validated.workspace, persistenceStatus: 'saved' });
   useUiStore.getState().setLocale(validated.preferences.preferredLanguage);
   void i18n.changeLanguage(validated.preferences.preferredLanguage);
   notifyProductsChanged();
+  notifySavedPromotionsChanged();
   builderDraftStore.reload();
+}
+
+/** Photo references in a backup; image files themselves are not included in JSON backups. */
+export function backupPhotoReferenceCount(backup: LocalBackup): number {
+  const ids = new Set([...(backup.savedPromotions ?? []).flatMap((item) => item.posterSettings?.photos ?? []), ...(backup.posterPreferences?.manualDraft?.photos ?? [])].map((photo) => photo.assetId));
+  return ids.size;
 }

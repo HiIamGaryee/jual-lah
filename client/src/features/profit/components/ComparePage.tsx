@@ -219,7 +219,7 @@ export default function ComparePage(): JSX.Element {
           {/* Contribution chart */}
           <Card variant="cream-light" padding="lg">
             <h2 className="mb-4 text-card-heading">{t('profit.compare.chartTitle')}</h2>
-            <div className="h-64">
+            <div className="h-64 w-full min-w-0">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={chartData(result.scenarios)}>
                   <XAxis dataKey="label" tick={{ fontSize: 12 }} />

@@ -6,8 +6,11 @@ import { aiService } from '../services/ai.service';
 import { formatMoney } from '@/utils/money';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
+import type { MarketingCopy } from '@/features/saved-promotions/saved-promotion.schema';
 
-export function AIRecommendationPanel({ result, onUse }: { result: RecommendationOutput; onUse: (candidate: RecommendationCandidate) => void }): JSX.Element {
+export interface AcceptedCopy { marketingCopy: MarketingCopy; psychologyIds: string[]; referenceIds: string[] }
+
+export function AIRecommendationPanel({ result, onUse }: { result: RecommendationOutput; onUse: (candidate: RecommendationCandidate, copy: AcceptedCopy) => void }): JSX.Element {
   const { t } = useTranslation('common');
   const [generation, setGeneration] = useState<AiGenerationResult | null>(null);
   const [error, setError] = useState('');
@@ -41,7 +44,10 @@ export function AIRecommendationPanel({ result, onUse }: { result: Recommendatio
         {narrative.socialMediaCaption && <div><strong className="text-small-text">{t('ai.caption')}</strong><p className="text-small-text">{narrative.socialMediaCaption}</p><Button variant="outline" size="sm" onClick={() => void navigator.clipboard.writeText(narrative.socialMediaCaption!)}>{t('ai.copy')}</Button></div>}
         {narrative.callToAction && <p className="text-small-text">{t('ai.cta')}: {narrative.callToAction}</p>}
         <details><summary className="cursor-pointer text-small-text font-semibold">{t('ai.details')}</summary><div className="mt-2 flex flex-col gap-2 text-small-text"><p>{t('ai.conditions')}: {narrative.offerConditions.join('; ') || '—'}</p><p>{t('ai.steps')}: {narrative.implementationSteps.join('; ')}</p><p>{t('ai.assumptions')}: {[...candidate.assumptions, ...narrative.assumptions].join('; ') || '—'}</p><p>{t('ai.psychology')}: {narrative.psychologyIds.join(', ') || '—'}</p><p>{t('ai.references')}: {narrative.referenceIds.join(', ') || '—'}</p><p>{t('ai.warnings')}: {[...narrative.warnings, ...candidate.warnings].join('; ') || '—'}</p></div></details>
-        <Button className="w-fit" onClick={() => onUse(candidate)}>{t('recommendations.use')}</Button>
+        <Button className="w-fit" onClick={() => onUse(candidate, {
+          marketingCopy: { title: narrative.title.slice(0, 120), shortDescription: narrative.shortDescription.slice(0, 300), customerFacingCopy: narrative.customerFacingCopy.slice(0, 600), callToAction: (narrative.callToAction ?? '').slice(0, 160), offerConditions: narrative.offerConditions.slice(0, 8).map((line) => line.slice(0, 200)) },
+          psychologyIds: narrative.psychologyIds.slice(0, 30), referenceIds: narrative.referenceIds.slice(0, 30),
+        })}>{t('recommendations.use')}</Button>
       </Card>)}
     </div>}
   </Card>;

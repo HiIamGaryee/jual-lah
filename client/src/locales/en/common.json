@@ -96,7 +96,6 @@
     "summary": {
       "products": "My Products",
       "saved": "Saved Promotions",
-      "modulePending": "This module will be available soon.",
       "viewProducts": "View Products",
       "viewSaved": "View Promotions"
     },
@@ -110,7 +109,7 @@
       "attractDesc": "New customers",
       "moreProfit": "More Profit",
       "moreProfitDesc": "Protect margin",
-      "pendingNote": "Rule-based promotion ideas are available now. AI suggestions remain a Step 12 feature.",
+      "pendingNote": "Rule-based promotion ideas are available. AI assistance requires a configured and enabled service.",
       "goal_increase_sales_volume": "Sell More",
       "goal_clear_inventory": "Clear Stock",
       "goal_attract_new_customers": "Attract Customers",
@@ -132,7 +131,7 @@
     },
     "savedPreview": {
       "title": "My Promotions",
-      "pendingDesc": "Saved promotions will appear here once the saved module is implemented (Step 13)."
+      "emptyDesc": "No saved promotions yet. Save one from the profit check to see it here."
     },
     "help": {
       "title": "New here?",
@@ -1126,7 +1125,7 @@
     "workspaceId": "Workspace ID",
     "persistence": "Storage status",
     "backupTitle": "Backup and restore",
-    "backupNotice": "Export a JSON backup before clearing browser data. Import replaces this workspace and its products after confirmation.",
+    "backupNotice": "Saved promotions are stored in this browser together with your products. Export a JSON backup before clearing browser data. Poster photos are not included in the backup file.",
     "export": "Export backup",
     "import": "Import backup",
     "exportFailed": "Could not export the local data.",
@@ -1145,7 +1144,10 @@
       "unavailable": "Browser storage unavailable",
       "write-failed": "Changes are not saved"
     },
-    "missingDraftProducts": "The draft has {{count}} missing product references. Correct the selections after import."
+    "missingDraftProducts": "The draft has {{count}} missing product references. Correct the selections after import.",
+    "savedCount": "Saved promotions",
+    "notInBackup": "Not included (older backup — current saved promotions are kept)",
+    "photosNotIncluded": "{{count}} poster photo reference(s) found. Photo files are not included in JSON backups; re-add them after import."
   },
   "knowledgeReferences": {
     "title": "Promotion Inspiration.",
@@ -1255,10 +1257,31 @@
     "title": "AI Recommendations",
     "disclosure": "If you generate AI recommendations, selected product names, costs, prices, business type, goal and constraints will be sent to the AI provider. Nothing is sent until you press the button below.",
     "reviewNotice": "Review all promotion copy before use. The application, not AI, calculates financial results.",
-    "generate": "Generate AI Promotion", "cancel": "Cancel", "requesting": "Requesting AI recommendations…", "copy": "Copy text", "copyLabel": "Promotion copy", "caption": "Social media caption", "cta": "Call to action", "details": "Conditions and steps", "conditions": "Conditions", "steps": "Steps", "assumptions": "Assumptions", "psychology": "Consumer concepts", "references": "Business references", "warnings": "Warnings",
+    "generate": "Generate AI Promotion",
+    "cancel": "Cancel",
+    "requesting": "Requesting AI recommendations…",
+    "copy": "Copy text",
+    "copyLabel": "Promotion copy",
+    "caption": "Social media caption",
+    "cta": "Call to action",
+    "details": "Conditions and steps",
+    "conditions": "Conditions",
+    "steps": "Steps",
+    "assumptions": "Assumptions",
+    "psychology": "Consumer concepts",
+    "references": "Business references",
+    "warnings": "Warnings",
     "usage": "Provider tokens: input {{input}}, output {{output}}",
     "fallback": "AI is unavailable right now. Rule-based recommendations remain available.",
-    "errors": { "AI_DISABLED": "AI is not enabled. Rule-based recommendations remain available.", "AI_GUARD_NOT_READY": "AI is not ready for public use.", "AI_NOT_CONFIGURED": "AI is not configured.", "AI_RATE_LIMITED": "The AI usage limit has been reached. Try later.", "AI_TIMEOUT": "The AI request timed out.", "AI_INVALID_RESPONSE": "The AI response was invalid. Local recommendations remain available.", "AI_CANCELLED": "Request cancelled. A submitted provider request may still be charged." }
+    "errors": {
+      "AI_DISABLED": "AI is not enabled. Rule-based recommendations remain available.",
+      "AI_GUARD_NOT_READY": "AI is not ready for public use.",
+      "AI_NOT_CONFIGURED": "AI is not configured.",
+      "AI_RATE_LIMITED": "The AI usage limit has been reached. Try later.",
+      "AI_TIMEOUT": "The AI request timed out.",
+      "AI_INVALID_RESPONSE": "The AI response was invalid. Local recommendations remain available.",
+      "AI_CANCELLED": "Request cancelled. A submitted provider request may still be charged."
+    }
   },
   "promptPreview": {
     "title": "Prompt Preview",
@@ -1274,5 +1297,295 @@
     "estimateNotice": "Token estimate only; the ILMU model limit is unverified.",
     "OPTIONAL_CONTEXT_REDUCED": "Optional context was shortened to fit the size limit.",
     "summary": "Version {{version}} · {{products}} products · {{rules}} rules · {{psychology}} concepts · {{references}} references · {{candidates}} candidates · ~{{tokens}} tokens"
+  },
+  "saved": {
+    "title": "Saved Promotions.",
+    "description": "Save and manage all of your business promotions, boss.",
+    "summaryLabel": "Saved promotion summary",
+    "summary": {
+      "active": "Active promotions",
+      "ready": "Ready",
+      "draft": "Drafts",
+      "archived": "Archived"
+    },
+    "search": "Search saved promotions",
+    "searchPlaceholder": "Search by name, product or type",
+    "statusFilter": "Filter by status",
+    "typeFilter": "Filter by promotion type",
+    "allTypes": "All promotion types",
+    "sortLabel": "Sort promotions",
+    "status": {
+      "all": "All",
+      "draft": "Draft",
+      "ready": "Ready",
+      "archived": "Archived"
+    },
+    "sort": {
+      "updated_desc": "Recently updated",
+      "created_desc": "Recently created",
+      "name_asc": "Name A–Z",
+      "name_desc": "Name Z–A"
+    },
+    "freshness": {
+      "current": "Calculation up to date",
+      "outdated": "Calculation may be outdated",
+      "needs_review": "Needs review",
+      "not_calculated": "Not calculated yet"
+    },
+    "source": {
+      "manual": "Created manually",
+      "rule_based": "From a rule-based suggestion",
+      "ai_assisted": "From an AI-assisted suggestion (reviewed by you)"
+    },
+    "fields": {
+      "price": "Promotional price",
+      "contribution": "Contribution",
+      "margin": "Contribution margin",
+      "lastContribution": "Last contribution",
+      "lastMargin": "Last margin",
+      "totalCost": "Total variable cost",
+      "period": "Period",
+      "updated": "Updated",
+      "cost": "cost",
+      "sellingPrice": "price"
+    },
+    "actions": {
+      "view": "View",
+      "edit": "Edit",
+      "duplicate": "Duplicate",
+      "recalculate": "Recalculate",
+      "poster": "Create Poster",
+      "archive": "Archive",
+      "restore": "Restore",
+      "delete": "Delete",
+      "savePromotion": "Save Promotion",
+      "saveDraft": "Save as Draft",
+      "createPoster": "Create Poster"
+    },
+    "actionsLabel": "Actions for {{name}}",
+    "copySuffix": "(copy)",
+    "noBlocks": "No promotion blocks yet",
+    "noDescription": "No description.",
+    "changedProducts": "Products changed since the last calculation",
+    "missingProducts": "Deleted products (historical names kept)",
+    "archivedProducts": "Archived products",
+    "snapshot": {
+      "title": "Historical calculation from {{date}}",
+      "note": "This is a saved snapshot, not a current result. Recalculate before relying on it."
+    },
+    "recalc": {
+      "title": "Recalculated with current products",
+      "description": "The shared financial engine ran again using your current product costs and prices.",
+      "previous": "Previous contribution",
+      "current": "Updated contribution",
+      "notCalculated": "The offer could not be fully calculated with current products. It was kept as a draft.",
+      "priceUnchanged": "Your promotional price and offer settings were not changed."
+    },
+    "delete": {
+      "title": "Delete this saved promotion?",
+      "description": "“{{name}}” will be removed from this browser. Products and other promotions are not affected. Poster photos used only by this promotion are also removed."
+    },
+    "edit": {
+      "title": "Replace the current builder draft?",
+      "description": "Opening this promotion in the builder replaces the draft you are working on.",
+      "confirm": "Open in builder"
+    },
+    "empty": {
+      "title": "No saved promotions yet",
+      "description": "Build a promotion, check its profit, then save it here.",
+      "action": "Build a promotion"
+    },
+    "noResults": {
+      "title": "No matching promotions",
+      "description": "Try a different search or filter."
+    },
+    "toast": {
+      "duplicated": "Promotion duplicated",
+      "archived": "Promotion archived",
+      "restored": "Promotion restored",
+      "deleted": "Promotion deleted"
+    },
+    "dialog": {
+      "title": "Save promotion",
+      "updateTitle": "Update saved promotion",
+      "description": "Saved only in this browser. Nothing is published or enforced at your shop.",
+      "name": "Promotion name",
+      "descriptionField": "Description (optional)",
+      "start": "Start date",
+      "end": "End date",
+      "periodInvalid": "Enter both dates, with the end date on or after the start date.",
+      "statusLabel": "Save status",
+      "readyHint": "The plan was calculated successfully, so it can be saved as Ready.",
+      "draftOnlyHint": "Without a successful profit calculation this can only be saved as a Draft.",
+      "snapshotNote": "Figures are stored as a dated snapshot and are re-checked against your products later.",
+      "saveDraft": "Save as Draft",
+      "saveReady": "Save Promotion",
+      "saved": "Promotion saved in this browser",
+      "updated": "Saved promotion updated"
+    },
+    "errors": {
+      "SAVED_NOT_FOUND": "This saved promotion no longer exists.",
+      "SAVED_DATA_INVALID": "Saved promotion data in this browser is damaged and was not changed.",
+      "SAVED_STORAGE_UNAVAILABLE": "Browser storage is unavailable.",
+      "SAVED_WRITE_FAILED": "Could not save. Browser storage may be full or blocked.",
+      "SAVED_INVALID": "Some promotion details are invalid.",
+      "READY_NOT_ALLOWED": "Only a successfully calculated promotion can be marked Ready.",
+      "PERIOD_INVALID": "Check the campaign dates.",
+      "NO_SCENARIO": "This draft has no saved calculation to repeat. Open it in the builder and check profit first.",
+      "PRODUCT_ARCHIVED": "A product in this promotion is archived. Review the promotion in the builder.",
+      "PRODUCT_NOT_FOUND": "A product in this promotion was deleted. Review the promotion in the builder.",
+      "INVALID_DRAFT": "This promotion cannot be opened in the builder.",
+      "DRAFT_SAVE_FAILED": "Could not save the builder draft.",
+      "DRAFT_DATA_INVALID": "The current builder draft is damaged.",
+      "corruptHint": "Your data was left untouched. Restore a backup in Settings, or contact support before clearing browser data.",
+      "productsUnreadable": "Product records could not be read, so calculation freshness cannot be checked."
+    }
+  },
+  "poster": {
+    "title": "Poster Maker.",
+    "description": "Create a promotion poster for your business in a few steps, boss.",
+    "source": "Poster content source",
+    "manualSource": "Manual poster (not financially validated)",
+    "builderSource": "Current builder check: {{name}}",
+    "invalidPromotion": "The requested saved promotion was not found. Choose a source below.",
+    "verified": "Offer figures match the last successful calculation.",
+    "revalidate": "Offer needs revalidation — figures were edited or products changed.",
+    "manualNotice": "Manually entered content. Prices and claims are not financially validated.",
+    "backToBuilder": "Review the offer",
+    "privateSummary": "Private financial summary",
+    "privateNote": "Visible only to you. Never included in the poster image.",
+    "aiCopy": "Reviewed AI-assisted copy",
+    "savedCopy": "Saved marketing copy",
+    "copyPicks": {
+      "title": "Use title",
+      "shortDescription": "Use short description",
+      "customerFacingCopy": "Use customer copy",
+      "callToAction": "Use call to action",
+      "offerConditions": "Use conditions"
+    },
+    "sections": {
+      "template": "Template",
+      "format": "Format",
+      "content": "Content",
+      "colours": "Colours",
+      "typography": "Typography",
+      "photos": "Product photos"
+    },
+    "formats": {
+      "igSquare": "Instagram Square",
+      "igPortrait": "Instagram Portrait",
+      "igStory": "Instagram Story",
+      "waStatus": "WhatsApp Status",
+      "landscape": "Landscape",
+      "a4Portrait": "A4 Portrait"
+    },
+    "a4Note": "Pixel size approximates A4 at 300 DPI. No print DPI metadata is embedded in the file.",
+    "fields": {
+      "businessName": "Business name",
+      "headline": "Headline",
+      "description": "Supporting description",
+      "productNames": "Product names (one per line)",
+      "price": "Promotional price",
+      "originalPrice": "Original price (only if genuine)",
+      "savings": "Customer savings",
+      "dates": "Campaign dates",
+      "conditions": "Offer conditions",
+      "cta": "Call to action",
+      "contact": "Contact (optional)"
+    },
+    "onePerLine": "One condition per line. Conditions are never cut off — shorten them if they do not fit.",
+    "palettes": {
+      "template": "Template colours",
+      "original": "Jual Lah Original",
+      "midnight": "Midnight",
+      "softCream": "Soft Cream",
+      "boldOrange": "Bold Orange",
+      "custom": "Merchant Custom"
+    },
+    "colours": {
+      "background": "Background",
+      "text": "Primary text",
+      "accent": "Accent",
+      "pricePanel": "Price panel"
+    },
+    "hexLabel": "{{field}} hex colour",
+    "typography": {
+      "headlineScale": "Headline size ({{value}}%)",
+      "bodyScale": "Body text size ({{value}}%)",
+      "headlineScaleLabel": "Headline size",
+      "bodyScaleLabel": "Body text size",
+      "left": "Align left",
+      "center": "Align centre",
+      "weight700": "Bold",
+      "weight800": "Extra bold",
+      "uppercase": "Uppercase headline"
+    },
+    "noPhotoSlots": "This template has no photo area.",
+    "photoRules": "JPEG, PNG or WebP, up to 5 MB. Photos stay on this device.",
+    "photoSlot": "Photo {{index}}",
+    "addPhoto": "Add photo",
+    "replacePhoto": "Replace",
+    "removePhoto": "Remove photo",
+    "photoMissing": "Photo missing",
+    "fit": {
+      "fit": "Fit",
+      "fill": "Fill"
+    },
+    "focusX": "Horizontal position",
+    "focusY": "Vertical position",
+    "sessionOnlyPhotos": "Photos could not be stored permanently in this browser. They will disappear when you close the page.",
+    "missingPhotos": "{{count}} saved photo(s) could not be found on this device. Remove or re-add them before exporting.",
+    "previewLabel": "Poster preview, exported at {{width}} × {{height}} pixels",
+    "previewUnavailable": "Preview is unavailable in this browser.",
+    "exportSize": "Export size: {{width}} × {{height}} px",
+    "reviewConfirm": "I have reviewed the poster. Every price, saving, date and condition is true for my shop.",
+    "exportType": "Image type",
+    "types": {
+      "png": "PNG",
+      "jpeg": "JPG"
+    },
+    "quality": "JPG quality: {{value}}%",
+    "qualityLabel": "JPG quality",
+    "download": "Download image",
+    "saveSettings": "Save poster settings",
+    "builderSaveHint": "Save the promotion first to keep these poster settings.",
+    "downloadNote": "Your browser handles the download. Check your downloads folder to confirm the file was saved.",
+    "labels": {
+      "savings": "Save",
+      "cta": "Order now!"
+    },
+    "toast": {
+      "settingsSaved": "Poster settings saved in this browser",
+      "downloadStarted": "Image generated — download started"
+    },
+    "issues": {
+      "HEADLINE_REQUIRED": "Add a headline.",
+      "LOW_CONTRAST": "Text may be hard to read on this background. Choose stronger contrast.",
+      "UNVERIFIED_PRICE": "This price is manually entered and not financially validated.",
+      "UNVERIFIED_ORIGINAL_PRICE": "Only show an original price you genuinely charged.",
+      "FINANCIAL_TERMS_EDITED": "Price or savings differ from the calculated offer. Revalidate in the builder.",
+      "STALE_FINANCIALS": "Products changed since the last calculation. Recalculate before sharing.",
+      "TEXT_OVERFLOW": "Text does not fit: {{fields}}. Shorten it to export.",
+      "CLAIM_REVIEW": "Check that “{{phrase}}” is genuine. Automatic checks cannot catch every misleading claim."
+    },
+    "errors": {
+      "IMAGE_TOO_LARGE": "Photo is larger than 5 MB.",
+      "IMAGE_UNSUPPORTED": "Only JPEG, PNG or WebP photos are supported.",
+      "IMAGE_DECODE_FAILED": "This photo could not be read.",
+      "IMAGE_DIMENSIONS_TOO_LARGE": "Photo dimensions are too large.",
+      "ASSET_STORAGE_UNAVAILABLE": "Photo storage is unavailable in this browser.",
+      "ASSET_WRITE_FAILED": "The photo could not be stored.",
+      "ASSET_NOT_FOUND": "Photo not found on this device.",
+      "settingsSaveFailed": "Poster settings could not be saved. Your poster is still open."
+    },
+    "exportErrors": {
+      "INVALID_CONFIGURATION": "Fix the highlighted poster issues, then try again.",
+      "MISSING_IMAGE": "A photo is missing. Remove or re-add it, then try again.",
+      "FONT_UNAVAILABLE": "Fonts could not load. Refresh the page and try again.",
+      "CANVAS_UNAVAILABLE": "This browser cannot render images. Try another browser.",
+      "CANVAS_RENDER_FAILED": "Rendering failed. Try a smaller format such as Instagram Portrait.",
+      "BLOB_FAILED": "The image could not be generated, possibly due to memory limits. Try a smaller format or JPG.",
+      "DOWNLOAD_UNSUPPORTED": "Downloads are not supported in this browser."
+    }
   }
 }

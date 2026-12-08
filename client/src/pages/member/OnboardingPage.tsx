@@ -1,10 +1,6 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import {
-  Utensils, CupSoda, Cookie, Shirt, Gem, ShoppingBasket, Sparkles, HandHeart, Wrench, Store,
-  type LucideIcon,
-} from 'lucide-react';
 import { useWorkspaceStore } from '@/stores/workspace.store';
 import type { SalesGoalId } from '@jual-lah/shared';
 import { GOAL_IDS } from '@/features/promotions/constants.filters';
@@ -19,10 +15,7 @@ import { BUSINESS_CATEGORIES, type BusinessCategoryId } from '@/constants/busine
 import { cn } from '@/lib/utils';
 import { toast } from 'sonner';
 import { LanguageSwitcher } from '@/components/common/language-switcher';
-
-const ICONS: Record<string, LucideIcon> = {
-  Utensils, CupSoda, Cookie, Shirt, Gem, ShoppingBasket, Sparkles, HandHeart, Wrench, Store,
-};
+import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from '@/components/ui/select';
 
 /**
  * Lightweight first-time business setup (single page, skippable).
@@ -67,27 +60,27 @@ export default function OnboardingPage(): JSX.Element {
           <p className="relative z-10 text-small-text font-bold">jual lah!</p>
         </Card>
 
-        <Card variant="cream-light" padding="lg" className="gap-5">
+        <Card variant="cream-light" padding="none" className="flex flex-col gap-6 p-5 pb-6 sm:p-6 lg:p-8">
           <div className="flex flex-col gap-1.5">
             <h1 className="text-page-heading">{t('onboarding.title')}</h1>
             <p className="text-small-text text-muted-foreground">{t('onboarding.subtitle')}</p>
           </div>
 
-          <div className="flex flex-col gap-4">
-            <TextField
+          <div className="flex flex-col gap-6">
+            <div className="[&>div]:gap-2"><TextField
               label={t('onboarding.businessName')}
               value={businessName}
               onChange={(e) => setBusinessName(e.target.value)}
               placeholder={t('onboarding.businessNamePlaceholder')}
               hint={t('onboarding.optionalHint')}
               maxLength={120}
-            />
+            /></div>
 
-            <fieldset className="flex flex-col gap-2">
+            <fieldset className="flex flex-col gap-3">
               <legend className="text-small-heading">{t('onboarding.categoryLabel')}</legend>
-              <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+              <div className="grid grid-cols-2 gap-3 min-[360px]:grid-cols-3">
                 {BUSINESS_CATEGORIES.map((item) => {
-                  const Icon = ICONS[item.icon] ?? Store;
+                  const Icon = item.icon;
                   const selected = category === item.id;
                   return (
                     <button
@@ -96,32 +89,35 @@ export default function OnboardingPage(): JSX.Element {
                       aria-pressed={selected}
                       onClick={() => setCategory(selected ? null : item.id)}
                       className={cn(
-                        'flex min-h-[76px] flex-col items-center justify-center gap-1.5 rounded-[var(--radius-card-sm)] border-2 p-2 text-caption font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                        'flex h-[108px] min-h-[100px] min-w-0 flex-col items-center justify-center gap-2.5 rounded-[20px] border-[1.5px] px-3 py-4 text-center text-[14px] font-semibold leading-[1.4] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary focus-visible:ring-offset-2',
                         selected
-                          ? 'border-accent bg-brand-cream text-brand-black'
-                          : 'border-border bg-card text-foreground hover:bg-brand-cream',
+                          ? 'border-brand-primary bg-brand-cream text-brand-black'
+                          : 'border-border bg-brand-cream-light text-brand-black hover:bg-brand-cream',
                       )}
                     >
-                      <Icon className="size-6" aria-hidden />
-                      {t(`categories.${item.labelKey}`)}
+                      <Icon className="size-6 shrink-0" aria-hidden />
+                      <span className="min-w-0 max-w-full break-words">{t(`categories.${item.labelKey}`)}</span>
                     </button>
                   );
                 })}
               </div>
             </fieldset>
-            <label className="flex flex-col gap-2 text-small-text font-semibold">
-              {t('localWorkspace.salesGoal')}
-              <select value={goal ?? ''} onChange={(event) => setGoal(event.target.value ? event.target.value as SalesGoalId : null)} className="min-h-11 rounded-lg border border-border bg-card px-3">
-                <option value="">{t('localWorkspace.optional')}</option>
-                {GOAL_IDS.map((item) => <option key={item.id} value={item.id}>{t(`promotions.goals.${item.labelKey}`)}</option>)}
-              </select>
-            </label>
+            <div className="flex flex-col gap-2 text-small-text font-semibold">
+              <span id="onboarding-goal-label">{t('localWorkspace.salesGoal')}</span>
+              <Select value={goal ?? 'optional'} onValueChange={(value) => setGoal(value === 'optional' ? null : value as SalesGoalId)}>
+                <SelectTrigger aria-labelledby="onboarding-goal-label"><SelectValue placeholder={t('localWorkspace.optional')} /></SelectTrigger>
+                <SelectContent side="bottom" sideOffset={8} collisionPadding={8}>
+                  <SelectItem value="optional">{t('localWorkspace.optional')}</SelectItem>
+                  {GOAL_IDS.map((item) => <SelectItem key={item.id} value={item.id}>{t(`promotions.goals.${item.labelKey}`)}</SelectItem>)}
+                </SelectContent>
+              </Select>
+            </div>
           </div>
 
-          <div className="flex flex-col gap-2 sm:flex-row sm:justify-end">
+          <div className="grid grid-cols-2 gap-3 sm:flex sm:justify-end">
             <Button
               variant="outline"
-              size="lg"
+              className="h-12 min-h-12 w-full rounded-full border-[1.5px] border-brand-black bg-transparent px-6 py-3 text-sm font-semibold text-brand-black sm:w-auto"
               disabled={submitting}
               onClick={() => void finish('skipped')}
             >
@@ -129,7 +125,7 @@ export default function OnboardingPage(): JSX.Element {
             </Button>
             <Button
               variant="primary"
-              size="lg"
+              className="h-12 min-h-12 w-full rounded-full bg-brand-black px-6 py-3 text-sm font-semibold text-brand-cream-light sm:w-auto"
               loading={submitting}
               onClick={() => void finish('completed')}
             >

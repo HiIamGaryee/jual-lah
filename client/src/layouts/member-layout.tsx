@@ -7,8 +7,8 @@ import { useTranslation } from 'react-i18next';
 /**
  * Member workspace layout.
  *
- * Desktop (md+): fixed 248px black sidebar; the main workspace scrolls
- * independently (sidebar is `h-dvh sticky` and never scrolls with content).
+ * Desktop (md+): the sidebar owns its width; the remaining workspace scrolls
+ * independently without expanding the document.
  * Mobile: compact top header comes from pages via MemberHeader; floating
  * black bottom navigation with safe-area support; extra bottom padding
  * prevents content being covered.
@@ -19,18 +19,18 @@ export function MemberLayout(): JSX.Element {
   const { t } = useTranslation('common');
   const persistenceStatus = useWorkspaceStore((state) => state.persistenceStatus);
   return (
-    <div className="flex min-h-dvh bg-brand-cream">
-      <div className="sticky top-0 hidden h-dvh md:flex">
+    <div className="flex h-dvh w-full min-w-0 bg-brand-cream">
+      <div className="hidden h-full shrink-0 md:flex">
         <MemberSidebar />
       </div>
-      <div className="flex min-h-dvh flex-1 flex-col">
-        <main className="flex-1 px-4 pb-32 pt-4 xs:px-5 md:px-6 md:pb-10 lg:px-8">
+      <main className="min-w-0 flex-1 overflow-y-auto">
+        <div className="mx-auto w-full min-w-0 max-w-[1600px] px-4 pb-[calc(112px+env(safe-area-inset-bottom,0px))] pt-4 md:px-6 md:pb-10 xl:px-8">
           {(persistenceStatus === 'invalid' || persistenceStatus === 'unavailable' || persistenceStatus === 'write-failed') && (
             <p role="alert" className="mb-4 rounded-lg bg-feedback-error-surface p-3 text-small-text text-feedback-error">{t('localWorkspace.storageError')}</p>
           )}
           <Outlet />
-        </main>
-      </div>
+        </div>
+      </main>
       <MobileBottomNavigation />
     </div>
   );

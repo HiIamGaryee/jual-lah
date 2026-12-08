@@ -22,10 +22,10 @@ export function MobileBottomNavigation(): JSX.Element {
       aria-label={t('member.nav.home')}
       className="fixed inset-x-4 bottom-0 z-40 mb-4 pb-[env(safe-area-inset-bottom,0px)] sm:hidden"
     >
-      <div className="flex h-[68px] items-center justify-between rounded-[var(--radius-nav)] bg-brand-black px-3 shadow-[var(--shadow-level-2)]">
-        <ul className="flex flex-1 items-center justify-around">
+      <div className="flex h-[68px] min-w-0 items-center justify-between rounded-[var(--radius-nav)] bg-brand-black px-2 shadow-[var(--shadow-level-2)]">
+        <ul className="flex min-w-0 flex-1 items-center justify-around">
           {regularItems.slice(0, 2).map((item) => (
-            <li key={item.id}>
+            <li key={item.id} className="min-w-0 flex-1">
               <MobileNavItem item={item} label={t(`member.nav.${item.labelKey}`)} />
             </li>
           ))}
@@ -35,14 +35,14 @@ export function MobileBottomNavigation(): JSX.Element {
             to={builderItem.route}
             end
             aria-label={t('member.nav.builder')}
-            className="mx-2 flex size-14 shrink-0 items-center justify-center rounded-full bg-accent text-brand-black shadow-[var(--shadow-level-1)] transition-transform active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            className="mx-1 flex size-14 shrink-0 items-center justify-center rounded-full bg-accent text-brand-black shadow-[var(--shadow-level-1)] transition-transform active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
             <Plus className="size-7" aria-hidden />
           </NavLink>
         )}
-        <ul className="flex flex-1 items-center justify-around">
+        <ul className="flex min-w-0 flex-1 items-center justify-around">
           {regularItems.slice(2).map((item) => (
-            <li key={item.id}>
+            <li key={item.id} className="min-w-0 flex-1">
               <MobileNavItem item={item} label={t(`member.nav.${item.labelKey}`)} />
             </li>
           ))}
@@ -66,7 +66,7 @@ function MobileNavItem({
       end={item.route === '/app'}
       className={({ isActive }) =>
         cn(
-          'flex min-h-11 w-16 flex-col items-center justify-center gap-0.5 rounded-[var(--radius-card-sm)] text-caption font-medium leading-tight transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+          'flex min-h-11 w-full min-w-0 flex-col items-center justify-center gap-0.5 rounded-[var(--radius-card-sm)] text-caption font-medium leading-tight transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
           isActive ? 'text-accent' : 'text-brand-cream',
         )
       }

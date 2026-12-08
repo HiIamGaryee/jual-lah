@@ -96,7 +96,6 @@
     "summary": {
       "products": "Produk Saya",
       "saved": "Promo Disimpan",
-      "modulePending": "Modul ini akan tersedia tidak lama lagi.",
       "viewProducts": "Lihat Produk",
       "viewSaved": "Lihat Promo"
     },
@@ -110,7 +109,7 @@
       "attractDesc": "Pelanggan baru",
       "moreProfit": "Untung Lebih",
       "moreProfitDesc": "Jaga margin",
-      "pendingNote": "Idea promo berasaskan peraturan tersedia sekarang. Cadangan AI masih menunggu Langkah 12.",
+      "pendingNote": "Idea promo berasaskan peraturan tersedia. Bantuan AI hanya tersedia apabila perkhidmatan dikonfigurasi dan diaktifkan.",
       "goal_increase_sales_volume": "Jual Lebih",
       "goal_clear_inventory": "Habiskan Stok",
       "goal_attract_new_customers": "Tarik Customer",
@@ -132,7 +131,7 @@
     },
     "savedPreview": {
       "title": "Promo Saya",
-      "pendingDesc": "Promo yang disimpan akan muncul di sini selepas modul disimpan dilaksanakan (Langkah 13)."
+      "emptyDesc": "Belum ada promo tersimpan. Simpan satu daripada semakan untung untuk melihatnya di sini."
     },
     "help": {
       "title": "Baru nak mula?",
@@ -1128,7 +1127,7 @@
     "workspaceId": "ID ruang niaga",
     "persistence": "Status storan",
     "backupTitle": "Sandaran dan pemulihan",
-    "backupNotice": "Eksport sandaran JSON sebelum mengosongkan data pelayar. Import akan menggantikan ruang niaga dan produk selepas pengesahan.",
+    "backupNotice": "Promo tersimpan disimpan dalam pelayar ini bersama produk boss. Eksport sandaran JSON sebelum membersihkan data pelayar. Foto poster tidak disertakan dalam fail sandaran.",
     "export": "Eksport sandaran",
     "import": "Import sandaran",
     "exportFailed": "Data tempatan tidak dapat dieksport.",
@@ -1147,7 +1146,10 @@
       "unavailable": "Storan pelayar tidak tersedia",
       "write-failed": "Perubahan tidak disimpan"
     },
-    "missingDraftProducts": "Draf mempunyai {{count}} rujukan produk yang tiada. Betulkan pilihan selepas import."
+    "missingDraftProducts": "Draf mempunyai {{count}} rujukan produk yang tiada. Betulkan pilihan selepas import.",
+    "savedCount": "Promo tersimpan",
+    "notInBackup": "Tidak disertakan (sandaran lama — promo tersimpan semasa dikekalkan)",
+    "photosNotIncluded": "{{count}} rujukan foto poster dijumpai. Fail foto tidak disertakan dalam sandaran JSON; tambah semula selepas import."
   },
   "knowledgeReferences": {
     "title": "Inspirasi Promo.",
@@ -1257,10 +1259,31 @@
     "title": "Cadangan AI",
     "disclosure": "Jika boss jana cadangan AI, nama produk terpilih, kos, harga, jenis bisnes, matlamat dan kekangan akan dihantar kepada penyedia AI. Tiada data dihantar sehingga boss tekan butang di bawah.",
     "reviewNotice": "Semak semua ayat promosi sebelum digunakan. Kiraan kewangan dibuat oleh aplikasi, bukan AI.",
-    "generate": "Jana Promo AI", "cancel": "Batal", "requesting": "Meminta cadangan AI…", "copy": "Salin teks", "copyLabel": "Teks promosi", "caption": "Kapsyen media sosial", "cta": "Seruan tindakan", "details": "Syarat dan langkah", "conditions": "Syarat", "steps": "Langkah", "assumptions": "Andaian", "psychology": "Konsep pengguna", "references": "Rujukan bisnes", "warnings": "Peringatan",
+    "generate": "Jana Promo AI",
+    "cancel": "Batal",
+    "requesting": "Meminta cadangan AI…",
+    "copy": "Salin teks",
+    "copyLabel": "Teks promosi",
+    "caption": "Kapsyen media sosial",
+    "cta": "Seruan tindakan",
+    "details": "Syarat dan langkah",
+    "conditions": "Syarat",
+    "steps": "Langkah",
+    "assumptions": "Andaian",
+    "psychology": "Konsep pengguna",
+    "references": "Rujukan bisnes",
+    "warnings": "Peringatan",
     "usage": "Token penyedia: masuk {{input}}, keluar {{output}}",
     "fallback": "AI tidak tersedia sekarang. Cadangan berdasarkan peraturan masih boleh digunakan.",
-    "errors": { "AI_DISABLED": "AI belum diaktifkan. Cadangan berdasarkan peraturan masih boleh digunakan.", "AI_GUARD_NOT_READY": "AI belum tersedia untuk penggunaan awam.", "AI_NOT_CONFIGURED": "AI belum dikonfigurasi.", "AI_RATE_LIMITED": "Had penggunaan AI telah dicapai. Cuba lagi kemudian.", "AI_TIMEOUT": "Permintaan AI tamat masa.", "AI_INVALID_RESPONSE": "Jawapan AI tidak sah. Cadangan tempatan masih tersedia.", "AI_CANCELLED": "Permintaan dibatalkan. Permintaan yang sudah dihantar mungkin masih digunakan oleh penyedia." }
+    "errors": {
+      "AI_DISABLED": "AI belum diaktifkan. Cadangan berdasarkan peraturan masih boleh digunakan.",
+      "AI_GUARD_NOT_READY": "AI belum tersedia untuk penggunaan awam.",
+      "AI_NOT_CONFIGURED": "AI belum dikonfigurasi.",
+      "AI_RATE_LIMITED": "Had penggunaan AI telah dicapai. Cuba lagi kemudian.",
+      "AI_TIMEOUT": "Permintaan AI tamat masa.",
+      "AI_INVALID_RESPONSE": "Jawapan AI tidak sah. Cadangan tempatan masih tersedia.",
+      "AI_CANCELLED": "Permintaan dibatalkan. Permintaan yang sudah dihantar mungkin masih digunakan oleh penyedia."
+    }
   },
   "promptPreview": {
     "title": "Prompt Preview",
@@ -1276,5 +1299,295 @@
     "estimateNotice": "Anggaran token sahaja; had model ILMU belum disahkan.",
     "OPTIONAL_CONTEXT_REDUCED": "Konteks pilihan diringkaskan untuk mematuhi had saiz.",
     "summary": "Versi {{version}} · {{products}} produk · {{rules}} peraturan · {{psychology}} konsep · {{references}} rujukan · {{candidates}} calon · ~{{tokens}} token"
+  },
+  "saved": {
+    "title": "Promo Tersimpan.",
+    "description": "Simpan dan urus semua promo bisnes boss.",
+    "summaryLabel": "Ringkasan promo tersimpan",
+    "summary": {
+      "active": "Promo aktif",
+      "ready": "Sedia",
+      "draft": "Draf",
+      "archived": "Diarkib"
+    },
+    "search": "Cari promo tersimpan",
+    "searchPlaceholder": "Cari ikut nama, produk atau jenis",
+    "statusFilter": "Tapis ikut status",
+    "typeFilter": "Tapis ikut jenis promo",
+    "allTypes": "Semua jenis promo",
+    "sortLabel": "Susun promo",
+    "status": {
+      "all": "Semua",
+      "draft": "Draf",
+      "ready": "Sedia",
+      "archived": "Diarkib"
+    },
+    "sort": {
+      "updated_desc": "Terkini dikemas kini",
+      "created_desc": "Terkini dicipta",
+      "name_asc": "Nama A–Z",
+      "name_desc": "Nama Z–A"
+    },
+    "freshness": {
+      "current": "Pengiraan terkini",
+      "outdated": "Pengiraan mungkin lapuk",
+      "needs_review": "Perlu semakan",
+      "not_calculated": "Belum dikira"
+    },
+    "source": {
+      "manual": "Dicipta secara manual",
+      "rule_based": "Daripada cadangan berasaskan peraturan",
+      "ai_assisted": "Daripada cadangan dibantu AI (disemak oleh boss)"
+    },
+    "fields": {
+      "price": "Harga promo",
+      "contribution": "Sumbangan",
+      "margin": "Margin sumbangan",
+      "lastContribution": "Sumbangan terakhir",
+      "lastMargin": "Margin terakhir",
+      "totalCost": "Jumlah kos berubah",
+      "period": "Tempoh",
+      "updated": "Dikemas kini",
+      "cost": "kos",
+      "sellingPrice": "harga"
+    },
+    "actions": {
+      "view": "Lihat",
+      "edit": "Sunting",
+      "duplicate": "Salin",
+      "recalculate": "Kira Semula",
+      "poster": "Cipta Poster",
+      "archive": "Arkib",
+      "restore": "Pulihkan",
+      "delete": "Padam",
+      "savePromotion": "Simpan Promo",
+      "saveDraft": "Simpan sebagai Draf",
+      "createPoster": "Cipta Poster"
+    },
+    "actionsLabel": "Tindakan untuk {{name}}",
+    "copySuffix": "(salinan)",
+    "noBlocks": "Belum ada blok promo",
+    "noDescription": "Tiada penerangan.",
+    "changedProducts": "Produk berubah sejak pengiraan terakhir",
+    "missingProducts": "Produk dipadam (nama asal disimpan)",
+    "archivedProducts": "Produk diarkib",
+    "snapshot": {
+      "title": "Pengiraan sejarah pada {{date}}",
+      "note": "Ini rekod simpanan, bukan keputusan semasa. Kira semula sebelum bergantung padanya."
+    },
+    "recalc": {
+      "title": "Dikira semula dengan produk semasa",
+      "description": "Enjin kewangan dijalankan semula menggunakan kos dan harga produk semasa.",
+      "previous": "Sumbangan sebelum",
+      "current": "Sumbangan terkini",
+      "notCalculated": "Tawaran tidak dapat dikira sepenuhnya dengan produk semasa. Ia disimpan sebagai draf.",
+      "priceUnchanged": "Harga promo dan tetapan tawaran boss tidak diubah."
+    },
+    "delete": {
+      "title": "Padam promo tersimpan ini?",
+      "description": "“{{name}}” akan dibuang daripada pelayar ini. Produk dan promo lain tidak terjejas. Foto poster yang hanya digunakan oleh promo ini turut dibuang."
+    },
+    "edit": {
+      "title": "Ganti draf pembina semasa?",
+      "description": "Membuka promo ini dalam pembina akan menggantikan draf yang sedang boss kerjakan.",
+      "confirm": "Buka dalam pembina"
+    },
+    "empty": {
+      "title": "Belum ada promo tersimpan",
+      "description": "Bina promo, semak untung, kemudian simpan di sini.",
+      "action": "Bina promo"
+    },
+    "noResults": {
+      "title": "Tiada promo sepadan",
+      "description": "Cuba carian atau tapisan lain."
+    },
+    "toast": {
+      "duplicated": "Promo disalin",
+      "archived": "Promo diarkib",
+      "restored": "Promo dipulihkan",
+      "deleted": "Promo dipadam"
+    },
+    "dialog": {
+      "title": "Simpan promo",
+      "updateTitle": "Kemas kini promo tersimpan",
+      "description": "Disimpan dalam pelayar ini sahaja. Tiada apa-apa diterbitkan atau dikuatkuasakan di kedai.",
+      "name": "Nama promo",
+      "descriptionField": "Penerangan (pilihan)",
+      "start": "Tarikh mula",
+      "end": "Tarikh tamat",
+      "periodInvalid": "Masukkan kedua-dua tarikh, dengan tarikh tamat pada atau selepas tarikh mula.",
+      "statusLabel": "Status simpanan",
+      "readyHint": "Pelan berjaya dikira, jadi ia boleh disimpan sebagai Sedia.",
+      "draftOnlyHint": "Tanpa pengiraan untung yang berjaya, ia hanya boleh disimpan sebagai Draf.",
+      "snapshotNote": "Angka disimpan sebagai rekod bertarikh dan akan disemak semula dengan produk boss kemudian.",
+      "saveDraft": "Simpan sebagai Draf",
+      "saveReady": "Simpan Promo",
+      "saved": "Promo disimpan dalam pelayar ini",
+      "updated": "Promo tersimpan dikemas kini"
+    },
+    "errors": {
+      "SAVED_NOT_FOUND": "Promo tersimpan ini sudah tiada.",
+      "SAVED_DATA_INVALID": "Data promo tersimpan dalam pelayar ini rosak dan tidak diubah.",
+      "SAVED_STORAGE_UNAVAILABLE": "Storan pelayar tidak tersedia.",
+      "SAVED_WRITE_FAILED": "Tidak dapat menyimpan. Storan pelayar mungkin penuh atau disekat.",
+      "SAVED_INVALID": "Sesetengah butiran promo tidak sah.",
+      "READY_NOT_ALLOWED": "Hanya promo yang berjaya dikira boleh ditanda Sedia.",
+      "PERIOD_INVALID": "Semak tarikh kempen.",
+      "NO_SCENARIO": "Draf ini tiada pengiraan tersimpan untuk diulang. Buka dalam pembina dan semak untung dahulu.",
+      "PRODUCT_ARCHIVED": "Satu produk dalam promo ini telah diarkib. Semak promo dalam pembina.",
+      "PRODUCT_NOT_FOUND": "Satu produk dalam promo ini telah dipadam. Semak promo dalam pembina.",
+      "INVALID_DRAFT": "Promo ini tidak dapat dibuka dalam pembina.",
+      "DRAFT_SAVE_FAILED": "Tidak dapat menyimpan draf pembina.",
+      "DRAFT_DATA_INVALID": "Draf pembina semasa rosak.",
+      "corruptHint": "Data boss tidak diusik. Pulihkan sandaran di Tetapan sebelum membersihkan data pelayar.",
+      "productsUnreadable": "Rekod produk tidak dapat dibaca, jadi status pengiraan tidak dapat disemak."
+    }
+  },
+  "poster": {
+    "title": "Pembuat Poster.",
+    "description": "Cipta poster promo bisnes boss dalam beberapa langkah.",
+    "source": "Sumber kandungan poster",
+    "manualSource": "Poster manual (tidak disahkan dari segi kewangan)",
+    "builderSource": "Semakan pembina semasa: {{name}}",
+    "invalidPromotion": "Promo tersimpan yang diminta tidak dijumpai. Pilih sumber di bawah.",
+    "verified": "Angka tawaran sepadan dengan pengiraan terakhir yang berjaya.",
+    "revalidate": "Tawaran perlu disahkan semula — angka disunting atau produk berubah.",
+    "manualNotice": "Kandungan dimasukkan secara manual. Harga dan dakwaan tidak disahkan dari segi kewangan.",
+    "backToBuilder": "Semak tawaran",
+    "privateSummary": "Ringkasan kewangan peribadi",
+    "privateNote": "Hanya boss boleh lihat. Tidak sekali-kali dimasukkan dalam imej poster.",
+    "aiCopy": "Teks dibantu AI yang telah disemak",
+    "savedCopy": "Teks pemasaran tersimpan",
+    "copyPicks": {
+      "title": "Guna tajuk",
+      "shortDescription": "Guna penerangan ringkas",
+      "customerFacingCopy": "Guna teks pelanggan",
+      "callToAction": "Guna seruan tindakan",
+      "offerConditions": "Guna syarat"
+    },
+    "sections": {
+      "template": "Templat",
+      "format": "Format",
+      "content": "Kandungan",
+      "colours": "Warna",
+      "typography": "Tipografi",
+      "photos": "Foto produk"
+    },
+    "formats": {
+      "igSquare": "Instagram Segi Empat",
+      "igPortrait": "Instagram Potret",
+      "igStory": "Instagram Story",
+      "waStatus": "Status WhatsApp",
+      "landscape": "Landskap",
+      "a4Portrait": "A4 Potret"
+    },
+    "a4Note": "Saiz piksel menghampiri A4 pada 300 DPI. Tiada metadata DPI cetakan disertakan dalam fail.",
+    "fields": {
+      "businessName": "Nama bisnes",
+      "headline": "Tajuk",
+      "description": "Penerangan sokongan",
+      "productNames": "Nama produk (satu setiap baris)",
+      "price": "Harga promo",
+      "originalPrice": "Harga asal (hanya jika benar)",
+      "savings": "Penjimatan pelanggan",
+      "dates": "Tarikh kempen",
+      "conditions": "Syarat tawaran",
+      "cta": "Seruan tindakan",
+      "contact": "Hubungi (pilihan)"
+    },
+    "onePerLine": "Satu syarat setiap baris. Syarat tidak akan dipotong — pendekkan jika tidak muat.",
+    "palettes": {
+      "template": "Warna templat",
+      "original": "Jual Lah Asli",
+      "midnight": "Tengah Malam",
+      "softCream": "Krim Lembut",
+      "boldOrange": "Oren Padu",
+      "custom": "Pilihan Peniaga"
+    },
+    "colours": {
+      "background": "Latar",
+      "text": "Teks utama",
+      "accent": "Aksen",
+      "pricePanel": "Panel harga"
+    },
+    "hexLabel": "Warna hex {{field}}",
+    "typography": {
+      "headlineScale": "Saiz tajuk ({{value}}%)",
+      "bodyScale": "Saiz teks ({{value}}%)",
+      "headlineScaleLabel": "Saiz tajuk",
+      "bodyScaleLabel": "Saiz teks",
+      "left": "Jajar kiri",
+      "center": "Jajar tengah",
+      "weight700": "Tebal",
+      "weight800": "Sangat tebal",
+      "uppercase": "Tajuk huruf besar"
+    },
+    "noPhotoSlots": "Templat ini tiada ruang foto.",
+    "photoRules": "JPEG, PNG atau WebP, sehingga 5 MB. Foto kekal dalam peranti ini.",
+    "photoSlot": "Foto {{index}}",
+    "addPhoto": "Tambah foto",
+    "replacePhoto": "Ganti",
+    "removePhoto": "Buang foto",
+    "photoMissing": "Foto hilang",
+    "fit": {
+      "fit": "Muat",
+      "fill": "Penuh"
+    },
+    "focusX": "Kedudukan mendatar",
+    "focusY": "Kedudukan menegak",
+    "sessionOnlyPhotos": "Foto tidak dapat disimpan secara kekal dalam pelayar ini. Ia akan hilang apabila halaman ditutup.",
+    "missingPhotos": "{{count}} foto tersimpan tidak dijumpai pada peranti ini. Buang atau tambah semula sebelum muat turun.",
+    "previewLabel": "Pratonton poster, dieksport pada {{width}} × {{height}} piksel",
+    "previewUnavailable": "Pratonton tidak tersedia dalam pelayar ini.",
+    "exportSize": "Saiz eksport: {{width}} × {{height}} px",
+    "reviewConfirm": "Saya telah menyemak poster. Setiap harga, penjimatan, tarikh dan syarat adalah benar untuk kedai saya.",
+    "exportType": "Jenis imej",
+    "types": {
+      "png": "PNG",
+      "jpeg": "JPG"
+    },
+    "quality": "Kualiti JPG: {{value}}%",
+    "qualityLabel": "Kualiti JPG",
+    "download": "Muat turun imej",
+    "saveSettings": "Simpan tetapan poster",
+    "builderSaveHint": "Simpan promo dahulu untuk mengekalkan tetapan poster ini.",
+    "downloadNote": "Pelayar boss mengendalikan muat turun. Semak folder muat turun untuk memastikan fail disimpan.",
+    "labels": {
+      "savings": "Jimat",
+      "cta": "Order sekarang!"
+    },
+    "toast": {
+      "settingsSaved": "Tetapan poster disimpan dalam pelayar ini",
+      "downloadStarted": "Imej dijana — muat turun bermula"
+    },
+    "issues": {
+      "HEADLINE_REQUIRED": "Tambah tajuk.",
+      "LOW_CONTRAST": "Teks mungkin sukar dibaca pada latar ini. Pilih kontras lebih kuat.",
+      "UNVERIFIED_PRICE": "Harga ini dimasukkan secara manual dan tidak disahkan dari segi kewangan.",
+      "UNVERIFIED_ORIGINAL_PRICE": "Paparkan harga asal hanya jika benar-benar pernah dikenakan.",
+      "FINANCIAL_TERMS_EDITED": "Harga atau penjimatan berbeza daripada tawaran yang dikira. Sahkan semula dalam pembina.",
+      "STALE_FINANCIALS": "Produk berubah sejak pengiraan terakhir. Kira semula sebelum berkongsi.",
+      "TEXT_OVERFLOW": "Teks tidak muat: {{fields}}. Pendekkan untuk eksport.",
+      "CLAIM_REVIEW": "Pastikan “{{phrase}}” adalah benar. Semakan automatik tidak dapat mengesan semua dakwaan mengelirukan."
+    },
+    "errors": {
+      "IMAGE_TOO_LARGE": "Foto melebihi 5 MB.",
+      "IMAGE_UNSUPPORTED": "Hanya foto JPEG, PNG atau WebP disokong.",
+      "IMAGE_DECODE_FAILED": "Foto ini tidak dapat dibaca.",
+      "IMAGE_DIMENSIONS_TOO_LARGE": "Dimensi foto terlalu besar.",
+      "ASSET_STORAGE_UNAVAILABLE": "Storan foto tidak tersedia dalam pelayar ini.",
+      "ASSET_WRITE_FAILED": "Foto tidak dapat disimpan.",
+      "ASSET_NOT_FOUND": "Foto tidak dijumpai pada peranti ini.",
+      "settingsSaveFailed": "Tetapan poster tidak dapat disimpan. Poster boss masih dibuka."
+    },
+    "exportErrors": {
+      "INVALID_CONFIGURATION": "Betulkan isu poster yang ditanda, kemudian cuba lagi.",
+      "MISSING_IMAGE": "Satu foto hilang. Buang atau tambah semula, kemudian cuba lagi.",
+      "FONT_UNAVAILABLE": "Fon tidak dapat dimuatkan. Muat semula halaman dan cuba lagi.",
+      "CANVAS_UNAVAILABLE": "Pelayar ini tidak dapat menjana imej. Cuba pelayar lain.",
+      "CANVAS_RENDER_FAILED": "Penjanaan gagal. Cuba format lebih kecil seperti Instagram Potret.",
+      "BLOB_FAILED": "Imej tidak dapat dijana, mungkin kerana had memori. Cuba format lebih kecil atau JPG.",
+      "DOWNLOAD_UNSUPPORTED": "Muat turun tidak disokong dalam pelayar ini."
+    }
   }
 }

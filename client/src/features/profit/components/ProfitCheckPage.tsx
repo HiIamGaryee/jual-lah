@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
-import { ArrowLeft, Calculator, ChevronDown, ChevronUp } from 'lucide-react';
+import { ArrowLeft, Bookmark, Calculator, ChevronDown, ChevronUp, Image } from 'lucide-react';
 import { useDraftStatus, usePromotionBuilderDraft } from '@/features/builder/hooks/useBuilderDraftStore';
 import { useProfitEvaluation } from '../hooks/useProfitEvaluation';
 import { ProfitResultPanel, TracePanel } from './ProfitResultPanel';
@@ -15,6 +15,9 @@ import { purchasedQuantities } from '@/features/builder/utils/purchased-quantiti
 import { profitService } from '../services/profit.service';
 import type { SimulationResult } from '../types/profit.types';
 import { parseMoneySen } from '@/utils/money';
+import { SavePromotionDialog } from '@/features/saved-promotions/SavePromotionDialog';
+import { buildSavedPromotionInput, type EvaluationContext } from '@/features/saved-promotions/saved-promotions.service';
+import { setBuilderPosterSource } from '@/features/posters/poster.service';
 
 /**
  * /app/profit-check — financial validation of the Step 08 campaign draft.
@@ -38,6 +41,7 @@ export default function ProfitCheckPage(): JSX.Element {
   const [selectedTier, setSelectedTier] = useState('');
   const [acceptedAddOns, setAcceptedAddOns] = useState<string[]>([]);
   const [eligibilityConfirmed, setEligibilityConfirmed] = useState<Record<string, boolean>>({});
+  const [saveOpen, setSaveOpen] = useState(false);
 
   const evaluatedBlocks = useMemo(() => draft.combinationMode === 'combined' || draft.blocks.length === 1
     ? draft.blocks
@@ -91,6 +95,22 @@ export default function ProfitCheckPage(): JSX.Element {
       void profitService.simulate({ ...payload, additionalCosts: { ...payload.additionalCosts, campaignFixedExpenditureSen: parseMoneySen(campaignFixed) }, simulationInputs: { transactionCount: count } })
         .then(setSimulation).catch(() => setSimulationError(true));
     } catch { setSimulationError(true); }
+  };
+
+  const evaluationContext: EvaluationContext | null = evaluation.status === 'calculated' && evaluation.data && payload ? {
+    scenario: {
+      evaluatedBlockIds: evaluatedBlocks.map((block) => block.blockId), purchasedQuantities: scenarioQuantities,
+      selectedOfferBlockId: payload.scenario.selectedOfferBlockId, selectedTier: selectedTier || undefined, acceptedAddOns, eligibilityConfirmed,
+    },
+    targetMarginBps: payload.targetMarginBps, baselineTransactionCount: payload.baselineTransactionCount ?? null, result: evaluation.data.result,
+  } : null;
+
+  const createPoster = () => {
+    if (!evaluationContext) return;
+    const now = new Date().toISOString();
+    const base = buildSavedPromotionInput(draft, evaluationContext, draft.blocks[0]?.datasetVersion ?? 'unknown');
+    setBuilderPosterSource({ ...base, id: crypto.randomUUID(), schemaVersion: 1, campaignName: draft.name, campaignDescription: draft.description, campaignPeriod: draft.period, status: 'draft', createdAt: now, updatedAt: now });
+    navigate('/app/poster?source=builder');
   };
 
   // Draft missing (refresh / direct navigation) — honest recovery state.
@@ -204,10 +224,18 @@ export default function ProfitCheckPage(): JSX.Element {
         </dl>}
       </Card>}
 
-      {/* Compare action */}
-      <Button asChild variant="navy" size="lg" className="w-fit">
-        <a href="/app/compare">{t('profit.check.compareAction')}</a>
-      </Button>
+      <div className="flex flex-wrap gap-3">
+        <Button variant="primary" size="lg" onClick={() => setSaveOpen(true)} disabled={!evaluationContext}>
+          <Bookmark aria-hidden />{t('saved.actions.savePromotion')}
+        </Button>
+        <Button variant="brand" size="lg" onClick={createPoster} disabled={evaluationContext?.result.status !== 'calculated'}>
+          <Image aria-hidden />{t('saved.actions.createPoster')}
+        </Button>
+        <Button asChild variant="navy" size="lg">
+          <a href="/app/compare">{t('profit.check.compareAction')}</a>
+        </Button>
+      </div>
+      <SavePromotionDialog open={saveOpen} onOpenChange={setSaveOpen} draft={draft} evaluation={evaluationContext} />
     </div>
   );
 }

@@ -67,7 +67,7 @@ export function PageHeader({
           </ol>
         </nav>
       )}
-      <div className="flex flex-wrap items-start justify-between gap-3">
+      <div className="flex min-w-0 flex-wrap items-start justify-between gap-3">
         <div className="flex min-w-0 flex-col gap-1">
           {backTo && (
             <Link
@@ -84,7 +84,7 @@ export function PageHeader({
           <h1 className="text-page-heading">{title}</h1>
           {description && <p className="max-w-2xl text-body text-muted-foreground">{description}</p>}
         </div>
-        {action && <div className="flex shrink-0 items-center gap-2">{action}</div>}
+        {action && <div className="flex max-w-full min-w-0 flex-wrap items-center gap-2">{action}</div>}
       </div>
     </div>
   );

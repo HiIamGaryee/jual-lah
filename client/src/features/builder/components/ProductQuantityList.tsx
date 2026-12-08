@@ -96,7 +96,7 @@ export function ProductQuantityList({ value, onChange }: ProductQuantityListProp
             key={item.productId}
             className="flex flex-wrap items-center gap-3 rounded-[var(--radius-card-sm)] bg-card p-3"
           >
-            <div className="flex min-w-[140px] flex-1 flex-col">
+            <div className="flex min-w-0 flex-1 flex-col">
               <span className="text-small-text font-semibold">{product.name}</span>
               <span className="text-caption text-muted-foreground tabular-nums" data-financial>
                 {formatMoney(product.costPriceSen)} · {formatMoney(product.sellingPriceSen)}

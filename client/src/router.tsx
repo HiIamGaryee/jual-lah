@@ -5,7 +5,6 @@ import { ProtectedRoute } from '@/components/navigation/ProtectedRoute';
 import LandingPage from '@/pages/public/landing-page';
 import { PrivacyPage, TermsPage } from '@/pages/public/legal-pages';
 import { NotFoundPage } from '@/pages/errors/not-found-page';
-import { MemberPlaceholderPage } from '@/pages/member/member-placeholder-page';
 import { APP_ROUTES } from '@/config/app';
 import { safeMemberRedirect } from '@/features/auth/utils/safe-redirect';
 
@@ -25,6 +24,8 @@ const ProfitCheckPage = lazy(() => import('@/features/profit/components/ProfitCh
 const ComparePage = lazy(() => import('@/features/profit/components/ComparePage'));
 const ReferencesPage = lazy(() => import('@/features/knowledge/components/ReferencesPage'));
 const RecommendationsPage = lazy(() => import('@/features/recommendations/components/RecommendationsPage'));
+const SavedPromotionsPage = lazy(() => import('@/features/saved-promotions/SavedPromotionsPage'));
+const PosterMakerPage = lazy(() => import('@/features/posters/PosterMakerPage'));
 
 export function LegacyLoginRedirect(): JSX.Element {
   const [params] = useSearchParams();
@@ -83,16 +84,8 @@ export function AppRouter(): JSX.Element {
         { path: 'compare', element: <ComparePage /> },
         { path: 'references', element: <ReferencesPage /> },
         { path: 'recommendations', element: <RecommendationsPage /> },
-        // Reserved member routes share the placeholder foundation page.
-        ...(
-          [
-            'poster',
-            'saved',
-          ] as const
-        ).map((segment) => ({
-          path: segment,
-          element: <MemberPlaceholderPage />,
-        })),
+        { path: 'saved', element: <SavedPromotionsPage /> },
+        { path: 'poster', element: <PosterMakerPage /> },
       ],
     },
     // Dev-only showcase route; absent from production builds entirely.

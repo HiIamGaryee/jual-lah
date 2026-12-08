@@ -38,11 +38,8 @@ export function MemberSidebar(): JSX.Element {
   return (
     <aside
       className={cn(
-        'flex h-full w-full shrink-0 flex-col overflow-hidden bg-brand-black text-brand-cream md:w-[248px]',
-        collapsed && 'md:w-[76px]',
-        // Tablet: compact rail by default width behavior (md covers 768–1023)
-        'md:w-[76px] lg:w-[248px]',
-        collapsed ? 'lg:w-[76px]' : 'lg:w-[248px]',
+        'flex h-full w-[72px] shrink-0 flex-col overflow-hidden bg-brand-black text-brand-cream motion-safe:transition-[width] motion-reduce:transition-none',
+        collapsed ? 'lg:w-[72px]' : 'lg:w-[248px]',
       )}
       aria-label={t('member.nav.home')}
     >

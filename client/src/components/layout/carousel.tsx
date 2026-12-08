@@ -31,7 +31,7 @@ export function Carousel({
   };
 
   return (
-    <div className={cn('relative', className)}>
+    <div className={cn('relative w-full min-w-0 max-w-full', className)}>
       {showControls && (
         <div className="mb-2 flex justify-end gap-2">
           <Button variant="outline" size="icon-sm" aria-label={`${label}: sebelum`} onClick={() => scrollBy(-1)}>
@@ -46,7 +46,7 @@ export function Carousel({
         ref={trackRef}
         aria-label={label}
         tabIndex={0}
-        className="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        className="flex w-full min-w-0 max-w-full snap-x snap-mandatory gap-4 overflow-x-auto pb-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         style={{ scrollbarWidth: 'thin' }}
       >
         {React.Children.map(children, (child, index) => (

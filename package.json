@@ -19,7 +19,7 @@
     "dev:server": "npm run dev -w server",
     "build": "npm run build:client",
     "build:legacy": "npm run build -w shared && npm run build -w client && npm run build -w server",
-    "build:client": "npm run check:promotions && npm run build -w shared && npm run knowledge:check && npm run build -w client",
+    "build:client": "npm run check:promotions && npm run build -w client && npm run knowledge:check",
     "sync:promotions": "node scripts/promotion-data.mjs --sync",
     "check:promotions": "node scripts/promotion-data.mjs",
     "research:validate": "npm run build -w shared && node research/scripts/knowledge-data.mjs validate",

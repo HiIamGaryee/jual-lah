@@ -160,10 +160,10 @@ export function InlineAlert({
   return (
     <div
       role={kind === 'error' ? 'alert' : 'status'}
-      className={cn('flex items-start gap-2.5 rounded-[var(--radius-card-sm)] p-3.5 text-small-text font-medium', style.surface, style.text, className)}
+      className={cn('flex w-full min-w-0 items-start gap-2.5 rounded-2xl p-4 text-small-text font-medium', style.surface, style.text, className)}
     >
       <Icon className="mt-0.5 size-5 shrink-0" aria-hidden />
-      <span>
+      <span className="min-w-0 break-words">
         <span className="sr-only">{style.label}: </span>
         {message}
       </span>

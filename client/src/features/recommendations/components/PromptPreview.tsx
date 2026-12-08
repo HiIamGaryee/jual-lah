@@ -36,7 +36,7 @@ export function PromptPreview({ result }: { result: RecommendationOutput }): JSX
       window.setTimeout(() => URL.revokeObjectURL(url), 0);
     } catch { setPayload(null); setMessage(t('promptPreview.staleOrInvalid')); }
   };
-  return <Card variant="navy" padding="lg" className="gap-3">
+  return <Card variant="navy" padding="lg" className="max-w-full gap-3">
     <div><h2 className="text-card-heading">{t('promptPreview.title')}</h2><p className="text-small-text opacity-80">{t('promptPreview.description')}</p></div>
     <Button variant="primary" className="w-fit" onClick={() => void generate()} loading={busy}>{t('promptPreview.generate')}</Button>
     {payload && <>
@@ -44,7 +44,7 @@ export function PromptPreview({ result }: { result: RecommendationOutput }): JSX
       <p className="text-caption opacity-80">{t('promptPreview.estimateNotice')}</p>
       {payload.warnings.map((warning) => <p key={warning} role="status" className="text-caption">{t(`promptPreview.${warning}`)}</p>)}
       <div className="flex flex-wrap gap-2"><Button variant="outline" size="sm" onClick={() => void copy()}><Copy aria-hidden />{t('promptPreview.copy')}</Button><Button variant="outline" size="sm" onClick={() => void download()}><Download aria-hidden />{t('promptPreview.download')}</Button></div>
-      <details><summary className="min-h-11 cursor-pointer text-small-text font-semibold">{t('promptPreview.expand')}</summary><pre className="mt-2 max-h-96 overflow-auto whitespace-pre-wrap break-all rounded-lg bg-brand-black p-3 text-xs text-brand-cream" aria-label={t('promptPreview.fullPrompt')}>{`${payload.systemPrompt}\n\n${payload.userPrompt}`}</pre></details>
+      <details className="min-w-0 max-w-full"><summary className="min-h-11 cursor-pointer text-small-text font-semibold">{t('promptPreview.expand')}</summary><pre className="mt-2 max-h-96 w-full max-w-full overflow-auto whitespace-pre-wrap break-all rounded-lg bg-brand-black p-3 text-xs text-brand-cream" aria-label={t('promptPreview.fullPrompt')}>{`${payload.systemPrompt}\n\n${payload.userPrompt}`}</pre></details>
     </>}
     {message && <p role="status" className="text-small-text">{message}</p>}
   </Card>;
