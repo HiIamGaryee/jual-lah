@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { motion } from 'motion/react';
+import { m as motion } from 'motion/react';
 import { SectionHeader } from '@/components/navigation/headers';
 import { Card } from '@/components/ui/card';
 import {

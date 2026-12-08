@@ -8,6 +8,7 @@ import { Plus, Trash2 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import type { FieldValue } from '../types/builder.types';
 import { subscribeProducts } from '@/features/products/repositories/local-products.repository';
+import { Link } from 'react-router-dom';
 
 interface ProductQuantityListProps {
   value: Extract<FieldValue, { type: 'product_quantity_list' }>;
@@ -62,9 +63,9 @@ export function ProductQuantityList({ value, onChange }: ProductQuantityListProp
       <p className="text-small-text text-muted-foreground">
         {t('builder.products.empty')}
         {' '}
-        <a href="/app/products" className="font-semibold text-accent underline underline-offset-2">
+        <Link to="/app/products" className="font-semibold text-accent underline underline-offset-2">
           {t('builder.products.addProduct')}
-        </a>
+        </Link>
       </p>
     );
   }

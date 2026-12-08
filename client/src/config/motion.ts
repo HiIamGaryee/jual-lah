@@ -59,9 +59,9 @@ export const pageTransition: Variants = {
 };
 
 /**
- * Returns the given variants unchanged. Motion for React respects
- * `prefers-reduced-motion` via `useReducedMotion`; components that want an
- * explicit static fallback can use this helper.
+ * Returns static (non-moving) variants. The app root sets
+ * `<MotionConfig reducedMotion="user">`, so JS animations already follow
+ * `prefers-reduced-motion`; this helper is for an explicit static fallback.
  */
 export function staticVariants(variants: Variants): Variants {
   void variants;

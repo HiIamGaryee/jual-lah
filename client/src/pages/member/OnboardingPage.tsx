@@ -43,7 +43,7 @@ export default function OnboardingPage(): JSX.Element {
       const destination = safeMemberRedirect(searchParams.get('redirect'));
       navigate(destination, { replace: true });
     } catch {
-      toast.error(t('auth.errors.generic'));
+      toast.error(t('onboarding.saveError'));
     } finally {
       setSubmitting(false);
     }

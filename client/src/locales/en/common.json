@@ -550,7 +550,8 @@
     "categoryLabel": "What do you sell, boss?",
     "skip": "Skip",
     "save": "Save",
-    "bossFallback": "boss"
+    "bossFallback": "boss",
+    "saveError": "Your business setup could not be saved. Please check your browser storage and try again."
   },
   "categories": {
     "food": "Food",
@@ -1281,7 +1282,9 @@
       "AI_TIMEOUT": "The AI request timed out.",
       "AI_INVALID_RESPONSE": "The AI response was invalid. Local recommendations remain available.",
       "AI_CANCELLED": "Request cancelled. A submitted provider request may still be charged."
-    }
+    },
+    "copied": "Text copied",
+    "copyFailed": "Copying failed. Select the text and copy it manually."
   },
   "promptPreview": {
     "title": "Prompt Preview",

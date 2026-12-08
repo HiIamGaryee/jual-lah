@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { ArrowLeft, Bookmark, Calculator, ChevronDown, ChevronUp, Image } from 'lucide-react';
 import { useDraftStatus, usePromotionBuilderDraft } from '@/features/builder/hooks/useBuilderDraftStore';
 import { useProfitEvaluation } from '../hooks/useProfitEvaluation';
@@ -18,6 +18,7 @@ import { parseMoneySen } from '@/utils/money';
 import { SavePromotionDialog } from '@/features/saved-promotions/SavePromotionDialog';
 import { buildSavedPromotionInput, type EvaluationContext } from '@/features/saved-promotions/saved-promotions.service';
 import { setBuilderPosterSource } from '@/features/posters/poster.service';
+import { SelectField } from '@/components/forms/fields';
 
 /**
  * /app/profit-check — financial validation of the Step 08 campaign draft.
@@ -122,7 +123,7 @@ export default function ProfitCheckPage(): JSX.Element {
           <p className="text-small-heading">{t(draftStatus === 'invalid' ? 'builder.localDraft.invalid' : 'profit.check.noDraftTitle')}</p>
           <p className="text-small-text text-muted-foreground">{t(draftStatus === 'invalid' ? 'builder.localDraft.invalidHint' : 'profit.check.noDraftDesc')}</p>
           <Button asChild variant="brand" size="lg">
-            <a href="/app/builder">{t('profit.check.backToBuilder')}</a>
+            <Link to="/app/builder">{t('profit.check.backToBuilder')}</Link>
           </Button>
         </Card>
       </div>
@@ -160,10 +161,8 @@ export default function ProfitCheckPage(): JSX.Element {
         </p>
       </Card>
 
-      {draft.combinationMode !== 'combined' && draft.blocks.length > 1 && <label className="flex max-w-sm flex-col gap-1.5 text-small-text font-semibold">{t('profit.localSimulation.chooseOffer')}
-        <select value={selectedOffer} onChange={(event) => setSelectedOffer(event.target.value)} className="h-11 rounded-lg border border-border bg-card px-3"><option value="">{t('profit.localSimulation.selectOffer')}</option>{draft.blocks.map((block, index) => <option key={block.blockId} value={block.blockId}>{index + 1}. {block.promotionId}</option>)}</select>
-      </label>}
-      {tierLabels.length > 0 && <label className="flex max-w-sm flex-col gap-1.5 text-small-text font-semibold">{t('profit.localSimulation.chooseTier')}<select value={selectedTier} onChange={(event) => setSelectedTier(event.target.value)} className="h-11 rounded-lg border border-border bg-card px-3"><option value="">{t('profit.localSimulation.selectTier')}</option>{tierLabels.map((label) => <option key={label} value={label}>{label}</option>)}</select></label>}
+      {draft.combinationMode !== 'combined' && draft.blocks.length > 1 && <div className="max-w-sm"><SelectField id="profit-offer" label={t('profit.localSimulation.chooseOffer')} placeholder={t('profit.localSimulation.selectOffer')} value={selectedOffer} onValueChange={setSelectedOffer} options={draft.blocks.map((block, index) => ({ value: block.blockId, label: `${index + 1}. ${block.promotionId}` }))} /></div>}
+      {tierLabels.length > 0 && <div className="max-w-sm"><SelectField id="profit-tier" label={t('profit.localSimulation.chooseTier')} placeholder={t('profit.localSimulation.selectTier')} value={selectedTier} onValueChange={setSelectedTier} options={tierLabels.map((label) => ({ value: label, label }))} /></div>}
       {evaluatedBlocks.filter((block) => ['P05', 'P22', 'P23'].includes(block.promotionId)).map((block) => <label key={block.blockId} className="flex items-center gap-2 text-small-text"><input type="checkbox" checked={acceptedAddOns.includes(block.blockId)} onChange={(event) => setAcceptedAddOns((current) => event.target.checked ? [...current, block.blockId] : current.filter((id) => id !== block.blockId))} />{t('profit.localSimulation.acceptAddOn', { id: block.promotionId })}</label>)}
       {evaluatedBlocks.filter((block) => Object.values(block.values).some((value) => value.type === 'customer_group' && value.group)).map((block) => <label key={block.blockId} className="flex items-center gap-2 text-small-text"><input type="checkbox" checked={eligibilityConfirmed[block.blockId] ?? false} onChange={(event) => setEligibilityConfirmed((current) => ({ ...current, [block.blockId]: event.target.checked }))} />{t('profit.localSimulation.confirmEligibility', { id: block.promotionId })}</label>)}
 
@@ -220,7 +219,7 @@ export default function ProfitCheckPage(): JSX.Element {
         </div>
         {simulationError && <p role="alert" className="text-feedback-error">{t('profit.localSimulation.error')}</p>}
         {simulation && <dl className="grid grid-cols-2 gap-2 text-small-text sm:grid-cols-3">
-          {([['revenue', simulation.scenarioRevenueSen], ['cost', simulation.scenarioVariableCostSen], ['contribution', simulation.totalContributionSen], ['afterCost', simulation.contributionAfterCampaignExpenditureSen]] as const).map(([key, amount]) => <div key={key}><dt>{t(`profit.localSimulation.${key}`)}</dt><dd className="font-bold tabular-nums">{formatMoney(amount ?? 0)}</dd></div>)}
+          {([['revenue', simulation.scenarioRevenueSen], ['cost', simulation.scenarioVariableCostSen], ['contribution', simulation.totalContributionSen], ['afterCost', simulation.contributionAfterCampaignExpenditureSen]] as const).map(([key, amount]) => <div key={key}><dt>{t(`profit.localSimulation.${key}`)}</dt><dd className="font-bold tabular-nums">{amount === null ? '—' : formatMoney(amount)}</dd></div>)}
         </dl>}
       </Card>}
 
@@ -232,7 +231,7 @@ export default function ProfitCheckPage(): JSX.Element {
           <Image aria-hidden />{t('saved.actions.createPoster')}
         </Button>
         <Button asChild variant="navy" size="lg">
-          <a href="/app/compare">{t('profit.check.compareAction')}</a>
+          <Link to="/app/compare">{t('profit.check.compareAction')}</Link>
         </Button>
       </div>
       <SavePromotionDialog open={saveOpen} onOpenChange={setSaveOpen} draft={draft} evaluation={evaluationContext} />

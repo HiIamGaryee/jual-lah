@@ -16,6 +16,7 @@ import { useEffect } from 'react';
 import type { SimulateSimplePayload } from '../services/profit.service';
 import { profitService } from '../services/profit.service';
 import { parseMoneySen } from '@/utils/money';
+import { Link } from 'react-router-dom';
 
 /**
  * /app/profit — standalone Profit Simulator.
@@ -98,7 +99,7 @@ export default function ProfitSimulatorPage(): JSX.Element {
         <Card variant="cream-light" padding="lg" className="items-center gap-2 text-center">
           <p className="text-small-heading">{t('builder.products.empty')}</p>
           <Button asChild variant="brand" size="lg">
-            <a href="/app/products"><Plus aria-hidden />{t('builder.products.addProduct')}</a>
+            <Link to="/app/products"><Plus aria-hidden />{t('builder.products.addProduct')}</Link>
           </Button>
         </Card>
       </div>

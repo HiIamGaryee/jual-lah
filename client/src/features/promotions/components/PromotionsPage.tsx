@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useSearchParams } from 'react-router-dom';
-import { motion } from 'motion/react';
+import { m as motion } from 'motion/react';
 import { Plus, X, SearchX, ArrowRight } from 'lucide-react';
 import { usePromotionLibrary } from '../hooks/usePromotionLibrary';
 import {

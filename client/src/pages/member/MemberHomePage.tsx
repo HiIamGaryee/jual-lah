@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate } from 'react-router-dom';
-import { motion } from 'motion/react';
+import { m as motion } from 'motion/react';
 import {
   TrendingUp, PackageOpen, Users, Wallet, ArrowRight, Plus, X, HelpCircle,
   type LucideIcon,

@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { AuthAwareLink } from '@/features/auth/components/AuthAwareLink';
-import { motion } from 'motion/react';
+import { m as motion } from 'motion/react';
 import { ChevronDown, Plus, Sparkles } from 'lucide-react';
 import { SectionHeader } from '@/components/navigation/headers';
 import { Card } from '@/components/ui/card';

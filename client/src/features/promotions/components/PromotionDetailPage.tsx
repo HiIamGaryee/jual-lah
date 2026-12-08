@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { motion } from 'motion/react';
+import { m as motion } from 'motion/react';
 import { ArrowLeft, ArrowRight, ChevronDown, ChevronUp, Info, ShieldAlert } from 'lucide-react';
 import { usePromotionLibrary } from '../hooks/usePromotionLibrary';
 import { relatedPromotions } from '../utils/promotion-filters';

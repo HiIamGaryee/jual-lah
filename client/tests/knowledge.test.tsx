@@ -83,7 +83,8 @@ describe('reference page', () => {
     renderPage();
     expect(await screen.findByText(/Belum ada rujukan bisnes yang disahkan/i)).toBeInTheDocument();
     expect(screen.getAllByText('Ilustrasi')).toHaveLength(12);
-    fireEvent.change(screen.getByLabelText('Kategori bisnes'), { target: { value: 'food' } });
+    fireEvent.click(screen.getByRole('combobox', { name: 'Kategori bisnes' }));
+    fireEvent.click(await screen.findByRole('option', { name: 'Makanan' }));
     expect(screen.getAllByText('Ilustrasi')).toHaveLength(examples.filter((item) => item.businessType === 'food').length);
     fireEvent.change(screen.getByLabelText('Cari contoh promo'), { target: { value: 'zzzz' } });
     await waitFor(() => expect(screen.getByText('Tiada contoh yang sepadan.')).toBeInTheDocument());

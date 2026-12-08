@@ -551,7 +551,8 @@
     "categoryLabel": "Boss jual apa?",
     "skip": "Langkau",
     "save": "Simpan",
-    "bossFallback": "boss"
+    "bossFallback": "boss",
+    "saveError": "Tetapan bisnes boss tidak dapat disimpan. Sila semak storan pelayar dan cuba lagi."
   },
   "categories": {
     "food": "Makanan",
@@ -1283,7 +1284,9 @@
       "AI_TIMEOUT": "Permintaan AI tamat masa.",
       "AI_INVALID_RESPONSE": "Jawapan AI tidak sah. Cadangan tempatan masih tersedia.",
       "AI_CANCELLED": "Permintaan dibatalkan. Permintaan yang sudah dihantar mungkin masih digunakan oleh penyedia."
-    }
+    },
+    "copied": "Teks disalin",
+    "copyFailed": "Gagal menyalin. Pilih teks dan salin secara manual."
   },
   "promptPreview": {
     "title": "Prompt Preview",

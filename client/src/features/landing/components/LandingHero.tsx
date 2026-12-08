@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { AuthAwareLink } from '@/features/auth/components/AuthAwareLink';
-import { motion } from 'motion/react';
+import { m as motion } from 'motion/react';
 import { slideUp, fadeIn, cardHover } from '@/config/motion';
 import { Button } from '@/components/ui/button';
 import { CurrencyDisplay, SavingsDisplay } from '@/components/financial';

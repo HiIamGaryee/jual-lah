@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { motion } from 'motion/react';
+import { m as motion } from 'motion/react';
 import { Package, Workflow, Sparkles, Lightbulb, ShieldCheck } from 'lucide-react';
 import { Eyebrow } from '@/components/cards';
 import { PatternStars } from '@/components/illustrations/patterns';

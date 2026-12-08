@@ -15,5 +15,7 @@ export default defineConfig({
     setupFiles: ['./tests/setup.ts'],
     include: ['tests/**/*.test.{ts,tsx}', 'src/**/*.test.{ts,tsx}'],
     css: false,
+    // Full-suite jsdom runs on slower machines exceeded the 5 s default while every file passed alone.
+    testTimeout: 15_000,
   },
 });

@@ -10,7 +10,7 @@ import type { ComparisonResult, ComparisonScenarioResult } from '../types/profit
 import { PageHeader } from '@/components/navigation/headers';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { CurrencyField } from '@/components/forms/fields';
+import { CurrencyField, SelectField } from '@/components/forms/fields';
 import { LoadingSpinner, ErrorState, CardSkeleton } from '@/components/feedback';
 import { formatMoney } from '@/utils/money';
 import { StatusBadge } from './ProfitResultPanel';
@@ -18,6 +18,7 @@ import { cn } from '@/lib/utils';
 import { parseMoneySen } from '@/utils/money';
 import { subscribeProducts } from '@/features/products/repositories/local-products.repository';
 import { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
 const MAX_SCENARIOS = 4;
 
@@ -135,7 +136,7 @@ export default function ComparePage(): JSX.Element {
           <p className="text-small-heading">{t(draftStatus === 'invalid' ? 'builder.localDraft.invalid' : 'profit.compare.noDraftTitle')}</p>
           <p className="text-small-text text-muted-foreground">{t(draftStatus === 'invalid' ? 'builder.localDraft.invalidHint' : 'profit.check.noDraftDesc')}</p>
           <Button asChild variant="brand" size="lg">
-            <a href="/app/builder">{t('profit.check.backToBuilder')}</a>
+            <Link to="/app/builder">{t('profit.check.backToBuilder')}</Link>
           </Button>
         </Card>
       </div>
@@ -149,8 +150,8 @@ export default function ComparePage(): JSX.Element {
         title={t('profit.compare.title')}
         description={t('profit.compare.description')}
       />
-      {draft.combinationMode !== 'combined' && draft.blocks.length > 1 && <label className="flex max-w-sm flex-col gap-1.5 text-small-text font-semibold">{t('profit.localSimulation.chooseOffer')}<select value={selectedOffer} onChange={(event) => { setSelectedOffer(event.target.value); setResult(null); }} className="h-11 rounded-lg border border-border bg-card px-3"><option value="">{t('profit.localSimulation.selectOffer')}</option>{draft.blocks.map((block, index) => <option key={block.blockId} value={block.blockId}>{index + 1}. {block.promotionId}</option>)}</select></label>}
-      {tierLabels.length > 0 && <label className="flex max-w-sm flex-col gap-1.5 text-small-text font-semibold">{t('profit.localSimulation.chooseTier')}<select value={selectedTier} onChange={(event) => { setSelectedTier(event.target.value); setResult(null); }} className="h-11 rounded-lg border border-border bg-card px-3"><option value="">{t('profit.localSimulation.selectTier')}</option>{tierLabels.map((label) => <option key={label} value={label}>{label}</option>)}</select></label>}
+      {draft.combinationMode !== 'combined' && draft.blocks.length > 1 && <div className="max-w-sm"><SelectField id="compare-offer" label={t('profit.localSimulation.chooseOffer')} placeholder={t('profit.localSimulation.selectOffer')} value={selectedOffer} onValueChange={(value) => { setSelectedOffer(value); setResult(null); }} options={draft.blocks.map((block, index) => ({ value: block.blockId, label: `${index + 1}. ${block.promotionId}` }))} /></div>}
+      {tierLabels.length > 0 && <div className="max-w-sm"><SelectField id="compare-tier" label={t('profit.localSimulation.chooseTier')} placeholder={t('profit.localSimulation.selectTier')} value={selectedTier} onValueChange={(value) => { setSelectedTier(value); setResult(null); }} options={tierLabels.map((label) => ({ value: label, label }))} /></div>}
 
       {/* Scenario configuration */}
       {scenarios.map((scenario) => (

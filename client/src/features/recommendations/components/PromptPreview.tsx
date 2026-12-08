@@ -20,11 +20,12 @@ export function PromptPreview({ result }: { result: RecommendationOutput }): JSX
   };
   const copy = async () => {
     if (!payload) return;
+    try { await promptService.generate(result, payload.candidateIds); }
+    catch { setPayload(null); setMessage(t('promptPreview.staleOrInvalid')); return; }
     try {
-      await promptService.generate(result, payload.candidateIds);
       await navigator.clipboard.writeText(`${payload.systemPrompt}\n\n${payload.userPrompt}`);
       setMessage(t('promptPreview.copied'));
-    } catch { setPayload(null); setMessage(t('promptPreview.staleOrInvalid')); }
+    } catch { setMessage(t('ai.copyFailed')); }
   };
   const download = async () => {
     if (!payload) return;

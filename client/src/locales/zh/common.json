@@ -550,7 +550,8 @@
     "categoryLabel": "老板卖什么？",
     "skip": "跳过",
     "save": "保存",
-    "bossFallback": "老板"
+    "bossFallback": "老板",
+    "saveError": "无法保存您的业务设置。请检查浏览器存储后重试。"
   },
   "categories": {
     "food": "食物",
@@ -1281,7 +1282,9 @@
       "AI_TIMEOUT": "AI 请求超时。",
       "AI_INVALID_RESPONSE": "AI 回复无效。仍可使用本地推荐。",
       "AI_CANCELLED": "请求已取消。已发送的请求仍可能产生费用。"
-    }
+    },
+    "copied": "文本已复制",
+    "copyFailed": "复制失败。请手动选择并复制文本。"
   },
   "promptPreview": {
     "title": "提示词预览",

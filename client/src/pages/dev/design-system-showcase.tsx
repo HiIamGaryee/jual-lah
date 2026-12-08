@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { motion } from 'motion/react';
+import { m as motion } from 'motion/react';
 import { toast } from 'sonner';
 import {
   Button,

@@ -1,6 +1,9 @@
 import { z } from 'zod';
 import { BUSINESS_CATEGORY_IDS, PROMOTION_IDS, SALES_GOAL_IDS } from '../constants/promotion-registry.js';
 
+/** Source links render as <a href>; only http(s) is allowed (z.string().url() also accepts javascript:). */
+export const httpUrl = z.string().url().refine((value) => /^https?:\/\//i.test(value), 'URL_SCHEME_NOT_ALLOWED');
+
 export const localizedTextSchema = z.object({ ms: z.string().trim().min(1), en: z.string().trim().min(1), zh: z.string().trim().min(1) }).strict();
 const id = z.string().regex(/^[A-Z]+-\d{3}$/);
 const validDate = (value: string) => /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(`${value}T00:00:00.000Z`)) && new Date(`${value}T00:00:00.000Z`).toISOString().slice(0, 10) === value;
@@ -24,7 +27,7 @@ export const booksDatasetSchema = root(bookSchema);
 
 export const sourceSchema = z.object({
   id: z.string().regex(/^SRC-\d{3}$/), title: z.string().min(1), sourceType: z.enum(['book_metadata','authorized_book_preview','author_publication','academic_paper','systematic_review','university_summary','publisher_summary','official_business_campaign','credible_secondary_source']),
-  authorOrOrganization: z.string().min(1), originalUrl: z.string().url(), publicationDate: isoDate, accessDate: z.string().refine(validDate, 'Invalid access date'),
+  authorOrOrganization: z.string().min(1), originalUrl: httpUrl, publicationDate: isoDate, accessDate: z.string().refine(validDate, 'Invalid access date'),
   relatedBookIds: bookIds, relatedPsychologyIds: psychologyIds,
   accessStatus: z.enum(['accessible','inaccessible']), reviewStatus: z.enum(['pending_review','reviewed']),
   evidenceType: z.enum(['experimental','observational','literature_review','professional_observation','author_interpretation','commercial_documentation','secondary_commentary','metadata_only']),

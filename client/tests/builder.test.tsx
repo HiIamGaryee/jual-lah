@@ -461,11 +461,13 @@ describe('27–30. misc integration', () => {
   it('product quantity list renders with add-product and duplicate prevention', async () => {
     const field = DEFINITIONS.get('P01')!.configurationFields.find((f) => f.type === 'product_quantity_list')!;
     render(
-      <DynamicFieldRenderer
-        field={field}
-        value={{ type: 'product_quantity_list', items: [{ productId: 'p1', quantity: 1 }] }}
-        onChange={vi.fn()}
-      />,
+      <MemoryRouter>
+        <DynamicFieldRenderer
+          field={field}
+          value={{ type: 'product_quantity_list', items: [{ productId: 'p1', quantity: 1 }] }}
+          onChange={vi.fn()}
+        />
+      </MemoryRouter>,
     );
     await waitFor(() => expect(screen.getByText('Kopi Susu')).toBeInTheDocument());
     expect(screen.getByRole('button', { name: /Tambah Produk/ })).toBeInTheDocument();

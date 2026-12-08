@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useSearchParams, useNavigate } from 'react-router-dom';
-import { motion } from 'motion/react';
+import { m as motion } from 'motion/react';
 import {
   Plus, Trash2, Copy, ChevronUp, ChevronDown, CheckCircle2, AlertCircle, Info, ArrowRight, Search,
 } from 'lucide-react';
