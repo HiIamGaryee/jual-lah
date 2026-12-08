@@ -1,0 +1,220 @@
+/*
+ * Jual Lah! global styles.
+ *
+ * Tailwind CSS v4 — design tokens are defined here as CSS custom properties
+ * and exposed to Tailwind utilities through `@theme`. Approved brand palette
+ * only; semantic aliases map every shadcn/ui-style primitive to brand colors.
+ */
+
+@import 'tailwindcss';
+@import '@fontsource-variable/plus-jakarta-sans';
+
+@theme {
+  /* ── Approved brand palette ─────────────────────────────────────────── */
+  --color-brand-primary: #ec6541;
+  --color-brand-secondary: #f9815e;
+  --color-brand-navy: #00283d;
+  --color-brand-black: #131313;
+  --color-brand-cream: #e4d8cf;
+  --color-brand-cream-light: #f7f2ed;
+
+  /* ── Semantic aliases (shadcn convention) ───────────────────────────── */
+  --color-background: #e4d8cf;
+  --color-foreground: #131313;
+  --color-card: #f7f2ed;
+  --color-card-foreground: #131313;
+  --color-primary: #131313;
+  --color-primary-foreground: #f7f2ed;
+  --color-secondary: #f9815e;
+  --color-secondary-foreground: #131313;
+  --color-accent: #ec6541;
+  --color-accent-foreground: #131313;
+  --color-muted: #e4d8cf;
+  --color-muted-foreground: #4a5560;
+  --color-border: #d8c9ba;
+  --color-input: #e4d8cf;
+  --color-ring: #ec6541;
+  --color-destructive: #b3261e;
+  --color-destructive-foreground: #f7f2ed;
+
+  /* Functional feedback colors (WCAG-checked on cream/light surfaces) */
+  --color-feedback-success: #1e7a3c;
+  --color-feedback-success-surface: #e2efe5;
+  --color-feedback-error: #b3261e;
+  --color-feedback-error-surface: #f6e3e1;
+  --color-feedback-warning: #8f5b00;
+  --color-feedback-warning-surface: #f3e9d4;
+
+  /* ── Typography ─────────────────────────────────────────────────────── */
+  --font-sans: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', ui-sans-serif,
+    system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+
+  /* Type scale: clamp(min, fluid, max) — desktop / mobile per spec */
+  --text-hero: clamp(44px, 4vw + 28px, 80px);
+  --text-hero--font-weight: 800;
+  --text-hero--letter-spacing: -0.03em;
+  --text-hero--line-height: 1.05;
+
+  --text-display: clamp(36px, 2.5vw + 24px, 64px);
+  --text-display--font-weight: 800;
+  --text-display--letter-spacing: -0.025em;
+  --text-display--line-height: 1.08;
+
+  --text-page-heading: clamp(30px, 1vw + 24px, 40px);
+  --text-page-heading--font-weight: 800;
+  --text-page-heading--letter-spacing: -0.02em;
+  --text-page-heading--line-height: 1.15;
+
+  --text-section-heading: clamp(22px, 0.5vw + 18px, 28px);
+  --text-section-heading--font-weight: 700;
+  --text-section-heading--letter-spacing: -0.015em;
+
+  --text-card-heading: clamp(20px, 0.2vw + 18px, 22px);
+  --text-card-heading--font-weight: 700;
+
+  --text-small-heading: clamp(17px, 0.1vw + 16px, 18px);
+  --text-small-heading--font-weight: 600;
+
+  --text-body-large: clamp(16px, 0.15vw + 15px, 18px);
+  --text-body-large--font-weight: 500;
+  --text-body-large--line-height: 1.6;
+
+  --text-body: 16px;
+  --text-body--line-height: 1.6;
+
+  --text-small-text: 14px;
+  --text-small-text--line-height: 1.5;
+
+  --text-caption: 12px;
+  --text-caption--font-weight: 500;
+  --text-caption--letter-spacing: 0.02em;
+
+  --text-financial: clamp(36px, 1.5vw + 28px, 48px);
+  --text-financial--font-weight: 800;
+  --text-financial--letter-spacing: -0.02em;
+  --text-financial--line-height: 1.1;
+
+  /* ── Radius tokens ──────────────────────────────────────────────────── */
+  --radius-badge: 8px;
+  --radius-icon-container: 12px;
+  --radius-input: 16px;
+  --radius-card-sm: 20px;
+  --radius-card: 24px;
+  --radius-card-lg: 28px;
+  --radius-hero: 32px;
+  --radius-modal: 28px;
+  --radius-sheet: 28px;
+  --radius-nav: 28px;
+  --radius-pill: 9999px;
+
+  /* ── Spacing tokens (4px base) ──────────────────────────────────────── */
+  --spacing-card: 24px;
+  --spacing-card-lg: 32px;
+  --spacing-section: 40px;
+  --spacing-section-lg: 64px;
+  --spacing-page-mobile: 20px;
+
+  /* ── Elevation (restrained; flat surfaces preferred) ────────────────── */
+  --shadow-level-0: none;
+  --shadow-level-1: 0 2px 8px rgba(0, 40, 61, 0.06);
+  --shadow-level-2: 0 8px 24px rgba(0, 40, 61, 0.12);
+
+  /* ── Breakpoints ────────────────────────────────────────────────────── */
+  --breakpoint-xs: 480px;
+  --breakpoint-3xl: 1440px;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: var(--color-foreground);
+  background-color: var(--color-background);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: var(--text-body);
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+/* Tabular numbers for currency, prices, quantities and financial metrics */
+.tabular-nums,
+[data-financial] {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+}
+
+/* Minimum interactive touch target (44px) per design system */
+button,
+a,
+[role='button'] {
+  touch-action: manipulation;
+}
+
+/* Visible focus indicator for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 2px;
+}
+
+/* Respect reduced-motion preferences globally */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Safe-area padding utility for bottom sheets and mobile navigation */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Brand marquee: slow translate loop (doubled content = seamless loop).
+   The global prefers-reduced-motion rule already freezes this animation. */
+@keyframes jll-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.jll-marquee-track {
+  animation: jll-marquee 40s linear infinite;
+}
+
+/* Accordion height transition keyframes (Tailwind v4 theme animation) */
+@theme {
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+}

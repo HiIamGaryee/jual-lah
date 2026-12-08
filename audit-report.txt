@@ -1,0 +1,320 @@
+# JUAL LAH! — PROJECT RECOVERY REPORT
+
+## A. Executive Summary
+
+Current condition: React pages, reusable UI, authentication, product CRUD, a 30-type promotion library, a multi-block builder, and a server-side financial engine exist. Research-backed intelligence, ILMU AI recommendations, posters, saved promotions, and the interactive pitch deck remain unfinished.
+
+Latest genuinely completed step: Step 09, deterministic profit engine and comparison, at the implementation and automated-test level. Real merchant workflows and browser interaction were not verified in this audit.
+
+Earliest incomplete prerequisite: Step 10, knowledge-base preparation. The promotion dataset contains provisional psychology candidates, but the research folders contain no processed books or verified citations.
+
+Migration verdict: Feasible. Keep the React application and design system; adapt its data services; move the pure TypeScript calculations into a frontend-compatible module. First establish a safe plan for any existing MongoDB merchant records.
+
+## B. Actual Technology Stack
+
+| Area | Found in packages and imports |
+|---|---|
+| Frontend | React 18, Vite 6, TypeScript, React Router 6 |
+| Styling and UI | Tailwind CSS 4, Plus Jakarta Sans, Radix primitives with shadcn-style local components, Lucide React, Motion |
+| State and forms | Zustand, React state, React Hook Form, Zod |
+| Localization | i18next, react-i18next |
+| Charts | Recharts, used by comparison |
+| Backend | Express 4, TypeScript, Zod, Helmet, CORS, rate limiting |
+| Database and auth | Mongoose, MongoDB, Google Auth Library, JWT, refresh-session cookies |
+| AI | openai is installed on the server; no AI service or AI route was found |
+| Tests | Vitest, Testing Library, Supertest; mongodb-memory-server is installed |
+| Package management | npm workspaces: shared, server, client |
+
+An installed package is not proof of a working feature. In particular, the OpenAI SDK is installed but no operational ILMU call path was found.
+
+## C. Actual Project Structure
+
+Generated directories are omitted.
+
+```text
+jual-lah/
+├── package.json                 npm workspace scripts
+├── package-lock.json
+├── README.md
+├── docs/
+│   ├── API.md
+│   ├── DATABASE-SETUP.md
+│   ├── DEPLOYMENT.md
+│   ├── DESIGN-SYSTEM.md
+│   ├── FINANCIAL-ENGINE.md
+│   ├── GOOGLE-AUTH-SETUP.md
+│   ├── KNOWLEDGE-BASE.md
+│   ├── PROJECT.md
+│   └── ROADMAP.md
+├── research/
+│   ├── README.md
+│   ├── sources/
+│   ├── scripts/
+│   ├── cleaned-data/
+│   └── references/
+├── shared/
+│   ├── package.json
+│   └── src/{types,constants}/
+├── server/
+│   ├── .env.example
+│   ├── package.json
+│   ├── vitest.config.ts
+│   ├── tests/
+│   └── src/
+│       ├── config/
+│       ├── controllers/
+│       ├── engines/financial/
+│       ├── knowledge/promotions.json
+│       ├── middleware/
+│       ├── models/
+│       ├── prompts/             placeholder only
+│       ├── routes/
+│       ├── schemas/
+│       ├── services/
+│       └── scripts/validate-knowledge.ts
+└── client/
+    ├── .env.example
+    ├── package.json
+    ├── vercel.json
+    ├── vite.config.ts
+    ├── public/{favicon.svg,og-image.svg,assets/}
+    ├── tests/
+    └── src/
+        ├── components/
+        ├── config/
+        ├── features/{auth,builder,landing,products,profit,promotions}/
+        ├── layouts/
+        ├── locales/{ms,en,zh}/
+        ├── pages/
+        ├── services/api-client.ts
+        ├── stores/
+        └── styles/globals.css
+```
+
+The root scripts run both workspaces for development and build shared, client, then server. The client has dev, build, preview, typecheck, test, and lint; the server has dev, build, start, typecheck, test, lint, and validate:knowledge. Environment examples exist for client and server. Vercel configuration exists under client/; no root vercel.json was found. Deployment documentation exists; no Render configuration file appeared in the inspected file list.
+
+## D. 16-Step Roadmap Status
+
+“Complete” here means implemented in source with supporting tests where stated, not live-production verification.
+
+| Step | Feature | Status | Evidence | Missing Work | Backend Dependency |
+|---|---|---|---|---|---|
+| 01 | Full-stack initialization | COMPLETE | Root workspaces, Vite client, Express app, shared package | Live deployment unverified | Yes |
+| 02 | Design system | COMPLETE | globals.css, local UI components, layouts, docs/DESIGN-SYSTEM.md | Browser visual audit unverified | No |
+| 03 | Public landing | COMPLETE | Landing page and component set; demo calculator tests | Browser visual audit unverified | No |
+| 04 | Google auth/accounts | COMPLETE | Login, Google sign-in, auth store, models, routes, middleware, tests | Real Google/Mongo credentials and live login unverified | Yes |
+| 05 | Member/dashboard/onboarding | COMPLETE | Dashboard, onboarding, settings, product summary calls, workspace tests | Live account workflow unverified | Yes |
+| 06 | My Products CRUD | COMPLETE | Product model, schema, service, routes, UI, tests | Live database workflow unverified | Yes |
+| 07 | Promotion library | COMPLETE | 30 canonical definitions, library/detail pages, tests | Source citations and independent research validation | Yes for current serving |
+| 08 | Dynamic builder | COMPLETE | Dynamic fields, multiple blocks, reorder/duplicate/remove, validation, tests | Persistent drafts; browser verification | Yes for dataset/products |
+| 09 | Profit engine/comparison | COMPLETE | Financial engine, evaluator registry, simulation and comparison pages/tests | Full real-world scenario validation | Yes in current architecture |
+| 10 | Research knowledge base | NOT STARTED | Research directories are placeholders; sourceReferences empty | Acquire, review, cite permitted sources | No |
+| 11 | IF/ELSE scoring | NOT STARTED | No recommendation rule/scoring engine found | Rules, weights, tests, evidence mapping | No |
+| 12 | ILMU AI/prompts | PARTIAL | Server env fields and installed SDK only | Service, prompt builder, endpoint, validation, tests | Secure server endpoint required |
+| 13 | Posters/saved promotions | NOT STARTED | /poster and /saved use placeholder page | Generation, exports, persistence, CRUD | No inherent need |
+| 14 | About pitch deck | NOT STARTED | /about is a single placeholder card | Slides and interactions | No |
+| 15 | Multilingual/security/accessibility/testing | PARTIAL | Three locales, auth security middleware, reduced-motion CSS, tests | Full translation, accessibility and security review | Partly |
+| 16 | Production deployment | PARTIAL | Vercel SPA config and deployment docs | Independent frontend/AI deployment and live verification | Current app needs Express |
+
+External credentials are required for live Google/Mongo verification and eventual ILMU requests. They are not required for the existing static UI or local calculations.
+
+## E. Frontend Route Status
+
+Every /app route sits under ProtectedRoute. “Tested” below refers to component tests, not a real browser session.
+
+| Route | Page | UI Status | Functionality | Data Source | Migration Difficulty |
+|---|---|---|---|---|---|
+| / | LandingPage | Implemented | Demo calculator tested | Local code | KEEP |
+| /login | LoginPage | Implemented | Google flow coded; live login unverified | Auth API/Google | REPLACE or retain separately |
+| /about | AboutPage | Placeholder card | No deck controls or slides | Local translation | New feature |
+| /privacy | PrivacyPage | Implemented | Static content | Locale files | KEEP |
+| /terms | TermsPage | Implemented | Static content | Locale files | KEEP |
+| /app | MemberHomePage | Implemented | Dashboard data requires API | Product/knowledge APIs | ADAPT |
+| /app/onboarding | OnboardingPage | Implemented, tested | Saves account onboarding | User API | ADAPT |
+| /app/products | ProductsPage | Implemented, tested | CRUD, filters, pagination | Product API/MongoDB | ADAPT |
+| /app/promotions | PromotionsPage | Implemented, tested | Search/filter | Knowledge API/JSON | ADAPT |
+| /app/promotions/:slug | PromotionDetailPage | Implemented, tested | Guide/examples/CTA | Knowledge API/JSON | ADAPT |
+| /app/builder | BuilderPage | Implemented, tested | Multiple configurable blocks | Knowledge/product APIs, React state | ADAPT |
+| /app/profit | ProfitSimulatorPage | Implemented, tested | Calls backend calculation | Profit API | MOVE engine |
+| /app/profit-check | ProfitCheckPage | Implemented, tested | Calls backend evaluation | Profit API | MOVE engine |
+| /app/compare | ComparePage | Implemented, tested | Up to four scenarios/chart | Profit API | MOVE engine |
+| /app/references | MemberPlaceholderPage | Placeholder | None | None | New feature |
+| /app/recommendations | MemberPlaceholderPage | Placeholder | None | None | New feature |
+| /app/poster | MemberPlaceholderPage | Placeholder | None | None | New feature |
+| /app/saved | MemberPlaceholderPage | Placeholder | None | None | New feature |
+| /app/settings | SettingsPage | Implemented, tested | Profile/language writes | User API plus local locale | ADAPT |
+| /dev/design-system | DesignSystemShowcase | Implemented | Dev-only route; absent in production | Local components | KEEP |
+
+## F. Existing Working Features
+
+Source and tests support:
+
+- Public landing sections, interactive local demo calculator, public header/footer, legal pages.
+- Approved palette #EC6541, #F9815E, #00283D, #131313, #E4D8CF, #F7F2ED in client/src/styles/globals.css; Plus Jakarta Sans is imported there.
+- Buttons, cards, form controls, dialogs, alert dialogs, popovers, dropdowns, illustrations, bento grid, desktop sidebar, mobile bottom navigation, and motion configuration.
+- Google login architecture, memory-held access token, refresh flow, protected routes, logout, account settings and onboarding.
+- Product add/edit/delete/archive/restore; search, category/status filters, sorting, pagination and details. Cost, selling price, stock, unit, contribution and margin calculations are represented in the product model/UI; loss warnings have frontend tests. Dashboard uses product summary data.
+- Promotion library search/filter/detail views and dynamic builder fields, dependencies, block duplication/reordering/removal, combination mode, conflict/completeness checks, and handoff to profit check.
+- Integer-sen financial utilities and server engine covering bundles, percentage and fixed discounts, Buy X Get Y, add-ons, gifts, tiers, thresholds, custom selection, simulation and comparison. The UI reports warnings and volume-compensation results.
+
+These findings establish implementation, not successful production operation.
+
+## G. Incomplete or Broken Features
+
+- Research citations and reviewed source material are absent.
+- Recommendation scoring, prompt generation and operational ILMU integration are absent.
+- Poster, saved promotions, references and recommendations routes are placeholders.
+- /about has zero slides. It has no fullscreen mode, keyboard navigation, indicators, next/previous controls, live demo links, architecture presentation or user-validation evidence.
+- Builder drafts are in memory. They survive some route navigation through a module store but not reloads; there is no saved-campaign repository.
+- The current member experience cannot load without auth and backend access.
+- Client tests reported React Router future warnings, one act(...) test warning, and a zero-size Recharts warning in jsdom. Lint reports three React hook dependency warnings; no lint errors.
+
+## H. Backend Dependency Inventory
+
+All paths below are relative to the API base configured in client/src/services/api-client.ts; the server mounts them under /api.
+
+| Endpoint | Frontend Caller | Purpose | Current Data Source | Proposed Replacement |
+|---|---|---|---|---|
+| /health, /ready | api-client.ts helpers | Health/readiness | Express/config/Mongo state | Remove if unused by MVP |
+| /auth/status, /auth/challenge, /auth/google | Auth store/login | Login setup and Google credential exchange | Express/Google/Mongo | Local workspace entry; no fake Google login |
+| /auth/refresh, /auth/me | Auth store | Restore and fetch session | Cookie/JWT/Mongo | Local application state |
+| /auth/logout, /auth/logout-all | Auth store | Revoke sessions | Express/Mongo | Clear local workspace state |
+| /users/me, /users/me/onboarding, /users/me/preferences | Settings/onboarding through API client | Account/profile preferences | Mongo user | Versioned LocalStorage business profile/preferences |
+| /products, /products/:id, /products/summary | Product service, dashboard, builder/profit flows | CRUD, lists and totals | Mongo product collection | Typed LocalStorage product repository |
+| /knowledge/promotions, /knowledge/promotions/:id | Promotion service/library/builder/dashboard | Canonical definitions | Server JSON through authenticated Express route | Import or fetch one canonical local JSON copy |
+| /profit/evaluate, /profit/simulate-simple, /profit/simulate, /profit/compare | Profit service/pages | Financial calculations | Server engine plus Mongo products | Pure TypeScript engine with local products |
+
+/knowledge/promotions/meta exists server-side, but no frontend caller was found in the inspected service. The frontend would fail immediately at session initialization and every authenticated member data call if Express stopped. Static public pages and the landing demo do not need Express.
+
+## I. JSON and Knowledge Dataset Inventory
+
+| Dataset/path | Actual records | Evidence status |
+|---|---:|---|
+| server/src/knowledge/promotions.json | 30 definitions, P01–P30 | Canonical structured dataset |
+| Same file, examples | 60 | All example types are marked illustrative |
+| Same file, psychology candidates | 31 entries, 25 distinct candidate IDs | Provisional candidates, not reviewed principles |
+| Same file, sourceReferences | 0 | No verified business citations |
+| research/sources/, cleaned-data/, references/ | 0 substantive files found | Research workflow placeholders |
+| client/src/locales/{ms,en,zh}/common.json | Three interface locales | Present; full key parity and hardcoded text were not exhaustively proven |
+| client/tests/fixtures/promotions.fixture.json | Test fixture | Test data, not canonical merchant data |
+
+The canonical entries contain category and sales-goal mappings, product requirements, configuration field metadata, financial-model IDs, compatibility rules, risk flags and translated names/descriptions. They are currently served by authenticated Express knowledge routes. A future migration can expose the same file’s content as a local JSON import or static asset; avoid maintaining a second independent dataset.
+
+Books processed: 0 verified. Reviewed sources: 0 verified. Verified business references: 0. IF/ELSE recommendation rules: 0 found. Documentation mentions a goal of ten books, but that is not evidence that any book has been reviewed.
+
+## J. Financial Engine Status
+
+server/src/engines/financial/ contains money utilities, contribution utilities, eligibility, transaction ledger, evaluator registry, the main engine and simulation. The registry maps all P01–P30 to 14 distinct financial model IDs. That mapping does not mean 30 equally complete calculators:
+
+| Coverage | Promotion IDs | Status |
+|---|---|---|
+| Registry marked full | P01–P03, P05–P14, P20, P22–P28, P30 | Implemented evaluator paths |
+| Registry marked conditional | P04, P19, P29 | Needs actual selection/scenario details; conservative analysis otherwise |
+| Registry marked deferred | P15–P18, P21 | Future reward/sample cost is disclosed, not booked as a complete current transaction |
+
+The engine includes target-margin, break-even, warning and volume-compensation handling. UI tests verify result rendering and API handoff; the server has dedicated financial-engine tests in source, but they were not executed here. Scenario correctness beyond covered tests is unverified.
+
+These modules are TypeScript logic but currently import shared types and are called from server services that fetch Mongo products. They can be moved with dependency and import adaptation, while preserving evaluator calculations and tests. This is not a claim that a file copy alone will compile in the client.
+
+## K. AI Integration Status
+
+Configuration only. server/src/config/env.ts defines ILMU_API_KEY, ILMU_BASE_URL and ILMU_MODEL; readiness can report configuration state. The openai SDK is installed. No implemented AI service, AI route, prompt templates, structured response schema, financial validation of AI output, recommendation UI, rate limiting specific to an AI request, fallback path, or verified API request was found. The recommendations route is a placeholder.
+
+One Vercel Serverless Function is a feasible future boundary for ILMU communication, provided it handles validation, limits and provider errors. Keep ILMU_API_KEY server-side; never expose it as VITE_ configuration.
+
+## L. Authentication and Database Status
+
+Google Identity Services is represented by GoogleSignIn; the auth store calls challenge and credential endpoints. Server code verifies Google login, issues JWT access tokens, uses refresh sessions and cookies, and guards product, knowledge, profit and user routes. Mongoose models include users, products, login challenges and refresh sessions. The client keeps the access token in memory; the refresh credential is an HTTP-only cookie, not a frontend LocalStorage token.
+
+All /app pages require successful ProtectedRoute authentication. Removing Express now would break login/session restoration, protected entry, product and profile writes, the promotion library, and financial calculations. The minimum future local-workspace change is to replace route gating with a local workspace initialization state, move business profile/products/preferences into versioned storage, and make library/calculation calls local. It should not impersonate Google login.
+
+Actual credentials and merchant records were not accessed. Live Google, Mongo and ILMU operation remains unverified.
+
+## M. Frontend-Only Migration Assessment
+
+| Feature | Current Implementation | Classification | Proposed Change | Risk |
+|---|---|---|---|---|
+| Landing, legal pages, design system | Local React/CSS | KEEP | Retain | Low |
+| Locale switching | i18next plus LocalStorage | KEEP | Keep local preference | Low |
+| Promotion definitions | Server JSON through API | ADAPT | Serve one canonical static JSON asset/import | Low |
+| Promotion builder | React state plus API-loaded definitions/products | ADAPT | Use static definitions and local products; version drafts | Medium |
+| Product UI | API-driven React components | ADAPT | Preserve UI, replace service with typed repository | Medium |
+| Product calculations | Frontend utilities | KEEP | Retain | Low |
+| Financial engine | Server TypeScript | MOVE | Port pure modules and tests to frontend-compatible package | Medium |
+| Profit/comparison UI | Backend result calls | ADAPT | Call local engine | Medium |
+| Dashboard | Product summary and knowledge APIs | ADAPT | Compute from local products and JSON | Low |
+| Onboarding/settings | Mongo user account | REPLACE | Local business profile/preferences | Medium |
+| Google/JWT/session stack | Backend authentication | REMOVE | Only after data migration and route replacement | High |
+| Knowledge research | Empty research pipeline | BLOCKED | Obtain and verify permitted sources | High |
+| Rule recommendations | Absent | REPLACE | Build evidence-based local rules | High |
+| ILMU AI | Env configuration only | BLOCKED | Add secure function after provider contract/credentials | Medium |
+| Posters/saved promotions | Placeholders | REPLACE | Browser rendering/export and local saved records | Medium |
+| About deck | Placeholder | REPLACE | Build from verified project facts | Low |
+| Express/Mongoose/Render | Current service architecture/docs | REMOVE | Retire after parity and data export | High |
+
+Proposed storage contracts: static JSON with a dataset version and typed PromotionDefinition, PsychologyEntry, BusinessReference, SalesObjective, BusinessCategory, RecommendationRule and PromptTemplate; LocalStorage records with explicit schema version and migration functions for BusinessProfile, Preferences, Product, CampaignDraft, SavedPromotion and PosterPreferences. Keep illustrative examples separate from merchant-created records. Use application state for active builder selections, current evaluation, comparison scenarios and temporary AI output. Use the serverless function only for secure AI communication.
+
+LocalStorage is browser/device scoped and can be cleared; it has no account synchronization. If MongoDB contains merchant records, an export or user-mediated transfer is necessary before removing it. This audit did not access or export those records.
+
+## N. Files That Must Be Preserved
+
+- client/src/styles/globals.css, UI components, illustrations, layouts, navigation and landing components.
+- client/src/router.tsx and page implementations for products, promotions, builder, profit and comparison.
+- client/src/locales/{ms,en,zh}/common.json.
+- server/src/knowledge/promotions.json.
+- server/src/engines/financial/ and its tests.
+- client/src/features/products/utils/product-calculations.ts and landing demo calculator.
+- shared/src/types/ and shared/src/constants/.
+- Existing client tests and project documentation as migration reference.
+
+## O. Files That May Eventually Be Removed
+
+After successful migration and merchant-data transfer: server/src/app.ts, routes/controllers/services tied to Express, Mongoose models, auth/session middleware, server runtime configuration, backend deployment documentation, and backend-only dependencies. None were removed. Preserve financial and knowledge source before retiring the server tree.
+
+## P. Verification Results
+
+| Check | Result |
+|---|---|
+| Source, package, route, import and dataset inspection | Completed read-only |
+| npm run typecheck | Passed, exit code 0 across shared, server and client |
+| npm run lint | Passed, exit code 0; 3 React hook dependency warnings |
+| npm run test:client | Passed, 9 files and 118 tests |
+| Server test suite | NOT RUN; its database test path may start or download a MongoDB memory server, beyond this audit’s safe execution scope |
+| Build | NOT RUN; would write generated output |
+| Browser interaction | NOT VERIFIED |
+| Live Google/Mongo/ILMU requests | NOT RUN |
+| Git status | Unavailable; this directory did not resolve as a Git repository in the shell |
+
+No paid API or real database request was made.
+
+## Q. Recommended Recovery Point
+
+Resume at Step 10: knowledge-base preparation, if following the original roadmap. For the proposed hackathon architecture, first perform the migration foundation in Section R, then complete Step 10 before claiming evidence-backed recommendations. Do not start at Step 11 or Step 12 on the assumption that cited psychology knowledge exists.
+
+## R. Recommended Migration Sequence
+
+1. Confirm whether MongoDB contains merchant records; design export/import or user transfer before retirement.
+2. Define versioned LocalStorage schemas and distinguish merchant records from illustrative JSON.
+3. Make the existing canonical promotion JSON locally available, preserving its version and types.
+4. Replace authentication gating with a local business workspace; retain existing Google code until parity is verified.
+5. Replace product/profile/dashboard API services with typed local repositories and computed summaries.
+6. Move the financial engine into frontend-compatible TypeScript, retain its evaluator tests, and reconnect profit/check/compare.
+7. Persist builder drafts and saved promotions with schema migration handling.
+8. Complete verified research, then implement IF/ELSE scoring.
+9. Add the secure ILMU serverless endpoint and prompt generation when provider details are available.
+10. Build poster and pitch-deck features; complete browser, accessibility, localization and production checks.
+11. Retire backend infrastructure only after data transfer and functional parity.
+
+The current client/vercel.json supports SPA rewrites; a Vercel-only deployment would build the client as static output, serve local JSON, and expose a dedicated /api AI function. Its broad rewrite should be reviewed so it does not swallow the future API route. The present client build also depends on the shared workspace package and its build output, so Vercel build settings must account for the npm workspace.
+
+## S. Blockers and Known Limitations
+
+- No processed books, reviewed research sources or verified citations were found.
+- Real Google login, Mongo-backed merchant workflows and ILMU calls were not verified.
+- Whether merchant records exist in MongoDB is unknown; deletion without transfer risks data loss.
+- Current promotion examples are illustrative, and psychology candidates are provisional.
+- Deferred promotion economics and conditional selection scenarios need explicit inputs and further validation.
+- Full translation-key parity, every hardcoded string, visual pixel accuracy, keyboard accessibility and responsive behavior were not exhaustively audited in a browser.
+- The existing tests demonstrate many component interactions and contracts, but some mock API responses; they do not prove deployed end-to-end behavior.
+
+This report ends the audit. No implementation step was started.

@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment files (examples are committed, real values are not)
+.env
+.env.local
+.env.*.local
+client/.env
+client/.env.local
+client/.env.production
+client/.env.development
+server/.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage
+coverage/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Vercel
+.vercel
+
+# Local research scratch data (committed structure, curated content only)
+research/raw-data/*
+!research/raw-data/.gitkeep

@@ -1,0 +1,42 @@
+{
+  "name": "jual-lah",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Jual Lah! \u2014 Buat Promo. Kira Untung. Terus Jual. Promotion planning and profit simulation platform for Malaysian small traders.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "npm run check:promotions && npm run build -w shared && npm run knowledge:check && npm run dev -w client",
+    "dev:client": "npm run dev -w client",
+    "dev:server": "npm run dev -w server",
+    "build": "npm run build:client",
+    "build:legacy": "npm run build -w shared && npm run build -w client && npm run build -w server",
+    "build:client": "npm run check:promotions && npm run build -w shared && npm run knowledge:check && npm run build -w client",
+    "sync:promotions": "node scripts/promotion-data.mjs --sync",
+    "check:promotions": "node scripts/promotion-data.mjs",
+    "research:validate": "npm run build -w shared && node research/scripts/knowledge-data.mjs validate",
+    "knowledge:clean": "npm run build -w shared && node research/scripts/knowledge-data.mjs clean",
+    "knowledge:validate": "npm run research:validate",
+    "knowledge:sync": "npm run build -w shared && node research/scripts/knowledge-data.mjs sync",
+    "knowledge:check": "node research/scripts/knowledge-data.mjs check",
+    "knowledge:report": "node research/scripts/knowledge-data.mjs report",
+    "build:server": "npm run build -w server",
+    "lint": "npm run lint -w shared && npm run lint -w server && npm run lint -w client",
+    "typecheck": "npm run typecheck -w shared && npm run typecheck -w server && npm run typecheck -w client",
+    "test": "npm run test -w server && npm run test -w client",
+    "test:server": "npm run test -w server",
+    "test:client": "npm run test -w client",
+    "dev:legacy": "VITE_LEGACY_PROXY=1 concurrently -n client,server -c cyan,magenta \"npm run dev:client\" \"npm run dev:server\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

@@ -1,0 +1,6402 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026.12.1",
+  "promotions": [
+    {
+      "id": "P01",
+      "slug": "combo-jimat",
+      "categoryIds": [
+        "bundle"
+      ],
+      "name": {
+        "ms": "Combo Jimat",
+        "en": "Bundle Deal",
+        "zh": "组合套餐"
+      },
+      "description": {
+        "ms": "Gabungkan beberapa produk dalam satu pakej harga istimewa.",
+        "en": "Combine several products into one special-price package.",
+        "zh": "将多个商品组合成一个特价套餐。"
+      },
+      "example": {
+        "ms": "Nasi Lemak + Teh Ais = RM6.50",
+        "en": "Nasi Lemak + Iced Tea = RM6.50",
+        "zh": "椰浆饭 + 冰茶 = RM6.50"
+      },
+      "salesGoalIds": [
+        "increase_average_order_value",
+        "increase_sales_volume"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery",
+        "grocery",
+        "accessories"
+      ],
+      "financialModel": "fixed_bundle_price",
+      "productRequirements": {
+        "minimumDistinctProducts": 2,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "items",
+          "type": "product_quantity_list",
+          "labelKey": {
+            "ms": "Produk & kuantiti",
+            "en": "Products & quantities",
+            "zh": "产品与数量"
+          },
+          "required": true
+        },
+        {
+          "key": "bundlePriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga pakej (RM)",
+            "en": "Package price (RM)",
+            "zh": "套餐价格 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "extraCostSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Kos tambahan (RM)",
+            "en": "Extra cost (RM)",
+            "zh": "额外成本 (RM)"
+          },
+          "required": false,
+          "minimum": 0,
+          "defaultValue": 0
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "anchoring_effect",
+          "explanation": {
+            "ms": "Harga biasa produk menjadi jangkar supaya harga pakej nampak lebih berbaloi.",
+            "en": "Normal item prices anchor the package price as a better deal.",
+            "zh": "单件正价作为锚点，让套餐显得更划算。"
+          },
+          "limitation": {
+            "ms": "Kesan bergantung pada pelanggan.",
+            "en": "Effect depends on the customer.",
+            "zh": "效果因顾客而异。"
+          },
+          "evidenceStatus": "provisional"
+        },
+        {
+          "candidateId": "mental_accounting",
+          "explanation": {
+            "ms": "Satu pakej terasa seperti satu belanja berbanding beberapa pembelian.",
+            "en": "One package feels like one expense instead of several.",
+            "zh": "套餐被视为一次消费而非多笔购买。"
+          },
+          "limitation": {
+            "ms": "Bukan jaminan jualan naik.",
+            "en": "Not a sales guarantee.",
+            "zh": "不保证销量上升。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "duplicate_discount",
+          "ambiguous_stacking"
+        ],
+        "pricingRuleType": "fixed_bundle_price",
+        "eligibilityRuleType": "none",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "misleading_reference_price",
+        "below_target_margin"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Nasi Lemak",
+                "en": "Nasi Lemak",
+                "zh": "椰浆饭"
+              },
+              "quantity": 1,
+              "costSen": 250,
+              "sellingPriceSen": 500
+            },
+            {
+              "name": {
+                "ms": "Teh Ais",
+                "en": "Iced Tea",
+                "zh": "冰茶"
+              },
+              "quantity": 1,
+              "costSen": 80,
+              "sellingPriceSen": 250
+            }
+          ],
+          "promotionPriceSen": 650,
+          "description": {
+            "ms": "Combo sarapan pasar malam.",
+            "en": "Night-market breakfast combo.",
+            "zh": "夜市早餐组合。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Burger Ayam",
+                "en": "Chicken Burger",
+                "zh": "鸡肉汉堡"
+              },
+              "quantity": 1,
+              "costSen": 350,
+              "sellingPriceSen": 700
+            },
+            {
+              "name": {
+                "ms": "Kentang Goreng",
+                "en": "Fries",
+                "zh": "薯条"
+              },
+              "quantity": 1,
+              "costSen": 100,
+              "sellingPriceSen": 300
+            }
+          ],
+          "promotionPriceSen": 850,
+          "description": {
+            "ms": "Set burger + kentang.",
+            "en": "Burger + fries set.",
+            "zh": "汉堡加薯条套餐。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Gabungkan produk pelengkap dalam satu pakej harga menarik.",
+          "en": "Combine complementary products in one attractively priced package.",
+          "zh": "将互补商品组合成价格诱人的套餐。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Pelanggan selalu beli produk ini bersama.",
+            "Nak tingkatkan purata belanja.",
+            "Kos gabungan masih berbaloi."
+          ],
+          "en": [
+            "Customers often buy these together.",
+            "You want higher average spend.",
+            "The combined cost still pays off."
+          ],
+          "zh": [
+            "顾客常一起购买。",
+            "想提高客单价。",
+            "组合成本仍划算。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Pilih produk dan kuantiti.",
+            "Kira jumlah kos termasuk bungkusan.",
+            "Tetapkan harga pakej."
+          ],
+          "en": [
+            "Pick products and quantities.",
+            "Total all costs including packaging.",
+            "Set the package price."
+          ],
+          "zh": [
+            "选择商品和数量。",
+            "计算含包装的总成本。",
+            "设定套餐价。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Jangan lupa kos bungkusan.",
+            "Pastikan tidak rugi.",
+            "Guna harga biasa yang tulen bila tunjuk jimat."
+          ],
+          "en": [
+            "Do not forget packaging costs.",
+            "Make sure it is not a loss.",
+            "Use genuine normal prices when showing savings."
+          ],
+          "zh": [
+            "别忘包装成本。",
+            "确保不亏损。",
+            "展示节省时用真实正价。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "combo",
+        "bundle",
+        "pakej",
+        "set",
+        "套餐"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P02",
+      "slug": "beli-satu-percuma-satu",
+      "categoryIds": [
+        "quantity",
+        "gift"
+      ],
+      "name": {
+        "ms": "Beli 1 Percuma 1",
+        "en": "Buy One Get One",
+        "zh": "买一送一"
+      },
+      "description": {
+        "ms": "Beli satu unit, dapat satu unit percuma.",
+        "en": "Buy one unit, get one free.",
+        "zh": "买一件，送一件。"
+      },
+      "example": {
+        "ms": "Beli 1 kuih, free 1",
+        "en": "Buy 1 kuih, get 1 free",
+        "zh": "买一个糕点送一个"
+      },
+      "salesGoalIds": [
+        "increase_sales_volume",
+        "clear_inventory"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "bakery",
+        "clothing",
+        "accessories",
+        "grocery"
+      ],
+      "financialModel": "buy_x_get_y",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": true
+      },
+      "configurationFields": [
+        {
+          "key": "qualifyingProduct",
+          "type": "product_select",
+          "labelKey": {
+            "ms": "Produk yang layak",
+            "en": "Qualifying product",
+            "zh": "参与商品"
+          },
+          "required": true
+        },
+        {
+          "key": "paidUnits",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Unit dibayar",
+            "en": "Paid units",
+            "zh": "付费件数"
+          },
+          "required": true,
+          "minimum": 1,
+          "defaultValue": 1
+        },
+        {
+          "key": "freeUnits",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Unit percuma",
+            "en": "Free units",
+            "zh": "免费件数"
+          },
+          "required": true,
+          "minimum": 1,
+          "defaultValue": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "zero_price_effect",
+          "explanation": {
+            "ms": "Perkataan \"percuma\" lebih menarik daripada diskaun sama nilai.",
+            "en": "The word \"free\" attracts more than an equal-value discount.",
+            "zh": "“免费”比等值折扣更吸引。"
+          },
+          "limitation": {
+            "ms": "Kos unit percuma mesti ditampung.",
+            "en": "The free unit cost must be covered.",
+            "zh": "免费件成本须被覆盖。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "duplicate_discount",
+          "insufficient_stock"
+        ],
+        "pricingRuleType": "buy_x_get_y",
+        "eligibilityRuleType": "none",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "insufficient_stock",
+        "duplicate_discount"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih Lapis",
+                "en": "Layer Cake",
+                "zh": "千层糕"
+              },
+              "quantity": 2,
+              "costSen": 200,
+              "sellingPriceSen": 300
+            }
+          ],
+          "promotionPriceSen": 300,
+          "description": {
+            "ms": "Kos 2 keping ialah RM2.00; harga bayar RM3.00.",
+            "en": "Cost of 2 pieces is RM2.00; pay RM3.00.",
+            "zh": "两件成本 RM2.00；支付 RM3.00。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "T-Shirt Pasang",
+                "en": "Pasar Malam T-Shirt",
+                "zh": "夜市T恤"
+              },
+              "quantity": 2,
+              "costSen": 800,
+              "sellingPriceSen": 1500
+            }
+          ],
+          "promotionPriceSen": 1500,
+          "description": {
+            "ms": "Beli 1 baju, free 1 sama harga.",
+            "en": "Buy 1 shirt, get 1 equal price free.",
+            "zh": "买一件送同价一件。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Pelanggan bayar satu unit dan menerima unit kedua percuma.",
+          "en": "Customer pays for one unit and gets the second free.",
+          "zh": "顾客支付一件，免费获得第二件。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Stok terlalu banyak.",
+            "Produk murah tapi margin tinggi.",
+            "Nak lajukan stok."
+          ],
+          "en": [
+            "Overstocked on a product.",
+            "Cheap product with high margin.",
+            "Want stock to move faster."
+          ],
+          "zh": [
+            "库存过多。",
+            "低价高利润商品。",
+            "想加快周转。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Pilih produk layak.",
+            "Tetapkan unit berbayar dan percuma.",
+            "Pastikan margin menampung kos percuma."
+          ],
+          "en": [
+            "Pick the qualifying product.",
+            "Set paid and free units.",
+            "Ensure margin covers the free cost."
+          ],
+          "zh": [
+            "选择参与商品。",
+            "设定付费与免费件。",
+            "确保利润覆盖免费成本。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Kos unit percuma menjejaskan untung — kira dulu.",
+            "Pastikan stok cukup."
+          ],
+          "en": [
+            "The free unit eats profit — calculate first.",
+            "Ensure stock is enough."
+          ],
+          "zh": [
+            "免费件侵蚀利润 — 先计算。",
+            "确保库存充足。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "bogo",
+        "percuma",
+        "free",
+        "1for1",
+        "买一送一"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P03",
+      "slug": "beli-x-percuma-y",
+      "categoryIds": [
+        "quantity",
+        "gift"
+      ],
+      "name": {
+        "ms": "Beli X Percuma Y",
+        "en": "Buy X Free Y",
+        "zh": "买X送Y"
+      },
+      "description": {
+        "ms": "Beli kuantiti tertentu, dapat ganjaran percuma.",
+        "en": "Buy a set quantity, get a free reward.",
+        "zh": "购买指定数量，获免费赠品。"
+      },
+      "example": {
+        "ms": "Beli 3, percuma 1",
+        "en": "Buy 3, get 1 free",
+        "zh": "买3送1"
+      },
+      "salesGoalIds": [
+        "increase_sales_volume",
+        "clear_inventory"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery",
+        "grocery",
+        "handmade"
+      ],
+      "financialModel": "buy_x_get_y",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": true
+      },
+      "configurationFields": [
+        {
+          "key": "qualifyingProducts",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Produk kelayakan",
+            "en": "Qualifying products",
+            "zh": "参与商品"
+          },
+          "required": true
+        },
+        {
+          "key": "qualifyingQuantity",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Kuantiti beli (X)",
+            "en": "Buy quantity (X)",
+            "zh": "购买量 (X)"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "rewardProducts",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Produk ganjaran (Y)",
+            "en": "Reward products (Y)",
+            "zh": "赠品 (Y)"
+          },
+          "required": true
+        },
+        {
+          "key": "rewardQuantity",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Kuantiti percuma (Y)",
+            "en": "Free quantity (Y)",
+            "zh": "免费量 (Y)"
+          },
+          "required": true,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "quantity_anchoring",
+          "explanation": {
+            "ms": "Angka \"beli 3\" memberi rujukan yang dorong beli lebih.",
+            "en": "The \"buy 3\" figure nudges larger purchases.",
+            "zh": "“买3”促使更大购买量。"
+          },
+          "limitation": {
+            "ms": "Sesetengah pelanggan tak mahu kuantiti banyak.",
+            "en": "Some customers avoid large quantities.",
+            "zh": "部分顾客不想大量购买。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "insufficient_stock",
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "buy_x_get_y",
+        "eligibilityRuleType": "purchase_condition",
+        "affectedProductScope": "product_pool"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "insufficient_stock",
+        "high_gift_cost"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Karipap",
+                "en": "Curry Puff",
+                "zh": "咖喱角"
+              },
+              "quantity": 4,
+              "costSen": 200,
+              "sellingPriceSen": 600
+            }
+          ],
+          "promotionPriceSen": 600,
+          "description": {
+            "ms": "Kos 4 karipap RM2.00; bayar 3 RM6.00.",
+            "en": "Cost of 4 curry puffs RM2.00; pay for 3 RM6.00.",
+            "zh": "4个咖喱角成本 RM2.00；付3个 RM6.00。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Air Balang",
+                "en": "Jar Drink",
+                "zh": "罐装饮料"
+              },
+              "quantity": 5,
+              "costSen": 250,
+              "sellingPriceSen": 750
+            }
+          ],
+          "promotionPriceSen": 750,
+          "description": {
+            "ms": "Beli 4 balang, free 1.",
+            "en": "Buy 4 jars, get 1 free.",
+            "zh": "买4罐送1罐。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Beli sekurang-kurangnya X unit, menerima Y unit percuma.",
+          "en": "Buy at least X units, receive Y units free.",
+          "zh": "购买至少X件，免费获得Y件。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Nak baket lebih besar.",
+            "Stok lambat habis.",
+            "Kos seunit rendah."
+          ],
+          "en": [
+            "Want bigger baskets.",
+            "Slow-moving stock.",
+            "Low unit cost."
+          ],
+          "zh": [
+            "想提高购买量。",
+            "库存周转慢。",
+            "单位成本低。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tetapkan X.",
+            "Tetapkan Y.",
+            "Sahkan margin menampung kos Y."
+          ],
+          "en": [
+            "Set X.",
+            "Set Y.",
+            "Verify margin covers Y cost."
+          ],
+          "zh": [
+            "设定X。",
+            "设定Y。",
+            "确认利润覆盖Y成本。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Kos Y mesti kecil berbanding X.",
+            "Pastikan stok Y cukup."
+          ],
+          "en": [
+            "Cost of Y must be small vs X.",
+            "Ensure Y stock suffices."
+          ],
+          "zh": [
+            "Y成本须小于X。",
+            "确保Y库存充足。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "buy x free y",
+        "percuma",
+        "free",
+        "量贩"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P04",
+      "slug": "pilih-padankan",
+      "categoryIds": [
+        "bundle",
+        "custom_selection"
+      ],
+      "name": {
+        "ms": "Pilih & Padankan",
+        "en": "Mix & Match",
+        "zh": "自由搭配"
+      },
+      "description": {
+        "ms": "Pelanggan pilih mana-mana produk dari senarai untuk buat set sendiri.",
+        "en": "Customers pick any products from a list to build their own set.",
+        "zh": "顾客从清单中自选商品组成套装。"
+      },
+      "example": {
+        "ms": "Pilih 2 kuih apa saja RM3.00",
+        "en": "Pick any 2 kuih for RM3.00",
+        "zh": "任选2个糕点 RM3.00"
+      },
+      "salesGoalIds": [
+        "increase_average_order_value",
+        "increase_sales_volume"
+      ],
+      "suitableBusinessTypes": [
+        "bakery",
+        "food",
+        "grocery",
+        "accessories",
+        "handmade"
+      ],
+      "financialModel": "custom_bundle_selection",
+      "productRequirements": {
+        "minimumDistinctProducts": 3,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "eligiblePool",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Kolam produk layak",
+            "en": "Eligible product pool",
+            "zh": "可选商品池"
+          },
+          "required": true
+        },
+        {
+          "key": "selectionCount",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Bilangan pilihan",
+            "en": "Number of selections",
+            "zh": "选择数量"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "packagePriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga pakej (RM)",
+            "en": "Package price (RM)",
+            "zh": "套装价 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "allowRepeats",
+          "type": "optional_text",
+          "labelKey": {
+            "ms": "Benarkan ulang item?",
+            "en": "Allow repeated items?",
+            "zh": "允许重复？"
+          },
+          "required": false
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "choice_and_autonomy",
+          "explanation": {
+            "ms": "Memilih sendiri rasa lebih memuaskan berbanding set tetap.",
+            "en": "Choosing yourself feels better than a fixed set.",
+            "zh": "自选比固定套装更令人满足。"
+          },
+          "limitation": {
+            "ms": "Terlalu banyak pilihan boleh mengelirukan.",
+            "en": "Too many options can confuse.",
+            "zh": "选项过多会让人困惑。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "unknown_package_cost",
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "custom_bundle_selection",
+        "eligibilityRuleType": "none",
+        "affectedProductScope": "product_pool"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "unknown_package_cost"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih Pelbagai",
+                "en": "Assorted Kuih",
+                "zh": "各式糕点"
+              },
+              "quantity": 2,
+              "costSen": 100,
+              "sellingPriceSen": 300
+            }
+          ],
+          "promotionPriceSen": 300,
+          "description": {
+            "ms": "Pilih mana-mana 2 daripada 5 jenis kuih.",
+            "en": "Pick any 2 of 5 kuih types.",
+            "zh": "从5种糕点任选2个。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Topping",
+                "en": "Toppings",
+                "zh": "配料"
+              },
+              "quantity": 3,
+              "costSen": 120,
+              "sellingPriceSen": 400
+            }
+          ],
+          "promotionPriceSen": 400,
+          "description": {
+            "ms": "Pilih 3 topping untuk ais krim.",
+            "en": "Pick 3 toppings for ice cream.",
+            "zh": "任选3种冰淇淋配料。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Pelanggan membina set sendiri daripada kolam produk yang diluluskan.",
+          "en": "Customers build their own set from an approved product pool.",
+          "zh": "顾客从指定商品池自组套装。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Produk ada pelbagai jenis.",
+            "Nak beri kawalan kepada pelanggan."
+          ],
+          "en": [
+            "Many product varieties.",
+            "Want to give customers control."
+          ],
+          "zh": [
+            "商品种类多。",
+            "想让顾客自主。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tentukan kolam produk.",
+            "Tetapkan bilangan pilihan dan harga.",
+            "Kos terburuk: semua pilih item termahal."
+          ],
+          "en": [
+            "Define the product pool.",
+            "Set selection count and price.",
+            "Worst case: everyone picks the priciest items."
+          ],
+          "zh": [
+            "定义商品池。",
+            "设定数量和价格。",
+            "最坏情况：全选最贵商品。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Kos terburuk perlu dikira.",
+            "Harga pakej perlu menampung item termahal."
+          ],
+          "en": [
+            "Worst-case cost must be calculated.",
+            "The price must cover the priciest items."
+          ],
+          "zh": [
+            "须计算最坏成本。",
+            "价格须覆盖最贵商品。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "mix",
+        "match",
+        "padan",
+        "pilih",
+        "搭配"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P05",
+      "slug": "tambah-murah",
+      "categoryIds": [
+        "discount",
+        "bundle"
+      ],
+      "name": {
+        "ms": "Tambah Murah",
+        "en": "Add-on Deal",
+        "zh": "加购优惠"
+      },
+      "description": {
+        "ms": "Tambah produk lain pada harga istimewa bila beli produk utama.",
+        "en": "Add another product at a special price with a main purchase.",
+        "zh": "购买主商品时以特价加购其他商品。"
+      },
+      "example": {
+        "ms": "Tambah RM1.50 untuk Teh Ais",
+        "en": "Add RM1.50 for Iced Tea",
+        "zh": "加 RM1.50 购冰茶"
+      },
+      "salesGoalIds": [
+        "increase_average_order_value"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery",
+        "grocery"
+      ],
+      "financialModel": "conditional_add_on",
+      "productRequirements": {
+        "minimumDistinctProducts": 2,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "baseProduct",
+          "type": "product_select",
+          "labelKey": {
+            "ms": "Produk asas",
+            "en": "Base product",
+            "zh": "主商品"
+          },
+          "required": true
+        },
+        {
+          "key": "addOnProduct",
+          "type": "product_select",
+          "labelKey": {
+            "ms": "Produk tambahan",
+            "en": "Add-on product",
+            "zh": "加购商品"
+          },
+          "required": true
+        },
+        {
+          "key": "addOnPriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga tambahan (RM)",
+            "en": "Add-on price (RM)",
+            "zh": "加购价 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "maxAddOns",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Tambahan maksimum",
+            "en": "Maximum add-ons",
+            "zh": "最多加购数"
+          },
+          "required": false,
+          "minimum": 1,
+          "defaultValue": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "mental_accounting",
+          "explanation": {
+            "ms": "Harga tambahan kecil terasa seperti \"sikit je\" berbanding harga penuh.",
+            "en": "A small add-on price feels minor versus the full price.",
+            "zh": "小额加购价感觉比正价轻松。"
+          },
+          "limitation": {
+            "ms": "Boleh ditolak jika tidak menarik.",
+            "en": "Can be declined if unappealing.",
+            "zh": "若无吸引力会被拒绝。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "conditional_add_on",
+        "eligibilityRuleType": "purchase_condition",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "zero_margin"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Nasi Lemak",
+                "en": "Nasi Lemak",
+                "zh": "椰浆饭"
+              },
+              "quantity": 1,
+              "costSen": 250,
+              "sellingPriceSen": 500
+            },
+            {
+              "name": {
+                "ms": "Teh Ais",
+                "en": "Iced Tea",
+                "zh": "冰茶"
+              },
+              "quantity": 1,
+              "costSen": 80,
+              "sellingPriceSen": 150
+            }
+          ],
+          "promotionPriceSen": 650,
+          "description": {
+            "ms": "Beli nasi lemak, tambah RM1.50 dapat teh ais.",
+            "en": "Buy nasi lemak, add RM1.50 for iced tea.",
+            "zh": "买椰浆饭加 RM1.50 得冰茶。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Burger",
+                "en": "Burger",
+                "zh": "汉堡"
+              },
+              "quantity": 1,
+              "costSen": 350,
+              "sellingPriceSen": 700
+            },
+            {
+              "name": {
+                "ms": "Air Kotak",
+                "en": "Boxed Drink",
+                "zh": "盒装饮料"
+              },
+              "quantity": 1,
+              "costSen": 120,
+              "sellingPriceSen": 200
+            }
+          ],
+          "promotionPriceSen": 900,
+          "description": {
+            "ms": "Beli burger, tambah RM2.00 dapat air kotak.",
+            "en": "Buy a burger, add RM2.00 for a boxed drink.",
+            "zh": "买汉堡加 RM2.00 得盒装饮料。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Tawarkan item tambahan pada harga rendah apabila pelanggan beli produk utama.",
+          "en": "Offer an extra item at a low price with a main purchase.",
+          "zh": "购买主商品时以低价提供加购。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Pelanggan sudah \"buka dompet\".",
+            "Nak naikkan purata belanja."
+          ],
+          "en": [
+            "Customer is already paying.",
+            "Want a higher average spend."
+          ],
+          "zh": [
+            "顾客已在消费。",
+            "想提高客单价。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Pilih produk asas.",
+            "Pilih produk tambahan dengan kos rendah.",
+            "Tetapkan harga tambahan."
+          ],
+          "en": [
+            "Pick a base product.",
+            "Pick a low-cost add-on.",
+            "Set the add-on price."
+          ],
+          "zh": [
+            "选主商品。",
+            "选低成本加购品。",
+            "设定加购价。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Harga tambahan perlu menampung kos.",
+            "Jangan tawar terlalu banyak kali."
+          ],
+          "en": [
+            "The add-on price must cover cost.",
+            "Do not offer too many times."
+          ],
+          "zh": [
+            "加购价须覆盖成本。",
+            "勿过度推销。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "addon",
+        "tambah",
+        "add on",
+        "加购"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P06",
+      "slug": "beli-banyak-jimat",
+      "categoryIds": [
+        "quantity",
+        "discount"
+      ],
+      "name": {
+        "ms": "Beli Banyak, Jimat",
+        "en": "Quantity Discount",
+        "zh": "多买多省"
+      },
+      "description": {
+        "ms": "Harga seunit lebih murah bila beli kuantiti lebih banyak.",
+        "en": "Lower per-unit price when buying more.",
+        "zh": "买得越多单价越低。"
+      },
+      "example": {
+        "ms": "3 keping RM10 (biasa RM4 sekeping)",
+        "en": "3 for RM10 (normally RM4 each)",
+        "zh": "3件 RM10（单价 RM4）"
+      },
+      "salesGoalIds": [
+        "increase_sales_volume",
+        "clear_inventory"
+      ],
+      "suitableBusinessTypes": [
+        "bakery",
+        "food",
+        "grocery",
+        "clothing",
+        "handmade"
+      ],
+      "financialModel": "quantity_tier_price",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": true
+      },
+      "configurationFields": [
+        {
+          "key": "product",
+          "type": "product_select",
+          "labelKey": {
+            "ms": "Produk",
+            "en": "Product",
+            "zh": "商品"
+          },
+          "required": true
+        },
+        {
+          "key": "minimumQuantity",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Kuantiti minimum",
+            "en": "Minimum quantity",
+            "zh": "最低数量"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "tierPriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga pakej kuantiti (RM)",
+            "en": "Quantity tier price (RM)",
+            "zh": "量贩价 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "quantity_anchoring",
+          "explanation": {
+            "ms": "Kuantiti besar memberi rujukan \"beli lebih, jimat lebih\".",
+            "en": "Large quantities signal \"buy more, save more\".",
+            "zh": "大数量传达“多买多省”。"
+          },
+          "limitation": {
+            "ms": "Margin seunit berkurang.",
+            "en": "Per-unit margin shrinks.",
+            "zh": "单位利润减少。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "duplicate_discount",
+          "insufficient_stock"
+        ],
+        "pricingRuleType": "quantity_tier_price",
+        "eligibilityRuleType": "purchase_condition",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_target_margin",
+        "below_cost",
+        "insufficient_stock"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih",
+                "en": "Kuih",
+                "zh": "糕点"
+              },
+              "quantity": 3,
+              "costSen": 300,
+              "sellingPriceSen": 1200
+            }
+          ],
+          "promotionPriceSen": 1000,
+          "description": {
+            "ms": "3 kuih RM10 vs RM12 biasa.",
+            "en": "3 kuih RM10 vs RM12 normally.",
+            "zh": "3个糕点 RM10（原 RM12）。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "T-Shirt",
+                "en": "T-Shirt",
+                "zh": "T恤"
+              },
+              "quantity": 5,
+              "costSen": 2000,
+              "sellingPriceSen": 2500
+            }
+          ],
+          "promotionPriceSen": 10000,
+          "description": {
+            "ms": "5 baju RM100 vs RM125 biasa.",
+            "en": "5 shirts RM100 vs RM125 normally.",
+            "zh": "5件T恤 RM100（原 RM125）。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Berikan harga kuantiti lebih rendah untuk pembelian pukal.",
+          "en": "Give a lower bulk price for quantity purchases.",
+          "zh": "为批量购买提供更低单价。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Nak jual kuantiti banyak.",
+            "Stok lambat."
+          ],
+          "en": [
+            "Want large sales volume.",
+            "Slow stock."
+          ],
+          "zh": [
+            "想提高销量。",
+            "库存积压。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Pilih produk.",
+            "Tetapkan kuantiti minimum.",
+            "Tetapkan harga pakej."
+          ],
+          "en": [
+            "Pick the product.",
+            "Set the minimum quantity.",
+            "Set the package price."
+          ],
+          "zh": [
+            "选商品。",
+            "设定最低量。",
+            "设定套餐价。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Margin seunit turun — semak sasaran.",
+            "Pastikan stok cukup."
+          ],
+          "en": [
+            "Per-unit margin drops — check target.",
+            "Ensure stock is enough."
+          ],
+          "zh": [
+            "单位利润下降 — 检查目标。",
+            "确保库存充足。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "quantity",
+        "bulk",
+        "banyak",
+        "pukal",
+        "量贩"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P07",
+      "slug": "hadiah-percuma",
+      "categoryIds": [
+        "gift",
+        "customer_acquisition"
+      ],
+      "name": {
+        "ms": "Hadiah Percuma",
+        "en": "Free Gift",
+        "zh": "免费赠品"
+      },
+      "description": {
+        "ms": "Hadiah percuma apabila pembelian memenuhi syarat.",
+        "en": "A free gift when the purchase qualifies.",
+        "zh": "符合条件即送免费赠品。"
+      },
+      "example": {
+        "ms": "Belanja RM30, free beg kecil",
+        "en": "Spend RM30, get a small bag",
+        "zh": "消费 RM30 送小包"
+      },
+      "salesGoalIds": [
+        "increase_average_order_value",
+        "attract_new_customers"
+      ],
+      "suitableBusinessTypes": [
+        "beauty",
+        "accessories",
+        "clothing",
+        "grocery",
+        "handmade"
+      ],
+      "financialModel": "free_gift",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "purchaseThresholdSen",
+          "type": "purchase_threshold",
+          "labelKey": {
+            "ms": "Belanja minimum (RM)",
+            "en": "Minimum spend (RM)",
+            "zh": "最低消费 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "giftProduct",
+          "type": "product_select",
+          "labelKey": {
+            "ms": "Produk hadiah",
+            "en": "Gift product",
+            "zh": "赠品"
+          },
+          "required": true
+        },
+        {
+          "key": "giftQuantity",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Kuantiti hadiah",
+            "en": "Gift quantity",
+            "zh": "赠品数量"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "giftCostSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Kos hadiah (RM)",
+            "en": "Gift cost (RM)",
+            "zh": "赠品成本 (RM)"
+          },
+          "required": true,
+          "minimum": 0
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "zero_price_effect",
+          "explanation": {
+            "ms": "Hadiah \"percuma\" menambah nilai tanpa turunkan harga.",
+            "en": "A \"free\" gift adds value without dropping the price.",
+            "zh": "“免费”赠品在不降价的情况下增值。"
+          },
+          "limitation": {
+            "ms": "Kos hadiah menjejaskan margin.",
+            "en": "Gift cost cuts margin.",
+            "zh": "赠品成本降低利润。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "high_gift_cost",
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "free_gift",
+        "eligibilityRuleType": "purchase_condition",
+        "affectedProductScope": "order"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "high_gift_cost",
+        "zero_margin"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kosmetik",
+                "en": "Cosmetics",
+                "zh": "化妆品"
+              },
+              "quantity": 1,
+              "costSen": 1500,
+              "sellingPriceSen": 3000
+            },
+            {
+              "name": {
+                "ms": "Pouch",
+                "en": "Pouch",
+                "zh": "小袋"
+              },
+              "quantity": 1,
+              "costSen": 300,
+              "sellingPriceSen": 0
+            }
+          ],
+          "promotionPriceSen": 3000,
+          "description": {
+            "ms": "Belanja RM30, dapat pouch percuma (kos RM3).",
+            "en": "Spend RM30, get a pouch free (cost RM3).",
+            "zh": "消费 RM30 送小袋（成本 RM3）。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Tudung",
+                "en": "Hijab",
+                "zh": "头巾"
+              },
+              "quantity": 2,
+              "costSen": 1800,
+              "sellingPriceSen": 5000
+            }
+          ],
+          "promotionPriceSen": 5000,
+          "description": {
+            "ms": "Beli 2 tudung, free pin set.",
+            "en": "Buy 2 hijabs, get a pin set free.",
+            "zh": "买2头巾送别针套装。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Berikan hadiah apabila pembelian melepasi syarat.",
+          "en": "Give a gift once the purchase passes a condition.",
+          "zh": "满足条件即赠礼。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Nak tingkatkan nilai belanja.",
+            "Hadiah kos rendah tapi bernilai."
+          ],
+          "en": [
+            "Want bigger baskets.",
+            "Low-cost gift with value."
+          ],
+          "zh": [
+            "想提高消费额。",
+            "低成本有价值感的赠品。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tetapkan syarat belanja.",
+            "Pilih hadiah dan kira kos."
+          ],
+          "en": [
+            "Set the spend condition.",
+            "Pick the gift and its cost."
+          ],
+          "zh": [
+            "设定消费条件。",
+            "选赠品并计成本。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Kos hadiah mesti kecil vs belanja.",
+            "Hadiah perlu benar diberikan."
+          ],
+          "en": [
+            "Gift cost small vs spend.",
+            "The gift must be given."
+          ],
+          "zh": [
+            "赠品成本须小于消费额。",
+            "赠品必须真实提供。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "free gift",
+        "hadiah",
+        "gift",
+        "赠品"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P08",
+      "slug": "jualan-kilat",
+      "categoryIds": [
+        "time_based",
+        "discount"
+      ],
+      "name": {
+        "ms": "Jualan Kilat",
+        "en": "Flash Sale",
+        "zh": "闪购"
+      },
+      "description": {
+        "ms": "Diskaun sebenar dalam masa singkat yang ditetapkan.",
+        "en": "A genuine discount within a fixed short window.",
+        "zh": "限时短窗口内的真实折扣。"
+      },
+      "example": {
+        "ms": "2 jam saja: semua burger -20%",
+        "en": "2 hours only: all burgers 20% off",
+        "zh": "仅2小时：汉堡8折"
+      },
+      "salesGoalIds": [
+        "increase_sales_volume",
+        "attract_new_customers"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "clothing",
+        "accessories",
+        "grocery"
+      ],
+      "financialModel": "percentage_discount",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": true
+      },
+      "configurationFields": [
+        {
+          "key": "products",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Produk terlibat",
+            "en": "Included products",
+            "zh": "参与商品"
+          },
+          "required": true
+        },
+        {
+          "key": "timeWindow",
+          "type": "time_range",
+          "labelKey": {
+            "ms": "Tetingkap masa",
+            "en": "Time window",
+            "zh": "时段"
+          },
+          "required": true
+        },
+        {
+          "key": "discountPercent",
+          "type": "percentage",
+          "labelKey": {
+            "ms": "Diskaun (%)",
+            "en": "Discount (%)",
+            "zh": "折扣 (%)"
+          },
+          "required": true,
+          "minimum": 1,
+          "maximum": 99
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "time_limited_offers",
+          "explanation": {
+            "ms": "Had masa mendorong beli sekarang.",
+            "en": "A deadline nudges buying now.",
+            "zh": "期限促使立即购买。"
+          },
+          "limitation": {
+            "ms": "Diskaun mesti tulen.",
+            "en": "The discount must be genuine.",
+            "zh": "折扣必须真实。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "time_compatible",
+        "conflictFlags": [
+          "duplicate_discount",
+          "fabricated_scarcity"
+        ],
+        "pricingRuleType": "percentage_discount",
+        "eligibilityRuleType": "time_window",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "fabricated_scarcity",
+        "duplicate_discount"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih",
+                "en": "Kuih",
+                "zh": "糕点"
+              },
+              "quantity": 1,
+              "costSen": 100,
+              "sellingPriceSen": 200
+            }
+          ],
+          "promotionPriceSen": 160,
+          "description": {
+            "ms": "Jam 1 tengah hari: kuih 20% murah.",
+            "en": "1pm hour: kuih 20% off.",
+            "zh": "下午1点：糕点8折。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Burger",
+                "en": "Burger",
+                "zh": "汉堡"
+              },
+              "quantity": 1,
+              "costSen": 350,
+              "sellingPriceSen": 700
+            }
+          ],
+          "promotionPriceSen": 595,
+          "description": {
+            "ms": "Jam sibuk malam: burger 15% murah.",
+            "en": "Busy night hour: burgers 15% off.",
+            "zh": "晚间：汉堡85折。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Diskaun sebenar untuk tempoh singkat dinyatakan.",
+          "en": "A genuine discount for a stated short period.",
+          "zh": "明确短期内的真实折扣。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Jam kurang pelanggan.",
+            "Nak kesegerahan benar."
+          ],
+          "en": [
+            "Quiet hours.",
+            "Genuine urgency."
+          ],
+          "zh": [
+            "冷门时段。",
+            "真实紧迫感。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Pilih produk dan tempoh.",
+            "Tetapkan diskaun."
+          ],
+          "en": [
+            "Pick products and window.",
+            "Set the discount."
+          ],
+          "zh": [
+            "选商品和时段。",
+            "设定折扣。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Diskaun mesti benar terhad.",
+            "Jangan palsukan kesegeraan."
+          ],
+          "en": [
+            "The limit must be real.",
+            "Never fake urgency."
+          ],
+          "zh": [
+            "优惠必须真实限时。",
+            "勿制造虚假紧迫。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "flash",
+        "kilat",
+        "闪购",
+        "sale"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P09",
+      "slug": "waktu-jimat",
+      "categoryIds": [
+        "time_based",
+        "discount"
+      ],
+      "name": {
+        "ms": "Waktu Jimat",
+        "en": "Happy Hour",
+        "zh": "欢乐时光"
+      },
+      "description": {
+        "ms": "Harga istimewa pada waktu tertentu setiap hari.",
+        "en": "Special prices at set hours daily.",
+        "zh": "每日特定时段特价。"
+      },
+      "example": {
+        "ms": "Teh tarik RM1.50 sebelum 11 pagi",
+        "en": "Teh tarik RM1.50 before 11am",
+        "zh": "11点前拉茶 RM1.50"
+      },
+      "salesGoalIds": [
+        "increase_sales_volume",
+        "attract_new_customers"
+      ],
+      "suitableBusinessTypes": [
+        "beverage",
+        "food",
+        "grocery"
+      ],
+      "financialModel": "fixed_unit_price",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "products",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Produk terlibat",
+            "en": "Included products",
+            "zh": "参与商品"
+          },
+          "required": true
+        },
+        {
+          "key": "timeWindow",
+          "type": "time_range",
+          "labelKey": {
+            "ms": "Tetingkap masa",
+            "en": "Time window",
+            "zh": "时段"
+          },
+          "required": true
+        },
+        {
+          "key": "promoPriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga waktu (RM)",
+            "en": "Hour price (RM)",
+            "zh": "时段价 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "temporal_incentives",
+          "explanation": {
+            "ms": "Ganjaran bermasa mengalihkan permintaan ke jam lengang.",
+            "en": "Time rewards shift demand to quiet hours.",
+            "zh": "时间激励转移需求到冷门时段。"
+          },
+          "limitation": {
+            "ms": "Boleh kurangkan margin jam sibuk.",
+            "en": "May cut busy-hour margin.",
+            "zh": "或影响高峰利润。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "time_compatible",
+        "conflictFlags": [
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "fixed_unit_price",
+        "eligibilityRuleType": "time_window",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_target_margin",
+        "zero_margin"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kopi",
+                "en": "Coffee",
+                "zh": "咖啡"
+              },
+              "quantity": 1,
+              "costSen": 80,
+              "sellingPriceSen": 250
+            }
+          ],
+          "promotionPriceSen": 150,
+          "description": {
+            "ms": "Sebelum 11 pagi: kopi RM1.50 (biasa RM2.50).",
+            "en": "Before 11am: coffee RM1.50 (normally RM2.50).",
+            "zh": "11点前咖啡 RM1.50（原 RM2.50）。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Air Sirap",
+                "en": "Cordial",
+                "zh": "糖浆饮料"
+              },
+              "quantity": 1,
+              "costSen": 40,
+              "sellingPriceSen": 150
+            }
+          ],
+          "promotionPriceSen": 100,
+          "description": {
+            "ms": "Jam 3-5: air sirap RM1.00.",
+            "en": "3-5pm: cordial RM1.00.",
+            "zh": "3-5点糖浆饮料 RM1.00。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Harga rendah pada tetingkap masa berulang.",
+          "en": "Low prices in a recurring window.",
+          "zh": "固定重复时段低价。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Pagi lengang.",
+            "Nak isi jam kosong."
+          ],
+          "en": [
+            "Quiet mornings.",
+            "Fill empty hours."
+          ],
+          "zh": [
+            "上午冷清。",
+            "填补空闲。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Pilih tetingkap masa.",
+            "Tetapkan harga."
+          ],
+          "en": [
+            "Pick the window.",
+            "Set the price."
+          ],
+          "zh": [
+            "选时段。",
+            "定价。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Kos mesti ditampung.",
+            "Jangan ajar pelanggan tunggu jam murah saja."
+          ],
+          "en": [
+            "Cover your costs.",
+            "Do not train wait-only behavior."
+          ],
+          "zh": [
+            "覆盖成本。",
+            "勿让顾客只等低价。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "happy hour",
+        "waktu",
+        "时段"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P10",
+      "slug": "promo-akhir-hari",
+      "categoryIds": [
+        "time_based",
+        "discount"
+      ],
+      "name": {
+        "ms": "Promo Akhir Hari",
+        "en": "Closing Sale",
+        "zh": "收档特卖"
+      },
+      "description": {
+        "ms": "Harga turun menjelang tutup untuk habiskan stok hari itu.",
+        "en": "Prices drop near closing to clear the day’s stock.",
+        "zh": "收摊前降价清当日库存。"
+      },
+      "example": {
+        "ms": "Selepas 8 malam: semua RM1",
+        "en": "After 8pm: everything RM1",
+        "zh": "晚8点后一律 RM1"
+      },
+      "salesGoalIds": [
+        "clear_inventory"
+      ],
+      "suitableBusinessTypes": [
+        "bakery",
+        "food",
+        "grocery",
+        "beverage"
+      ],
+      "financialModel": "fixed_unit_price",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "products",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Produk terlibat",
+            "en": "Included products",
+            "zh": "参与商品"
+          },
+          "required": true
+        },
+        {
+          "key": "windowStart",
+          "type": "time_range",
+          "labelKey": {
+            "ms": "Masa mula",
+            "en": "Window start",
+            "zh": "开始时间"
+          },
+          "required": true
+        },
+        {
+          "key": "promoPriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga akhir (RM)",
+            "en": "Closing price (RM)",
+            "zh": "收档价 (RM)"
+          },
+          "required": true,
+          "minimum": 0
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "time_limited_offers",
+          "explanation": {
+            "ms": "Hari yang hampir tamat menjadikan tawaran benar terhad.",
+            "en": "The day ending makes it genuinely limited.",
+            "zh": "当日将尽使优惠真实有限。"
+          },
+          "limitation": {
+            "ms": "Guna hanya bila stok perlu dihabiskan.",
+            "en": "Use only when stock must clear.",
+            "zh": "仅在需清货时使用。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "time_compatible",
+        "conflictFlags": [
+          "below_cost",
+          "fabricated_scarcity"
+        ],
+        "pricingRuleType": "fixed_unit_price",
+        "eligibilityRuleType": "time_window",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "zero_margin",
+        "below_target_margin"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Nasi Lemak",
+                "en": "Nasi Lemak",
+                "zh": "椰浆饭"
+              },
+              "quantity": 1,
+              "costSen": 250,
+              "sellingPriceSen": 500
+            }
+          ],
+          "promotionPriceSen": 200,
+          "description": {
+            "ms": "8 malam: nasi lemak baki RM2 (biasa RM5).",
+            "en": "8pm: leftover nasi lemak RM2 (normally RM5).",
+            "zh": "晚8点：剩椰浆饭 RM2（原 RM5）。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih",
+                "en": "Kuih",
+                "zh": "糕点"
+              },
+              "quantity": 1,
+              "costSen": 100,
+              "sellingPriceSen": 200
+            }
+          ],
+          "promotionPriceSen": 100,
+          "description": {
+            "ms": "Tutup gerai: kuih RM1.",
+            "en": "Closing: kuih RM1.",
+            "zh": "收摊：糕点 RM1。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Jual baki stok murah sebelum tutup.",
+          "en": "Sell leftovers cheaply before closing.",
+          "zh": "收摊前低价清库存。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Stok tak tahan lama.",
+            "Kurangkan terbuang."
+          ],
+          "en": [
+            "Perishables.",
+            "Reduce waste."
+          ],
+          "zh": [
+            "易腐商品。",
+            "减少浪费。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Pilih masa akhir.",
+            "Tetapkan harga penutup."
+          ],
+          "en": [
+            "Pick the closing time.",
+            "Set the closing price."
+          ],
+          "zh": [
+            "选收档时间。",
+            "定收档价。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Pulih sebahagian kos jika boleh.",
+            "Jangan biasa jual bawah kos."
+          ],
+          "en": [
+            "Recover some cost.",
+            "Do not routinely sell below cost."
+          ],
+          "zh": [
+            "尽量回收成本。",
+            "勿习惯亏本卖。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "closing",
+        "akhir",
+        "clearance",
+        "收档"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P11",
+      "slug": "pembeli-awal",
+      "categoryIds": [
+        "time_based",
+        "customer_acquisition",
+        "discount"
+      ],
+      "name": {
+        "ms": "Pembeli Awal",
+        "en": "Early Bird",
+        "zh": "早鸟优惠"
+      },
+      "description": {
+        "ms": "Ganjaran untuk yang datang atau beli lebih awal.",
+        "en": "A reward for early arrivals or buyers.",
+        "zh": "奖励早到早买者。"
+      },
+      "example": {
+        "ms": "20 pelanggan pertama dapat diskaun",
+        "en": "First 20 customers get a discount",
+        "zh": "前20名顾客享折扣"
+      },
+      "salesGoalIds": [
+        "attract_new_customers",
+        "increase_sales_volume"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery",
+        "clothing",
+        "grocery"
+      ],
+      "financialModel": "percentage_discount",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "window",
+          "type": "date_range",
+          "labelKey": {
+            "ms": "Tempoh awal",
+            "en": "Early window",
+            "zh": "早鸟期"
+          },
+          "required": true
+        },
+        {
+          "key": "customerLimit",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Had pelanggan",
+            "en": "Customer limit",
+            "zh": "人数上限"
+          },
+          "required": false,
+          "minimum": 1
+        },
+        {
+          "key": "discountPercent",
+          "type": "percentage",
+          "labelKey": {
+            "ms": "Diskaun (%)",
+            "en": "Discount (%)",
+            "zh": "折扣 (%)"
+          },
+          "required": true,
+          "minimum": 1,
+          "maximum": 99
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "genuine_scarcity",
+          "explanation": {
+            "ms": "Had sebenar mendorong tindakan awal.",
+            "en": "A real limit motivates early action.",
+            "zh": "真实限额促进行动。"
+          },
+          "limitation": {
+            "ms": "Had mesti dikuatkuasakan.",
+            "en": "The limit must be enforced.",
+            "zh": "限额必须执行。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "unverified_customer_eligibility",
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "percentage_discount",
+        "eligibilityRuleType": "time_window",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_target_margin",
+        "unverified_customer_eligibility",
+        "fabricated_scarcity"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih",
+                "en": "Kuih",
+                "zh": "糕点"
+              },
+              "quantity": 1,
+              "costSen": 100,
+              "sellingPriceSen": 200
+            }
+          ],
+          "promotionPriceSen": 180,
+          "description": {
+            "ms": "Sebelum 10 pagi: kuih 10% murah.",
+            "en": "Before 10am: kuih 10% off.",
+            "zh": "10点前糕点9折。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kopi Besar",
+                "en": "Large Coffee",
+                "zh": "大杯咖啡"
+              },
+              "quantity": 1,
+              "costSen": 120,
+              "sellingPriceSen": 300
+            }
+          ],
+          "promotionPriceSen": 300,
+          "description": {
+            "ms": "30 pelanggan pertama: free naik saiz.",
+            "en": "First 30 customers: free size upgrade.",
+            "zh": "前30名免费升杯。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Kelebihan untuk yang lebih awal.",
+          "en": "An advantage for the early.",
+          "zh": "给早到者优惠。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Isi jam awal operasi.",
+            "Cipta rasa jangan terlepas."
+          ],
+          "en": [
+            "Fill early hours.",
+            "Create FOMO honestly."
+          ],
+          "zh": [
+            "填补开店时段。",
+            "制造诚实的紧迫。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tetapkan tempoh atau had pelanggan.",
+            "Tetapkan ganjaran."
+          ],
+          "en": [
+            "Set window or limit.",
+            "Set the reward."
+          ],
+          "zh": [
+            "设期限或人数。",
+            "定优惠。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Kuatkuasakan had dengan jujur.",
+            "Diskaun jangan terlalu dalam."
+          ],
+          "en": [
+            "Enforce honestly.",
+            "No overly deep discounts."
+          ],
+          "zh": [
+            "诚实执行。",
+            "折扣别过深。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "early bird",
+        "awal",
+        "早鸟"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P12",
+      "slug": "set-keluarga",
+      "categoryIds": [
+        "bundle"
+      ],
+      "name": {
+        "ms": "Set Keluarga",
+        "en": "Family Package",
+        "zh": "家庭套餐"
+      },
+      "description": {
+        "ms": "Pakej besar untuk dikongsi keluarga.",
+        "en": "A large shareable family package.",
+        "zh": "家庭分享大套餐。"
+      },
+      "example": {
+        "ms": "Set ayam 4 orang RM30",
+        "en": "4-person chicken set RM30",
+        "zh": "4人炸鸡套餐 RM30"
+      },
+      "salesGoalIds": [
+        "increase_average_order_value",
+        "increase_sales_volume"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery"
+      ],
+      "financialModel": "fixed_bundle_price",
+      "productRequirements": {
+        "minimumDistinctProducts": 2,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "items",
+          "type": "product_quantity_list",
+          "labelKey": {
+            "ms": "Produk & kuantiti",
+            "en": "Products & quantities",
+            "zh": "产品与数量"
+          },
+          "required": true
+        },
+        {
+          "key": "packagePriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga set (RM)",
+            "en": "Package price (RM)",
+            "zh": "套餐价 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "servesNote",
+          "type": "optional_text",
+          "labelKey": {
+            "ms": "Nota hidangan",
+            "en": "Serving note",
+            "zh": "份量说明"
+          },
+          "required": false
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "mental_accounting",
+          "explanation": {
+            "ms": "Satu harga satu hidangan senang keputusan.",
+            "en": "One price one meal is easy.",
+            "zh": "一价一餐便于决策。"
+          },
+          "limitation": {
+            "ms": "Sesuai bila pelanggan berkumpulan.",
+            "en": "Fits group customers.",
+            "zh": "适合结伴顾客。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "fixed_bundle_price",
+        "eligibilityRuleType": "none",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "unknown_package_cost"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Ayam Goreng",
+                "en": "Fried Chicken",
+                "zh": "炸鸡"
+              },
+              "quantity": 4,
+              "costSen": 1200,
+              "sellingPriceSen": 2400
+            },
+            {
+              "name": {
+                "ms": "Pepsi",
+                "en": "Drinks",
+                "zh": "饮料"
+              },
+              "quantity": 4,
+              "costSen": 240,
+              "sellingPriceSen": 800
+            }
+          ],
+          "promotionPriceSen": 3000,
+          "description": {
+            "ms": "Ayam + kentang + 4 drink RM30.",
+            "en": "Chicken + fries + 4 drinks RM30.",
+            "zh": "炸鸡薯条4饮料 RM30。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Nasi Lemak",
+                "en": "Nasi Lemak",
+                "zh": "椰浆饭"
+              },
+              "quantity": 4,
+              "costSen": 1000,
+              "sellingPriceSen": 2000
+            }
+          ],
+          "promotionPriceSen": 2000,
+          "description": {
+            "ms": "Nasi lemak family RM20 (4 bungkus).",
+            "en": "Nasi lemak family RM20 (4 packs).",
+            "zh": "家庭椰浆饭 RM20（4包）。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Pakej besar harga tetap untuk berkongsi.",
+          "en": "Large fixed-price shareable package.",
+          "zh": "固定价格分享大套餐。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Kawasan ramai keluarga."
+          ],
+          "en": [
+            "Family-heavy area."
+          ],
+          "zh": [
+            "家庭客多。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Kuantiti ikut saiz keluarga.",
+            "Kira kos.",
+            "Tetapkan harga."
+          ],
+          "en": [
+            "Size for a family.",
+            "Compute cost.",
+            "Set price."
+          ],
+          "zh": [
+            "按家庭定量。",
+            "算成本。",
+            "定价。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Kawal kos keseluruhan.",
+            "Bungkusan besar menambah kos."
+          ],
+          "en": [
+            "Watch total cost.",
+            "Big packaging costs."
+          ],
+          "zh": [
+            "控制总成本。",
+            "大包装有成本。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "family",
+        "keluarga",
+        "家庭"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P13",
+      "slug": "set-berdua",
+      "categoryIds": [
+        "bundle"
+      ],
+      "name": {
+        "ms": "Set Berdua",
+        "en": "Couple Package",
+        "zh": "双人套餐"
+      },
+      "description": {
+        "ms": "Pakej dua orang pada harga istimewa.",
+        "en": "Two-person special-price package.",
+        "zh": "两人特惠套餐。"
+      },
+      "example": {
+        "ms": "2 burger + 2 drink RM15",
+        "en": "2 burgers + 2 drinks RM15",
+        "zh": "2汉堡2饮料 RM15"
+      },
+      "salesGoalIds": [
+        "increase_average_order_value"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage"
+      ],
+      "financialModel": "fixed_bundle_price",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "items",
+          "type": "product_quantity_list",
+          "labelKey": {
+            "ms": "Produk & kuantiti",
+            "en": "Products & quantities",
+            "zh": "产品与数量"
+          },
+          "required": true
+        },
+        {
+          "key": "packagePriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga set (RM)",
+            "en": "Package price (RM)",
+            "zh": "套餐价 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "group_consumption_context",
+          "explanation": {
+            "ms": "Set berdua terasa sesuai untuk pasangan.",
+            "en": "A duo set feels right for couples.",
+            "zh": "双人餐适合情侣。"
+          },
+          "limitation": {
+            "ms": "Yang bersendirikan mungkin tak berminat.",
+            "en": "Solo diners may skip.",
+            "zh": "单人顾客或不感兴趣。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "fixed_bundle_price",
+        "eligibilityRuleType": "none",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Burger",
+                "en": "Burger",
+                "zh": "汉堡"
+              },
+              "quantity": 2,
+              "costSen": 700,
+              "sellingPriceSen": 1400
+            },
+            {
+              "name": {
+                "ms": "Air",
+                "en": "Drinks",
+                "zh": "饮料"
+              },
+              "quantity": 2,
+              "costSen": 200,
+              "sellingPriceSen": 400
+            }
+          ],
+          "promotionPriceSen": 1500,
+          "description": {
+            "ms": "2 burger + 2 air RM15 (biasa RM18).",
+            "en": "2 burgers + 2 drinks RM15 (normally RM18).",
+            "zh": "2汉堡2饮料 RM15（原 RM18）。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kopi",
+                "en": "Coffee",
+                "zh": "咖啡"
+              },
+              "quantity": 2,
+              "costSen": 160,
+              "sellingPriceSen": 400
+            },
+            {
+              "name": {
+                "ms": "Kuih",
+                "en": "Kuih",
+                "zh": "糕点"
+              },
+              "quantity": 2,
+              "costSen": 200,
+              "sellingPriceSen": 400
+            }
+          ],
+          "promotionPriceSen": 1000,
+          "description": {
+            "ms": "2 kopi + 2 kuih RM10.",
+            "en": "2 coffees + 2 kuih RM10.",
+            "zh": "2咖啡2糕点 RM10。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Set dua orang harga istimewa.",
+          "en": "Two-person special set.",
+          "zh": "两人特惠套餐。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Lokasi tarik pasangan."
+          ],
+          "en": [
+            "Attracts couples."
+          ],
+          "zh": [
+            "吸引情侣。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Kuantiti untuk dua.",
+            "Tetapkan harga."
+          ],
+          "en": [
+            "Quantities for two.",
+            "Set price."
+          ],
+          "zh": [
+            "按两人定量。",
+            "定价。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Kos dua unit perlu teliti."
+          ],
+          "en": [
+            "Cost of two units needs care."
+          ],
+          "zh": [
+            "两份成本须细算。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "couple",
+        "berdua",
+        "duo",
+        "双人"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P14",
+      "slug": "harga-pelajar",
+      "categoryIds": [
+        "discount",
+        "customer_acquisition"
+      ],
+      "name": {
+        "ms": "Harga Pelajar",
+        "en": "Student Deal",
+        "zh": "学生优惠"
+      },
+      "description": {
+        "ms": "Harga istimewa untuk pelanggan pelajar.",
+        "en": "Special price for student customers.",
+        "zh": "面向学生的特价。"
+      },
+      "example": {
+        "ms": "Pelajar: burger RM3",
+        "en": "Students: burger RM3",
+        "zh": "学生：汉堡 RM3"
+      },
+      "salesGoalIds": [
+        "attract_new_customers",
+        "increase_sales_volume"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery",
+        "clothing",
+        "grocery"
+      ],
+      "financialModel": "percentage_discount",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "products",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Produk terlibat",
+            "en": "Included products",
+            "zh": "参与商品"
+          },
+          "required": true
+        },
+        {
+          "key": "discountPercent",
+          "type": "percentage",
+          "labelKey": {
+            "ms": "Diskaun pelajar (%)",
+            "en": "Student discount (%)",
+            "zh": "学生折扣 (%)"
+          },
+          "required": true,
+          "minimum": 1,
+          "maximum": 99
+        },
+        {
+          "key": "eligibilityNote",
+          "type": "optional_text",
+          "labelKey": {
+            "ms": "Syarat kelayakan",
+            "en": "Eligibility conditions",
+            "zh": "资格条件"
+          },
+          "required": false
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "price_sensitivity",
+          "explanation": {
+            "ms": "Pelajar sensitif harga; tawaran pengaruhi pilihan.",
+            "en": "Students are price-sensitive; deals sway choice.",
+            "zh": "学生对价格敏感。"
+          },
+          "limitation": {
+            "ms": "Kelayakan perlu disah secara munasabah.",
+            "en": "Verify eligibility reasonably.",
+            "zh": "资格须合理核验。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "not_stackable",
+        "conflictFlags": [
+          "unverified_customer_eligibility"
+        ],
+        "pricingRuleType": "percentage_discount",
+        "eligibilityRuleType": "customer_group",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "unverified_customer_eligibility",
+        "below_target_margin"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Burger",
+                "en": "Burger",
+                "zh": "汉堡"
+              },
+              "quantity": 1,
+              "costSen": 350,
+              "sellingPriceSen": 500
+            }
+          ],
+          "promotionPriceSen": 300,
+          "description": {
+            "ms": "Kad pelajar: burger RM3 (biasa RM5).",
+            "en": "Student card: burger RM3 (normally RM5).",
+            "zh": "学生证：汉堡 RM3（原 RM5）。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Air",
+                "en": "Drinks",
+                "zh": "饮料"
+              },
+              "quantity": 1,
+              "costSen": 100,
+              "sellingPriceSen": 250
+            }
+          ],
+          "promotionPriceSen": 212,
+          "description": {
+            "ms": "Diskaun pelajar 15% air.",
+            "en": "15% student discount on drinks.",
+            "zh": "饮料学生85折。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Harga istimewa pelajar dengan pengesahan ringkas.",
+          "en": "Student price with light verification.",
+          "zh": "凭简单验证的学生价。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Sekolah/koleji dekat."
+          ],
+          "en": [
+            "Near a school."
+          ],
+          "zh": [
+            "附近有学校。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tetapkan produk dan diskaun.",
+            "Nyatakan cara layak."
+          ],
+          "en": [
+            "Set products and discount.",
+            "State qualification."
+          ],
+          "zh": [
+            "定商品和折扣。",
+            "说明资格方式。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Jangan pungut dokumen identiti.",
+            "Syarat perlu jelas."
+          ],
+          "en": [
+            "No identity documents.",
+            "Clear conditions."
+          ],
+          "zh": [
+            "勿收集证件。",
+            "条件清晰。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "student",
+        "pelajar",
+        "学生"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P15",
+      "slug": "ganjaran-setia",
+      "categoryIds": [
+        "retention",
+        "gift"
+      ],
+      "name": {
+        "ms": "Ganjaran Setia",
+        "en": "Loyalty Reward",
+        "zh": "忠诚奖励"
+      },
+      "description": {
+        "ms": "Ganjaran selepas beberapa kali pembelian.",
+        "en": "A reward after several purchases.",
+        "zh": "多次消费后的奖励。"
+      },
+      "example": {
+        "ms": "Beli 5 kali, ke-6 percuma",
+        "en": "Buy 5 times, the 6th is free",
+        "zh": "买5次第6次免费"
+      },
+      "salesGoalIds": [
+        "encourage_repeat_purchase",
+        "increase_sales_volume"
+      ],
+      "suitableBusinessTypes": [
+        "beverage",
+        "food",
+        "bakery",
+        "beauty",
+        "handmade"
+      ],
+      "financialModel": "loyalty_reward",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "purchaseCount",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Bilangan pembelian",
+            "en": "Purchase count",
+            "zh": "消费次数"
+          },
+          "required": true,
+          "minimum": 2
+        },
+        {
+          "key": "rewardDefinition",
+          "type": "optional_text",
+          "labelKey": {
+            "ms": "Definisi ganjaran",
+            "en": "Reward definition",
+            "zh": "奖励定义"
+          },
+          "required": true
+        },
+        {
+          "key": "rewardCostSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Kos ganjaran (RM)",
+            "en": "Reward cost (RM)",
+            "zh": "奖励成本 (RM)"
+          },
+          "required": true,
+          "minimum": 0
+        },
+        {
+          "key": "redemptionCondition",
+          "type": "optional_text",
+          "labelKey": {
+            "ms": "Syarat penebusan",
+            "en": "Redemption conditions",
+            "zh": "兑换条件"
+          },
+          "required": false
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "goal_gradient_effect",
+          "explanation": {
+            "ms": "Semakin hampir ganjaran, semakin kuat dorongan.",
+            "en": "Closer rewards boost motivation.",
+            "zh": "越接近奖励动力越强。"
+          },
+          "limitation": {
+            "ms": "Perlu rekod teliti.",
+            "en": "Needs diligent records.",
+            "zh": "需认真记录。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "not_stackable",
+        "conflictFlags": [
+          "future_tracking_required",
+          "unknown_redemption_cost"
+        ],
+        "pricingRuleType": "loyalty_reward",
+        "eligibilityRuleType": "purchase_condition",
+        "affectedProductScope": "order"
+      },
+      "operationalRequirements": [
+        "future_tracking_required"
+      ],
+      "riskFlags": [
+        "future_tracking_required",
+        "unknown_redemption_cost"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kopi",
+                "en": "Coffee",
+                "zh": "咖啡"
+              },
+              "quantity": 1,
+              "costSen": 80,
+              "sellingPriceSen": 250
+            }
+          ],
+          "promotionPriceSen": 0,
+          "description": {
+            "ms": "Kopi ke-6 percuma selepas 5 cap.",
+            "en": "6th coffee free after 5 stamps.",
+            "zh": "集5章第6杯免费。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih",
+                "en": "Kuih",
+                "zh": "糕点"
+              },
+              "quantity": 10,
+              "costSen": 1000,
+              "sellingPriceSen": 2000
+            }
+          ],
+          "promotionPriceSen": 0,
+          "description": {
+            "ms": "Beli 9 kuih minggu ini, ke-10 percuma.",
+            "en": "Buy 9 kuih this week, 10th free.",
+            "zh": "本周买9个第10个免费。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Ganjaran selepas pembelian mencapai sasaran.",
+          "en": "Reward after purchases hit a target.",
+          "zh": "达标即奖励。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Jaga pelanggan tetap."
+          ],
+          "en": [
+            "Keep regulars."
+          ],
+          "zh": [
+            "维护老顾客。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tentukan bilangan pembelian.",
+            "Tentukan ganjaran.",
+            "Rekod cap manual."
+          ],
+          "en": [
+            "Set the count.",
+            "Set the reward.",
+            "Track stamps manually."
+          ],
+          "zh": [
+            "定次数。",
+            "定奖励。",
+            "手工记录。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Aplikasi ini TIDAK menjejak penebusan automatik."
+          ],
+          "en": [
+            "This app does NOT auto-track redemption."
+          ],
+          "zh": [
+            "本应用不自动追踪兑换。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "loyalty",
+        "setia",
+        "stamp",
+        "集章"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P16",
+      "slug": "pelanggan-baru",
+      "categoryIds": [
+        "customer_acquisition",
+        "discount"
+      ],
+      "name": {
+        "ms": "Pelanggan Baru",
+        "en": "First Purchase Deal",
+        "zh": "新客优惠"
+      },
+      "description": {
+        "ms": "Tawaran istimewa untuk pembelian pertama.",
+        "en": "A special offer for the first purchase.",
+        "zh": "首次消费专属优惠。"
+      },
+      "example": {
+        "ms": "Pembelian pertama: -10%",
+        "en": "First purchase: 10% off",
+        "zh": "首单9折"
+      },
+      "salesGoalIds": [
+        "attract_new_customers"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery",
+        "beauty",
+        "handmade",
+        "grocery"
+      ],
+      "financialModel": "percentage_discount",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "products",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Produk terlibat",
+            "en": "Included products",
+            "zh": "参与商品"
+          },
+          "required": true
+        },
+        {
+          "key": "discountPercent",
+          "type": "percentage",
+          "labelKey": {
+            "ms": "Diskaun (%)",
+            "en": "Discount (%)",
+            "zh": "折扣 (%)"
+          },
+          "required": true,
+          "minimum": 1,
+          "maximum": 99
+        },
+        {
+          "key": "maxRedemptions",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Had penebusan",
+            "en": "Max redemptions",
+            "zh": "兑换上限"
+          },
+          "required": false,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "trial_incentives",
+          "explanation": {
+            "ms": "Insentif pertama mengurangkan halangan untuk cuba.",
+            "en": "A first-time incentive lowers the barrier to try.",
+            "zh": "首次激励降低尝试门槛。"
+          },
+          "limitation": {
+            "ms": "Perlu tahu siapa pelanggan baru.",
+            "en": "You must know who is new.",
+            "zh": "须识别新客。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "not_stackable",
+        "conflictFlags": [
+          "unverified_customer_eligibility"
+        ],
+        "pricingRuleType": "percentage_discount",
+        "eligibilityRuleType": "customer_group",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "unverified_customer_eligibility",
+        "future_tracking_required"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Makanan",
+                "en": "Food",
+                "zh": "食品"
+              },
+              "quantity": 1,
+              "costSen": 500,
+              "sellingPriceSen": 1000
+            }
+          ],
+          "promotionPriceSen": 900,
+          "description": {
+            "ms": "Belanja pertama di gerai: 10% murah.",
+            "en": "First purchase at the stall: 10% off.",
+            "zh": "档口首单9折。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih",
+                "en": "Kuih",
+                "zh": "糕点"
+              },
+              "quantity": 1,
+              "costSen": 100,
+              "sellingPriceSen": 200
+            }
+          ],
+          "promotionPriceSen": 200,
+          "description": {
+            "ms": "Pelanggan baru: free kuih satu.",
+            "en": "New customer: one free kuih.",
+            "zh": "新客送一个糕点。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Tawaran untuk pembelian pertama sahaja.",
+          "en": "An offer for the first purchase only.",
+          "zh": "仅限首次消费的优惠。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Nak tarik pelanggan baru."
+          ],
+          "en": [
+            "Attract new customers."
+          ],
+          "zh": [
+            "吸引新客。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tetapkan diskaun.",
+            "Kenal pasti pelanggan baru secara manual."
+          ],
+          "en": [
+            "Set the discount.",
+            "Identify new customers manually."
+          ],
+          "zh": [
+            "定折扣。",
+            "人工识别新客。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Aplikasi tidak menjejak status pelanggan baru."
+          ],
+          "en": [
+            "The app does not track new-customer status."
+          ],
+          "zh": [
+            "本应用不追踪新客状态。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "first",
+        "new customer",
+        "baru",
+        "新客"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P17",
+      "slug": "baucar-seterusnya",
+      "categoryIds": [
+        "retention"
+      ],
+      "name": {
+        "ms": "Baucar Seterusnya",
+        "en": "Return Voucher",
+        "zh": "回赠券"
+      },
+      "description": {
+        "ms": "Baucar untuk pembelian akan datang diberi selepas beli sekarang.",
+        "en": "A voucher for a future purchase given now.",
+        "zh": "现在消费送未来购物券。"
+      },
+      "example": {
+        "ms": "Beli RM20, dapat baucar RM5",
+        "en": "Spend RM20, get a RM5 voucher",
+        "zh": "消费 RM20 送 RM5 券"
+      },
+      "salesGoalIds": [
+        "encourage_repeat_purchase"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery",
+        "grocery",
+        "beauty"
+      ],
+      "financialModel": "future_voucher",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "qualifyingSpendSen",
+          "type": "purchase_threshold",
+          "labelKey": {
+            "ms": "Belanja layak (RM)",
+            "en": "Qualifying spend (RM)",
+            "zh": "合格消费 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "voucherValueSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Nilai baucar (RM)",
+            "en": "Voucher value (RM)",
+            "zh": "券值 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "minFutureSpendSen",
+          "type": "purchase_threshold",
+          "labelKey": {
+            "ms": "Belanja minimum akan datang (RM)",
+            "en": "Minimum future spend (RM)",
+            "zh": "未来最低消费 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "expiryDays",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Tamat tempoh (hari)",
+            "en": "Expiry (days)",
+            "zh": "有效期（天）"
+          },
+          "required": true,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "future_purchase_incentives",
+          "explanation": {
+            "ms": "Baucar memberi sebab untuk kembali semula.",
+            "en": "A voucher gives a reason to return.",
+            "zh": "券给了回头的理由。"
+          },
+          "limitation": {
+            "ms": "Kos hanya bila ditebus; tetapi perlu diurus.",
+            "en": "Cost only on redemption, but must be managed.",
+            "zh": "兑换时才有成本，但须管理。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "not_stackable",
+        "conflictFlags": [
+          "future_tracking_required",
+          "unknown_redemption_cost"
+        ],
+        "pricingRuleType": "future_voucher",
+        "eligibilityRuleType": "purchase_condition",
+        "affectedProductScope": "order"
+      },
+      "operationalRequirements": [
+        "future_tracking_required"
+      ],
+      "riskFlags": [
+        "future_tracking_required",
+        "unknown_redemption_cost"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Makanan",
+                "en": "Food",
+                "zh": "食品"
+              },
+              "quantity": 1,
+              "costSen": 1000,
+              "sellingPriceSen": 2000
+            }
+          ],
+          "promotionPriceSen": 2000,
+          "description": {
+            "ms": "Beli RM20, baucar RM5 untuk lawatan seterusnya (min RM15).",
+            "en": "Spend RM20, RM5 voucher next visit (min RM15).",
+            "zh": "消费 RM20 送 RM5 券（下次满 RM15 用）。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kosmetik",
+                "en": "Cosmetics",
+                "zh": "化妆品"
+              },
+              "quantity": 1,
+              "costSen": 1500,
+              "sellingPriceSen": 3000
+            }
+          ],
+          "promotionPriceSen": 3000,
+          "description": {
+            "ms": "Beli RM30, baucar RM8 sah 14 hari.",
+            "en": "Spend RM30, RM8 voucher valid 14 days.",
+            "zh": "消费 RM30 送 RM8 券（14天有效）。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Baucar untuk lawatan akan datang diberi selepas pembelian sekarang.",
+          "en": "A future-visit voucher given after the current purchase.",
+          "zh": "本次消费后送下次可用券。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Nak pelanggan datang lagi."
+          ],
+          "en": [
+            "Want repeat visits."
+          ],
+          "zh": [
+            "想要回头客。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tetapkan belanja layak.",
+            "Tetapkan nilai baucar dan syarat."
+          ],
+          "en": [
+            "Set qualifying spend.",
+            "Set voucher value and conditions."
+          ],
+          "zh": [
+            "定合格消费。",
+            "定券值和条件。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Aplikasi tidak menjejak penebusan baucar."
+          ],
+          "en": [
+            "The app does not track voucher redemption."
+          ],
+          "zh": [
+            "本应用不追踪券兑换。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "voucher",
+        "baucar",
+        "coupon",
+        "券"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P18",
+      "slug": "ajak-kawan",
+      "categoryIds": [
+        "customer_acquisition",
+        "retention"
+      ],
+      "name": {
+        "ms": "Ajak Kawan",
+        "en": "Referral Deal",
+        "zh": "推荐优惠"
+      },
+      "description": {
+        "ms": "Ganjaran untuk pelanggan yang membawa rakan baru.",
+        "en": "A reward for customers who bring friends.",
+        "zh": "带新客来的顾客获奖励。"
+      },
+      "example": {
+        "ms": "Ajak 1 kawan, kedua-dua dapat diskaun",
+        "en": "Bring 1 friend, both get a discount",
+        "zh": "带1朋友，双方享优惠"
+      },
+      "salesGoalIds": [
+        "attract_new_customers",
+        "encourage_repeat_purchase"
+      ],
+      "suitableBusinessTypes": [
+        "beauty",
+        "handmade",
+        "accessories",
+        "food",
+        "grocery"
+      ],
+      "financialModel": "referral_reward",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "referrerReward",
+          "type": "optional_text",
+          "labelKey": {
+            "ms": "Ganjaran perujuk",
+            "en": "Referrer reward",
+            "zh": "推荐人奖励"
+          },
+          "required": true
+        },
+        {
+          "key": "refereeReward",
+          "type": "optional_text",
+          "labelKey": {
+            "ms": "Ganjaran rakan",
+            "en": "Friend reward",
+            "zh": "被推荐人奖励"
+          },
+          "required": true
+        },
+        {
+          "key": "qualifyingCondition",
+          "type": "optional_text",
+          "labelKey": {
+            "ms": "Syarat pembelian",
+            "en": "Qualifying purchase",
+            "zh": "合格消费条件"
+          },
+          "required": false
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "social_influence",
+          "explanation": {
+            "ms": "Cadangan daripada orang kenalan lebih dipercayai.",
+            "en": "Recommendations from acquaintances are trusted.",
+            "zh": "熟人推荐更可信。"
+          },
+          "limitation": {
+            "ms": "Pengesahan rujukan perlu dibuat manual.",
+            "en": "Referral verification is manual.",
+            "zh": "推荐需人工核验。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "not_stackable",
+        "conflictFlags": [
+          "unverified_customer_eligibility",
+          "future_tracking_required"
+        ],
+        "pricingRuleType": "referral_reward",
+        "eligibilityRuleType": "purchase_condition",
+        "affectedProductScope": "order"
+      },
+      "operationalRequirements": [
+        "future_tracking_required"
+      ],
+      "riskFlags": [
+        "unverified_customer_eligibility",
+        "future_tracking_required"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Mask",
+                "en": "Face Mask",
+                "zh": "面膜"
+              },
+              "quantity": 2,
+              "costSen": 200,
+              "sellingPriceSen": 400
+            }
+          ],
+          "promotionPriceSen": 400,
+          "description": {
+            "ms": "Ajak kawan: kedua-dua dapat free mask.",
+            "en": "Bring a friend: both get a free mask.",
+            "zh": "带朋友：双方送面膜。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Krim",
+                "en": "Cream",
+                "zh": "面霜"
+              },
+              "quantity": 1,
+              "costSen": 1500,
+              "sellingPriceSen": 3000
+            }
+          ],
+          "promotionPriceSen": 3000,
+          "description": {
+            "ms": "Rakan beli pertama kali, perujuk dapat RM5 kredit.",
+            "en": "Friend buys first time, referrer gets RM5 credit.",
+            "zh": "朋友首购，推荐人得 RM5 抵扣。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Ganjaran apabila pelanggan sedia ada membawa pelanggan baru.",
+          "en": "A reward when existing customers bring new ones.",
+          "zh": "老客带新客有奖励。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Nak kembangkan pelanggan."
+          ],
+          "en": [
+            "Grow your customer base."
+          ],
+          "zh": [
+            "扩大客源。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tetapkan ganjaran kedua-dua pihak.",
+            "Tetapkan syarat kelayakan."
+          ],
+          "en": [
+            "Set both rewards.",
+            "Set qualifying conditions."
+          ],
+          "zh": [
+            "定双方奖励。",
+            "定条件。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Aplikasi tidak mengesahkan rujukan secara automatik."
+          ],
+          "en": [
+            "The app does not auto-verify referrals."
+          ],
+          "zh": [
+            "本应用不自动验证推荐。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "referral",
+        "kawan",
+        "friend",
+        "推荐"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P19",
+      "slug": "beg-misteri",
+      "categoryIds": [
+        "custom_selection",
+        "gift"
+      ],
+      "name": {
+        "ms": "Beg Misteri",
+        "en": "Mystery Bag",
+        "zh": "福袋"
+      },
+      "description": {
+        "ms": "Pakej berkandungan rahsia pada harga rendah.",
+        "en": "A low-price package with surprise contents.",
+        "zh": "低价神秘内容组合。"
+      },
+      "example": {
+        "ms": "Beg misteri RM10 (nilai RM25+)",
+        "en": "Mystery bag RM10 (RM25+ value)",
+        "zh": "福袋 RM10（价值 RM25+）"
+      },
+      "salesGoalIds": [
+        "clear_inventory",
+        "attract_new_customers"
+      ],
+      "suitableBusinessTypes": [
+        "accessories",
+        "clothing",
+        "beauty",
+        "handmade",
+        "grocery"
+      ],
+      "financialModel": "custom_bundle_selection",
+      "productRequirements": {
+        "minimumDistinctProducts": 3,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": true
+      },
+      "configurationFields": [
+        {
+          "key": "eligiblePool",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Kolam produk",
+            "en": "Product pool",
+            "zh": "商品池"
+          },
+          "required": true
+        },
+        {
+          "key": "packagePriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga beg (RM)",
+            "en": "Bag price (RM)",
+            "zh": "福袋价 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "minContents",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Kandungan minimum",
+            "en": "Minimum contents",
+            "zh": "最少内容"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "maxCostSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Kos maksimum (RM)",
+            "en": "Max cost (RM)",
+            "zh": "最大成本 (RM)"
+          },
+          "required": true,
+          "minimum": 0
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "curiosity_and_uncertainty",
+          "explanation": {
+            "ms": "Ketidaktahuan menjadikan pembelian lebih menarik.",
+            "en": "Not knowing makes the purchase exciting.",
+            "zh": "未知使购买更刺激。"
+          },
+          "limitation": {
+            "ms": "Jangan sembunyi maklumat keselamatan produk.",
+            "en": "Never hide product safety info.",
+            "zh": "勿隐瞒产品安全信息。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "not_stackable",
+        "conflictFlags": [
+          "unknown_package_cost"
+        ],
+        "pricingRuleType": "custom_bundle_selection",
+        "eligibilityRuleType": "none",
+        "affectedProductScope": "product_pool"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "unknown_package_cost",
+        "below_cost",
+        "misleading_reference_price"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Aksesori",
+                "en": "Accessories",
+                "zh": "饰品"
+              },
+              "quantity": 3,
+              "costSen": 600,
+              "sellingPriceSen": 2500
+            }
+          ],
+          "promotionPriceSen": 1000,
+          "description": {
+            "ms": "Beg RM10 dengan 3 aksesori (kos maks RM6).",
+            "en": "RM10 bag with 3 accessories (max cost RM6).",
+            "zh": "RM10 福袋3件饰品（成本最多 RM6）。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih",
+                "en": "Kuih",
+                "zh": "糕点"
+              },
+              "quantity": 5,
+              "costSen": 500,
+              "sellingPriceSen": 1500
+            }
+          ],
+          "promotionPriceSen": 800,
+          "description": {
+            "ms": "Beg misteri kuih RM8, 5 jenis.",
+            "en": "Mystery kuih bag RM8, 5 types.",
+            "zh": "糕点福袋 RM8，5种。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Beg berharga rendah dengan kandungan kejutan.",
+          "en": "A low-price bag with surprise contents.",
+          "zh": "低价惊喜内容袋。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Stok pelbagai nak dihabiskan."
+          ],
+          "en": [
+            "Clear assorted stock."
+          ],
+          "zh": [
+            "清理杂项库存。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Pilih kolam produk.",
+            "Janji nilai minimum.",
+            "Kawal kos maksimum."
+          ],
+          "en": [
+            "Pick the pool.",
+            "Promise a minimum value.",
+            "Cap the max cost."
+          ],
+          "zh": [
+            "选商品池。",
+            "承诺最低价值。",
+            "控制最大成本。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Mesti nyatakan nilai dengan jujur.",
+            "Jangan jual bawah kos."
+          ],
+          "en": [
+            "State value honestly.",
+            "Do not sell below cost."
+          ],
+          "zh": [
+            "诚实标注价值。",
+            "勿亏本卖。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "mystery",
+        "misteri",
+        "blind box",
+        "福袋"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P20",
+      "slug": "saiz-percubaan",
+      "categoryIds": [
+        "customer_acquisition",
+        "discount"
+      ],
+      "name": {
+        "ms": "Saiz Percubaan",
+        "en": "Trial Size",
+        "zh": "试用装"
+      },
+      "description": {
+        "ms": "Versi kecil produk pada harga rendah untuk cuba dulu.",
+        "en": "A small low-price version to try first.",
+        "zh": "低价小份试用。"
+      },
+      "example": {
+        "ms": "Sampel 50ml RM2",
+        "en": "50ml sample RM2",
+        "zh": "50ml 试用装 RM2"
+      },
+      "salesGoalIds": [
+        "attract_new_customers"
+      ],
+      "suitableBusinessTypes": [
+        "beauty",
+        "beverage",
+        "handmade",
+        "grocery"
+      ],
+      "financialModel": "fixed_unit_price",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "trialProduct",
+          "type": "product_select",
+          "labelKey": {
+            "ms": "Produk percubaan",
+            "en": "Trial product",
+            "zh": "试用商品"
+          },
+          "required": true
+        },
+        {
+          "key": "trialCostSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Kos percubaan (RM)",
+            "en": "Trial cost (RM)",
+            "zh": "试用成本 (RM)"
+          },
+          "required": true,
+          "minimum": 0
+        },
+        {
+          "key": "trialPriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga percubaan (RM)",
+            "en": "Trial price (RM)",
+            "zh": "试用价 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "perceived_risk_reduction",
+          "explanation": {
+            "ms": "Saiz kecil mengurangkan risiko cuba produk baru.",
+            "en": "A small size lowers the risk of trying.",
+            "zh": "小份降低尝试风险。"
+          },
+          "limitation": {
+            "ms": "Kos percubaan mesti dikira berasingan.",
+            "en": "Trial cost must be computed separately.",
+            "zh": "试用成本须单独计算。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "not_stackable",
+        "conflictFlags": [
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "fixed_unit_price",
+        "eligibilityRuleType": "none",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "missing_cost"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Sabun",
+                "en": "Soap",
+                "zh": "香皂"
+              },
+              "quantity": 1,
+              "costSen": 50,
+              "sellingPriceSen": 100
+            }
+          ],
+          "promotionPriceSen": 100,
+          "description": {
+            "ms": "Sampel sabun 20g RM1 (kos RM0.50).",
+            "en": "Soap sample 20g RM1 (cost RM0.50).",
+            "zh": "香皂试用 20g RM1（成本 RM0.50）。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Minyak",
+                "en": "Hair Oil",
+                "zh": "发油"
+              },
+              "quantity": 1,
+              "costSen": 150,
+              "sellingPriceSen": 300
+            }
+          ],
+          "promotionPriceSen": 300,
+          "description": {
+            "ms": "Minyak rambut 30ml RM3.",
+            "en": "Hair oil 30ml RM3.",
+            "zh": "发油 30ml RM3。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Versi kecil berharga rendah untuk pelanggan cuba dulu.",
+          "en": "A cheap small version so customers try first.",
+          "zh": "让顾客先试的低价小份装。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Produk baru nak diperkenalkan."
+          ],
+          "en": [
+            "Introducing a new product."
+          ],
+          "zh": [
+            "推广新品。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tentukan saiz percubaan.",
+            "Kira kos sebenar saiz kecil."
+          ],
+          "en": [
+            "Set the trial size.",
+            "Compute the true small-size cost."
+          ],
+          "zh": [
+            "定试用规格。",
+            "算小份真实成本。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Jangan sangka kos berkadar terus dengan saiz."
+          ],
+          "en": [
+            "Do not assume cost scales with size."
+          ],
+          "zh": [
+            "勿假设成本随规格线性。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "trial",
+        "sample",
+        "percubaan",
+        "试用"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P21",
+      "slug": "cuba-dulu",
+      "categoryIds": [
+        "customer_acquisition",
+        "gift"
+      ],
+      "name": {
+        "ms": "Cuba Dulu",
+        "en": "Free Sample",
+        "zh": "免费试吃"
+      },
+      "description": {
+        "ms": "Sampel percuma untuk menarik minat pelanggan.",
+        "en": "A free sample to spark interest.",
+        "zh": "免费试吃吸引顾客。"
+      },
+      "example": {
+        "ms": "Rasa dulu sebelum beli",
+        "en": "Taste before you buy",
+        "zh": "先尝后买"
+      },
+      "salesGoalIds": [
+        "attract_new_customers"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery"
+      ],
+      "financialModel": "free_sample",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": true
+      },
+      "configurationFields": [
+        {
+          "key": "sampleProduct",
+          "type": "product_select",
+          "labelKey": {
+            "ms": "Produk sampel",
+            "en": "Sample product",
+            "zh": "试吃商品"
+          },
+          "required": true
+        },
+        {
+          "key": "costPerSampleSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Kos se sampel (RM)",
+            "en": "Cost per sample (RM)",
+            "zh": "单份成本 (RM)"
+          },
+          "required": true,
+          "minimum": 0
+        },
+        {
+          "key": "maxSamples",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Sampel maksimum",
+            "en": "Max samples",
+            "zh": "最多份数"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "budgetSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Bajet promo (RM)",
+            "en": "Promo budget (RM)",
+            "zh": "活动预算 (RM)"
+          },
+          "required": true,
+          "minimum": 0
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "product_trial_and_reciprocity",
+          "explanation": {
+            "ms": "Mencuba percuma mencipta rasa balas budi dan keyakinan.",
+            "en": "Free tasting builds trust and reciprocity.",
+            "zh": "免费试吃建立信任与回馈感。"
+          },
+          "limitation": {
+            "ms": "Kos sampel mesti berbaloi.",
+            "en": "Sample cost must pay off.",
+            "zh": "试吃成本须划算。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "not_stackable",
+        "conflictFlags": [
+          "high_gift_cost"
+        ],
+        "pricingRuleType": "free_sample",
+        "eligibilityRuleType": "none",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "high_gift_cost",
+        "insufficient_stock"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih",
+                "en": "Kuih",
+                "zh": "糕点"
+              },
+              "quantity": 1,
+              "costSen": 100,
+              "sellingPriceSen": 200
+            }
+          ],
+          "promotionPriceSen": 0,
+          "description": {
+            "ms": "Cuba sedikit kuih sebelum beli bungkus penuh.",
+            "en": "Taste kuih before buying a full pack.",
+            "zh": "买整包前先尝糕点。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Ais Krim",
+                "en": "Ice Cream",
+                "zh": "冰淇淋"
+              },
+              "quantity": 1,
+              "costSen": 80,
+              "sellingPriceSen": 250
+            }
+          ],
+          "promotionPriceSen": 0,
+          "description": {
+            "ms": "Sedutan ais krim percuma untuk pelanggan lalu.",
+            "en": "A free ice-cream taste for passers-by.",
+            "zh": "路过顾客免费试吃冰淇淋。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Berikan sedikit produk percuma untuk dicuba.",
+          "en": "Give a little product free to try.",
+          "zh": "免费提供少量试吃。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Produk baru atau kurang dikenali."
+          ],
+          "en": [
+            "New or unfamiliar product."
+          ],
+          "zh": [
+            "新品或认知度低的商品。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Pilih produk sampel.",
+            "Tetapkan bajet dan had sampel."
+          ],
+          "en": [
+            "Pick the sample product.",
+            "Set budget and limits."
+          ],
+          "zh": [
+            "选试吃品。",
+            "定预算和份数。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Kos sampel ialah belanja promosi."
+          ],
+          "en": [
+            "Sampling is a promo expense."
+          ],
+          "zh": [
+            "试吃是推广成本。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "sample",
+        "cuba",
+        "taste",
+        "试吃"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P22",
+      "slug": "naik-taraf",
+      "categoryIds": [
+        "upgrade",
+        "discount"
+      ],
+      "name": {
+        "ms": "Naik Taraf",
+        "en": "Premium Upgrade",
+        "zh": "升级优惠"
+      },
+      "description": {
+        "ms": "Tukar ke versi lebih besar atau atas dengan tambahan kecil.",
+        "en": "Upgrade to a bigger or premium version for a small top-up.",
+        "zh": "小额加价升级到更高版本。"
+      },
+      "example": {
+        "ms": "Tambah RM1 naik ke Large",
+        "en": "Add RM1 to go Large",
+        "zh": "加 RM1 升大杯"
+      },
+      "salesGoalIds": [
+        "increase_average_order_value",
+        "increase_profit"
+      ],
+      "suitableBusinessTypes": [
+        "beverage",
+        "food",
+        "beauty",
+        "grocery"
+      ],
+      "financialModel": "conditional_add_on",
+      "productRequirements": {
+        "minimumDistinctProducts": 2,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "baseProduct",
+          "type": "product_select",
+          "labelKey": {
+            "ms": "Produk asas",
+            "en": "Base product",
+            "zh": "基础商品"
+          },
+          "required": true
+        },
+        {
+          "key": "upgradedProduct",
+          "type": "product_select",
+          "labelKey": {
+            "ms": "Produk naik taraf",
+            "en": "Upgraded product",
+            "zh": "升级商品"
+          },
+          "required": true
+        },
+        {
+          "key": "additionalPriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga tambahan (RM)",
+            "en": "Additional price (RM)",
+            "zh": "加价 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "incrementalCostSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Kos tambahan (RM)",
+            "en": "Incremental cost (RM)",
+            "zh": "增量成本 (RM)"
+          },
+          "required": true,
+          "minimum": 0
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "relative_value",
+          "explanation": {
+            "ms": "Perbandingan dua pilihan menjadikan naik taraf nampak berbaloi.",
+            "en": "Comparing two options makes the upgrade look worthwhile.",
+            "zh": "两个选项的对比让升级显得划算。"
+          },
+          "limitation": {
+            "ms": "Sesetengah pelanggan berpuas hati dengan asas.",
+            "en": "Some customers stay with the base.",
+            "zh": "部分顾客满足于基础款。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "conditional_add_on",
+        "eligibilityRuleType": "purchase_condition",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "zero_margin"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kopi M",
+                "en": "Coffee M",
+                "zh": "中杯咖啡"
+              },
+              "quantity": 1,
+              "costSen": 120,
+              "sellingPriceSen": 300
+            }
+          ],
+          "promotionPriceSen": 300,
+          "description": {
+            "ms": "Kopi S tambah RM1 jadi M.",
+            "en": "Coffee S + RM1 becomes M.",
+            "zh": "小杯加 RM1 升中杯。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Snack Besar",
+                "en": "Large Snack",
+                "zh": "大包零食"
+              },
+              "quantity": 1,
+              "costSen": 250,
+              "sellingPriceSen": 500
+            }
+          ],
+          "promotionPriceSen": 500,
+          "description": {
+            "ms": "Paket kecil tambah RM2 dapat paket besar.",
+            "en": "Small pack + RM2 for the large pack.",
+            "zh": "小包加 RM2 换大包。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Tawarkan naik taraf dengan tambahan harga kecil.",
+          "en": "Offer an upgrade for a small top-up.",
+          "zh": "小额加价即可升级。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Ada versi premium yang jelas lebih bernilai."
+          ],
+          "en": [
+            "A clearly better premium version exists."
+          ],
+          "zh": [
+            "有明显更优的高级版本。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tunjukkan perbandingan nilai.",
+            "Tetapkan harga tambahan."
+          ],
+          "en": [
+            "Show the value comparison.",
+            "Set the top-up price."
+          ],
+          "zh": [
+            "展示价值对比。",
+            "定加价。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Margin tambahan perlu positif."
+          ],
+          "en": [
+            "The upgrade margin must be positive."
+          ],
+          "zh": [
+            "升级利润须为正。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "upgrade",
+        "naik taraf",
+        "upsell",
+        "升级"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P23",
+      "slug": "padanan-produk",
+      "categoryIds": [
+        "bundle",
+        "upgrade"
+      ],
+      "name": {
+        "ms": "Padanan Produk",
+        "en": "Cross-selling",
+        "zh": "搭配推荐"
+      },
+      "description": {
+        "ms": "Cadangkan produk pelengkap semasa pelanggan membeli item utama.",
+        "en": "Suggest complementary products with the main item.",
+        "zh": "购买主商品时推荐互补品。"
+      },
+      "example": {
+        "ms": "Beli burger, cadangkan air",
+        "en": "Buy a burger, suggest a drink",
+        "zh": "买汉堡推荐饮料"
+      },
+      "salesGoalIds": [
+        "increase_average_order_value",
+        "increase_profit"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery",
+        "beauty",
+        "grocery"
+      ],
+      "financialModel": "conditional_add_on",
+      "productRequirements": {
+        "minimumDistinctProducts": 2,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "baseProduct",
+          "type": "product_select",
+          "labelKey": {
+            "ms": "Produk asas",
+            "en": "Base product",
+            "zh": "基础商品"
+          },
+          "required": true
+        },
+        {
+          "key": "complementaryProduct",
+          "type": "product_select",
+          "labelKey": {
+            "ms": "Produk pelengkap",
+            "en": "Complementary product",
+            "zh": "互补商品"
+          },
+          "required": true
+        },
+        {
+          "key": "specialAddOnPriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga istimewa (RM)",
+            "en": "Special price (RM)",
+            "zh": "特价 (RM)"
+          },
+          "required": false,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "complementarity",
+          "explanation": {
+            "ms": "Produk pelengkap melengkapkan pengalaman.",
+            "en": "Complementary items complete the experience.",
+            "zh": "互补品完善体验。"
+          },
+          "limitation": {
+            "ms": "Cadangan tidak wajar terlalu kerap.",
+            "en": "Do not over-suggest.",
+            "zh": "勿过度推销。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "conditional_add_on",
+        "eligibilityRuleType": "purchase_condition",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Burger",
+                "en": "Burger",
+                "zh": "汉堡"
+              },
+              "quantity": 1,
+              "costSen": 350,
+              "sellingPriceSen": 700
+            },
+            {
+              "name": {
+                "ms": "Air",
+                "en": "Drinks",
+                "zh": "饮料"
+              },
+              "quantity": 1,
+              "costSen": 200,
+              "sellingPriceSen": 400
+            }
+          ],
+          "promotionPriceSen": 900,
+          "description": {
+            "ms": "Beli burger, tawar air harga istimewa.",
+            "en": "Buy a burger, offer drinks at a special price.",
+            "zh": "买汉堡推荐特价饮料。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Serum",
+                "en": "Serum",
+                "zh": "精华"
+              },
+              "quantity": 1,
+              "costSen": 2000,
+              "sellingPriceSen": 4000
+            },
+            {
+              "name": {
+                "ms": "Toner",
+                "en": "Toner",
+                "zh": "爽肤水"
+              },
+              "quantity": 1,
+              "costSen": 1000,
+              "sellingPriceSen": 2500
+            }
+          ],
+          "promotionPriceSen": 6000,
+          "description": {
+            "ms": "Beli serum, tawar toner.",
+            "en": "Buy a serum, suggest a toner.",
+            "zh": "买精华推荐爽肤水。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Cadang produk yang melengkapkan pembelian.",
+          "en": "Suggest items that complete the purchase.",
+          "zh": "推荐能完善购买的商品。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Produk sering dipakai bersama."
+          ],
+          "en": [
+            "Products used together."
+          ],
+          "zh": [
+            "常搭配使用的商品。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Kenal pasti pasangan produk.",
+            "Tetapkan tawaran."
+          ],
+          "en": [
+            "Identify product pairs.",
+            "Set the offer."
+          ],
+          "zh": [
+            "找搭配对。",
+            "定优惠。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Jangan keras menjual."
+          ],
+          "en": [
+            "Do not hard-sell."
+          ],
+          "zh": [
+            "勿硬性推销。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "cross-sell",
+        "padanan",
+        "complementary",
+        "搭配"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P24",
+      "slug": "promo-perayaan",
+      "categoryIds": [
+        "seasonal",
+        "discount"
+      ],
+      "name": {
+        "ms": "Promo Perayaan",
+        "en": "Seasonal Deal",
+        "zh": "节日促销"
+      },
+      "description": {
+        "ms": "Tawaran bertemakan musim perayaan.",
+        "en": "An offer themed to a festive season.",
+        "zh": "节日主题优惠。"
+      },
+      "example": {
+        "ms": "Diskaun Raya 15%",
+        "en": "Raya discount 15%",
+        "zh": "开斋节85折"
+      },
+      "salesGoalIds": [
+        "increase_sales_volume",
+        "attract_new_customers"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery",
+        "clothing",
+        "accessories",
+        "beauty",
+        "grocery"
+      ],
+      "financialModel": "percentage_discount",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": true
+      },
+      "configurationFields": [
+        {
+          "key": "campaignName",
+          "type": "optional_text",
+          "labelKey": {
+            "ms": "Nama kempen",
+            "en": "Campaign name",
+            "zh": "活动名称"
+          },
+          "required": true
+        },
+        {
+          "key": "campaignDates",
+          "type": "date_range",
+          "labelKey": {
+            "ms": "Tarikh kempen",
+            "en": "Campaign dates",
+            "zh": "活动日期"
+          },
+          "required": true
+        },
+        {
+          "key": "products",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Produk terlibat",
+            "en": "Included products",
+            "zh": "参与商品"
+          },
+          "required": true
+        },
+        {
+          "key": "discountPercent",
+          "type": "percentage",
+          "labelKey": {
+            "ms": "Diskaun (%)",
+            "en": "Discount (%)",
+            "zh": "折扣 (%)"
+          },
+          "required": true,
+          "minimum": 1,
+          "maximum": 99
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "contextual_relevance",
+          "explanation": {
+            "ms": "Pembelian sekitar perayaan meningkat; tema menarik perhatian.",
+            "en": "Festive spending rises; theming draws attention.",
+            "zh": "节日消费上升，主题吸引注意。"
+          },
+          "limitation": {
+            "ms": "Bergantung pada musim; kos persediaan perlu dirancang.",
+            "en": "Seasonal; preparation cost needs planning.",
+            "zh": "季节性，准备成本需规划。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "time_compatible",
+        "conflictFlags": [
+          "duplicate_discount",
+          "ambiguous_stacking"
+        ],
+        "pricingRuleType": "percentage_discount",
+        "eligibilityRuleType": "campaign",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_target_margin",
+        "insufficient_stock"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Baju Raya",
+                "en": "Raya Clothes",
+                "zh": "节日服饰"
+              },
+              "quantity": 1,
+              "costSen": 2000,
+              "sellingPriceSen": 4000
+            }
+          ],
+          "promotionPriceSen": 3400,
+          "description": {
+            "ms": "Raya: baju 15% murah sepanjang kempen.",
+            "en": "Raya: clothes 15% off for the campaign.",
+            "zh": "开斋节：活动期间服饰85折。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Mandarin",
+                "en": "Mandarin Oranges",
+                "zh": "柑橘"
+              },
+              "quantity": 1,
+              "costSen": 800,
+              "sellingPriceSen": 1500
+            }
+          ],
+          "promotionPriceSen": 1200,
+          "description": {
+            "ms": "Tahun Baru Cina: mandarin set istimewa.",
+            "en": "CNY: special mandarin set.",
+            "zh": "农历新年：柑橘礼盒特价。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Tawaran bertema mengikut perayaan.",
+          "en": "An offer themed to a festival.",
+          "zh": "按节日主题的优惠。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Perayaan besar hampir tiba."
+          ],
+          "en": [
+            "A major festival approaches."
+          ],
+          "zh": [
+            "大节日将至。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tetapkan tema dan tarikh.",
+            "Pilih produk dan diskaun."
+          ],
+          "en": [
+            "Set theme and dates.",
+            "Pick products and discount."
+          ],
+          "zh": [
+            "定主题和日期。",
+            "选商品和折扣。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Stok perlu dirancang awal.",
+            "Diskaun ikut kemampuan margin."
+          ],
+          "en": [
+            "Plan stock early.",
+            "Discount within margin capacity."
+          ],
+          "zh": [
+            "提前备货。",
+            "折扣量力而行。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "seasonal",
+        "perayaan",
+        "festival",
+        "raya",
+        "节日"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P25",
+      "slug": "beli-ramai-ramai",
+      "categoryIds": [
+        "quantity",
+        "discount"
+      ],
+      "name": {
+        "ms": "Beli Ramai-Ramai",
+        "en": "Group Purchase",
+        "zh": "团购"
+      },
+      "description": {
+        "ms": "Harga kumpulan apabila bilangan pembelian mencapai minimum.",
+        "en": "A group price once purchases reach a minimum.",
+        "zh": "达到最低数量即享团购价。"
+      },
+      "example": {
+        "ms": "Kumpul 10 orang: harga unit turun",
+        "en": "Gather 10 people: unit price drops",
+        "zh": "集满10人单价降低"
+      },
+      "salesGoalIds": [
+        "increase_sales_volume",
+        "attract_new_customers"
+      ],
+      "suitableBusinessTypes": [
+        "bakery",
+        "food",
+        "handmade",
+        "grocery"
+      ],
+      "financialModel": "quantity_tier_price",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": true
+      },
+      "configurationFields": [
+        {
+          "key": "minimumQuantity",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Kuantiti minimum kumpulan",
+            "en": "Minimum group quantity",
+            "zh": "最低成团数量"
+          },
+          "required": true,
+          "minimum": 2
+        },
+        {
+          "key": "products",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Produk terlibat",
+            "en": "Included products",
+            "zh": "参与商品"
+          },
+          "required": true
+        },
+        {
+          "key": "groupPriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga kumpulan seunit (RM)",
+            "en": "Group unit price (RM)",
+            "zh": "团购单价 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "social_consumption",
+          "explanation": {
+            "ms": "Membeli bersama rasa lebih berbaloi dan seronok.",
+            "en": "Buying together feels worthwhile and fun.",
+            "zh": "一起买更划算也更有趣。"
+          },
+          "limitation": {
+            "ms": "Perlu usaha kumpulkan pembeli.",
+            "en": "Effort to gather buyers.",
+            "zh": "需花力气集客。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "duplicate_discount",
+          "insufficient_stock"
+        ],
+        "pricingRuleType": "quantity_tier_price",
+        "eligibilityRuleType": "purchase_condition",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "insufficient_stock",
+        "below_target_margin"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih",
+                "en": "Kuih",
+                "zh": "糕点"
+              },
+              "quantity": 10,
+              "costSen": 1000,
+              "sellingPriceSen": 2000
+            }
+          ],
+          "promotionPriceSen": 1500,
+          "description": {
+            "ms": "Kumpul 10 orang: kuih RM1.50 seunit (biasa RM2).",
+            "en": "Group of 10: kuih RM1.50 each (normally RM2).",
+            "zh": "集10人：糕点每件 RM1.50（原 RM2）。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kraftangan",
+                "en": "Handicraft",
+                "zh": "手工艺品"
+              },
+              "quantity": 5,
+              "costSen": 2500,
+              "sellingPriceSen": 5000
+            }
+          ],
+          "promotionPriceSen": 4000,
+          "description": {
+            "ms": "Group 5 orang: kraftangan 20% murah.",
+            "en": "Group of 5: handicraft 20% off.",
+            "zh": "集5人：手工艺品8折。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Harga khas bila pembelian kumpulan mencapai minimum.",
+          "en": "A special price when a group reaches the minimum.",
+          "zh": "成团即享团购价。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Pelanggan berkomuniti seperti pejabat atau sekolah."
+          ],
+          "en": [
+            "Community customers such as offices or schools."
+          ],
+          "zh": [
+            "社群顾客（公司/学校）。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tetapkan kuantiti minimum.",
+            "Tetapkan harga kumpulan."
+          ],
+          "en": [
+            "Set the minimum quantity.",
+            "Set the group price."
+          ],
+          "zh": [
+            "定最低量。",
+            "定团购价。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Kumpulan perlu diurus secara manual."
+          ],
+          "en": [
+            "Groups are managed manually."
+          ],
+          "zh": [
+            "成团须人工管理。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "group",
+        "ramai",
+        "bulk",
+        "团购"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P26",
+      "slug": "belanja-lebih-jimat",
+      "categoryIds": [
+        "discount"
+      ],
+      "name": {
+        "ms": "Belanja Lebih, Jimat",
+        "en": "Threshold Discount",
+        "zh": "满减优惠"
+      },
+      "description": {
+        "ms": "Diskaun automatik bila belanja melepasi tahap tertentu.",
+        "en": "An automatic discount above a spend threshold.",
+        "zh": "消费满额自动减。"
+      },
+      "example": {
+        "ms": "Belanja RM30, kurang RM5",
+        "en": "Spend RM30, save RM5",
+        "zh": "满 RM30 减 RM5"
+      },
+      "salesGoalIds": [
+        "increase_average_order_value"
+      ],
+      "suitableBusinessTypes": [
+        "grocery",
+        "beauty",
+        "clothing",
+        "food",
+        "accessories"
+      ],
+      "financialModel": "threshold_discount",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "thresholdSen",
+          "type": "purchase_threshold",
+          "labelKey": {
+            "ms": "Belanja minimum (RM)",
+            "en": "Spend threshold (RM)",
+            "zh": "消费门槛 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "discountSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Diskaun (RM)",
+            "en": "Discount (RM)",
+            "zh": "减免 (RM)"
+          },
+          "required": false,
+          "minimum": 1
+        },
+        {
+          "key": "discountPercent",
+          "type": "percentage",
+          "labelKey": {
+            "ms": "Atau diskaun (%)",
+            "en": "Or discount (%)",
+            "zh": "或折扣 (%)"
+          },
+          "required": false,
+          "minimum": 1,
+          "maximum": 99
+        },
+        {
+          "key": "maxDiscountSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Diskaun maksimum (RM)",
+            "en": "Max discount (RM)",
+            "zh": "最大减免 (RM)"
+          },
+          "required": false,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "spending_thresholds",
+          "explanation": {
+            "ms": "Tahap belanja memberi sasaran jelas untuk tambah sikit lagi.",
+            "en": "A threshold gives a clear add-a-bit-more target.",
+            "zh": "门槛给“再加一点”的明确目标。"
+          },
+          "limitation": {
+            "ms": "Sesetengah pelanggan berhenti tepat pada tahap.",
+            "en": "Some stop exactly at the threshold.",
+            "zh": "部分顾客恰好停在门槛。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "duplicate_discount",
+          "ambiguous_stacking"
+        ],
+        "pricingRuleType": "threshold_discount",
+        "eligibilityRuleType": "purchase_condition",
+        "affectedProductScope": "order"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_target_margin",
+        "duplicate_discount"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Runcit",
+                "en": "Groceries",
+                "zh": "杂货"
+              },
+              "quantity": 1,
+              "costSen": 3000,
+              "sellingPriceSen": 4000
+            }
+          ],
+          "promotionPriceSen": 3500,
+          "description": {
+            "ms": "Belanja RM30 ke atas: kurang RM5.",
+            "en": "Spend RM30+: RM5 off.",
+            "zh": "满 RM30 减 RM5。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kosmetik",
+                "en": "Cosmetics",
+                "zh": "化妆品"
+              },
+              "quantity": 1,
+              "costSen": 5000,
+              "sellingPriceSen": 6000
+            }
+          ],
+          "promotionPriceSen": 5000,
+          "description": {
+            "ms": "Belanja RM50: 10% murah (max RM10).",
+            "en": "Spend RM50: 10% off (max RM10).",
+            "zh": "满 RM50 9折（最多减 RM10）。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Diskaun automatik selepas belanja melepasi tahap.",
+          "en": "An automatic discount past a spend level.",
+          "zh": "满额自动减。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Nak tingkatkan purata belanja."
+          ],
+          "en": [
+            "Raise average spend."
+          ],
+          "zh": [
+            "提高客单价。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tetapkan tahap.",
+            "Tetapkan nilai diskaun."
+          ],
+          "en": [
+            "Set the threshold.",
+            "Set the discount."
+          ],
+          "zh": [
+            "定门槛。",
+            "定减免。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Diskaun mesti kecil berbanding margin."
+          ],
+          "en": [
+            "Discount small vs margin."
+          ],
+          "zh": [
+            "减免须小于利润。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "threshold",
+        "spend",
+        "belanja",
+        "满减"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P27",
+      "slug": "edisi-terhad",
+      "categoryIds": [
+        "seasonal",
+        "custom_selection"
+      ],
+      "name": {
+        "ms": "Edisi Terhad",
+        "en": "Limited Edition",
+        "zh": "限量版"
+      },
+      "description": {
+        "ms": "Versi atau kuantiti terhad yang benar-benar terhad.",
+        "en": "A genuinely limited version or quantity.",
+        "zh": "真实限量的版本或数量。"
+      },
+      "example": {
+        "ms": "50 unit saja: tudung edisi terhad",
+        "en": "Only 50 units: limited-edition hijab",
+        "zh": "仅50件：限量头巾"
+      },
+      "salesGoalIds": [
+        "increase_profit",
+        "attract_new_customers"
+      ],
+      "suitableBusinessTypes": [
+        "clothing",
+        "accessories",
+        "handmade",
+        "beauty"
+      ],
+      "financialModel": "fixed_unit_price",
+      "productRequirements": {
+        "minimumDistinctProducts": 1,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": true
+      },
+      "configurationFields": [
+        {
+          "key": "product",
+          "type": "product_select",
+          "labelKey": {
+            "ms": "Produk",
+            "en": "Product",
+            "zh": "商品"
+          },
+          "required": true
+        },
+        {
+          "key": "limitedQuantity",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Kuantiti terhad",
+            "en": "Limited quantity",
+            "zh": "限量数量"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "priceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga (RM)",
+            "en": "Price (RM)",
+            "zh": "价格 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "scarcity_effect",
+          "explanation": {
+            "ms": "Keterhadan sebenar meningkatkan nilai dirasakan.",
+            "en": "Genuine scarcity raises perceived value.",
+            "zh": "真实稀缺提升感知价值。"
+          },
+          "limitation": {
+            "ms": "Jangan palsukan had; itu menipu pelanggan.",
+            "en": "Never fake limits; that deceives customers.",
+            "zh": "勿伪造限量，那是欺骗。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "not_stackable",
+        "conflictFlags": [
+          "fabricated_scarcity",
+          "insufficient_stock"
+        ],
+        "pricingRuleType": "fixed_unit_price",
+        "eligibilityRuleType": "availability",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "fabricated_scarcity",
+        "insufficient_stock"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Tudung",
+                "en": "Hijab",
+                "zh": "头巾"
+              },
+              "quantity": 1,
+              "costSen": 1500,
+              "sellingPriceSen": 3500
+            }
+          ],
+          "promotionPriceSen": 3500,
+          "description": {
+            "ms": "50 Tudung Edisi Lebaran RM35.",
+            "en": "50 Lebaran-edition hijabs RM35.",
+            "zh": "50件开斋节版头巾 RM35。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Bekas",
+                "en": "Container",
+                "zh": "糕点盒"
+              },
+              "quantity": 1,
+              "costSen": 800,
+              "sellingPriceSen": 2000
+            }
+          ],
+          "promotionPriceSen": 2000,
+          "description": {
+            "ms": "30 bekas kuih lukisan tangan.",
+            "en": "30 hand-painted kuih containers.",
+            "zh": "30个手绘糕点盒。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Produk terhad secara benar pada kuantiti atau tempoh.",
+          "en": "A genuinely limited product in quantity or period.",
+          "zh": "数量或期限真实有限的商品。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Produk buatan tangan atau istimewa."
+          ],
+          "en": [
+            "Handmade or special products."
+          ],
+          "zh": [
+            "手工或特别商品。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tetapkan had sebenar.",
+            "Umumkan dengan jelas."
+          ],
+          "en": [
+            "Set a real limit.",
+            "Announce clearly."
+          ],
+          "zh": [
+            "定真实限额。",
+            "清晰公布。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Jangan reka had palsu untuk tarik minat."
+          ],
+          "en": [
+            "Never invent fake limits."
+          ],
+          "zh": [
+            "勿虚构限量。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "limited",
+        "terhad",
+        "edition",
+        "限量"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P28",
+      "slug": "harga-tetap",
+      "categoryIds": [
+        "discount"
+      ],
+      "name": {
+        "ms": "Harga Tetap",
+        "en": "Fixed Price Deal",
+        "zh": "一口价"
+      },
+      "description": {
+        "ms": "Satu harga mudah untuk kumpulan produk.",
+        "en": "One simple price for a product group.",
+        "zh": "商品组单一简价。"
+      },
+      "example": {
+        "ms": "Semua RM5: pilih apa saja",
+        "en": "Everything RM5: pick anything",
+        "zh": "一律 RM5 任选"
+      },
+      "salesGoalIds": [
+        "increase_sales_volume"
+      ],
+      "suitableBusinessTypes": [
+        "clothing",
+        "accessories",
+        "bakery",
+        "grocery"
+      ],
+      "financialModel": "fixed_unit_price",
+      "productRequirements": {
+        "minimumDistinctProducts": 2,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": true
+      },
+      "configurationFields": [
+        {
+          "key": "products",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Produk terlibat",
+            "en": "Included products",
+            "zh": "参与商品"
+          },
+          "required": true
+        },
+        {
+          "key": "fixedPriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga tetap (RM)",
+            "en": "Fixed price (RM)",
+            "zh": "一口价 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "decision_simplicity",
+          "explanation": {
+            "ms": "Satu harga menghapuskan keraguan memilih.",
+            "en": "One price removes choice hesitation.",
+            "zh": "单一价格消除选择犹豫。"
+          },
+          "limitation": {
+            "ms": "Semua item mesti kos bawah harga tetap.",
+            "en": "All items must cost under the fixed price.",
+            "zh": "所有商品成本须低于该价。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "not_stackable",
+        "conflictFlags": [
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "fixed_unit_price",
+        "eligibilityRuleType": "none",
+        "affectedProductScope": "product_pool"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "unknown_package_cost"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Baju",
+                "en": "Shirts",
+                "zh": "T恤"
+              },
+              "quantity": 1,
+              "costSen": 300,
+              "sellingPriceSen": 500
+            }
+          ],
+          "promotionPriceSen": 500,
+          "description": {
+            "ms": "Semua baju lama RM5 satu.",
+            "en": "All old shirts RM5 each.",
+            "zh": "旧款T恤一律 RM5。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Aksesori",
+                "en": "Accessories",
+                "zh": "饰品"
+              },
+              "quantity": 1,
+              "costSen": 100,
+              "sellingPriceSen": 300
+            }
+          ],
+          "promotionPriceSen": 300,
+          "description": {
+            "ms": "Semua aksesori RM3.",
+            "en": "All accessories RM3.",
+            "zh": "饰品一律 RM3。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Satu harga seragam untuk sekumpulan produk.",
+          "en": "One uniform price for a product group.",
+          "zh": "一组商品统一价格。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Nak permudahkan keputusan pelanggan.",
+            "Kos item serupa."
+          ],
+          "en": [
+            "Simplify customer choice.",
+            "Similar item costs."
+          ],
+          "zh": [
+            "简化顾客决策。",
+            "成本相近的商品。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Pilih kolam produk.",
+            "Tetapkan harga tetap."
+          ],
+          "en": [
+            "Pick the pool.",
+            "Set the fixed price."
+          ],
+          "zh": [
+            "选商品组。",
+            "定一口价。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Semua kos mesti bawah harga tetap."
+          ],
+          "en": [
+            "All costs below the price."
+          ],
+          "zh": [
+            "所有成本须低于该价。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "fixed",
+        "tetap",
+        "flat",
+        "一口价"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P29",
+      "slug": "bina-set-sendiri",
+      "categoryIds": [
+        "custom_selection",
+        "bundle"
+      ],
+      "name": {
+        "ms": "Bina Set Sendiri",
+        "en": "Build Your Own Set",
+        "zh": "自组套装"
+      },
+      "description": {
+        "ms": "Pelanggan pilih item dari kumpulan berlainan untuk buat set.",
+        "en": "Customers pick items from groups to build a set.",
+        "zh": "从分组中自选组成套装。"
+      },
+      "example": {
+        "ms": "Pilih 1 minuman + 1 makanan + 1 kuih",
+        "en": "Pick 1 drink + 1 food + 1 kuih",
+        "zh": "选1饮料+1主食+1糕点"
+      },
+      "salesGoalIds": [
+        "increase_average_order_value",
+        "increase_sales_volume"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery",
+        "handmade"
+      ],
+      "financialModel": "custom_bundle_selection",
+      "productRequirements": {
+        "minimumDistinctProducts": 3,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "selectionGroups",
+          "type": "product_multi_select",
+          "labelKey": {
+            "ms": "Kumpulan pilihan",
+            "en": "Selection groups",
+            "zh": "选择分组"
+          },
+          "required": true
+        },
+        {
+          "key": "requiredPerGroup",
+          "type": "integer_quantity",
+          "labelKey": {
+            "ms": "Pilihan wajib se kumpulan",
+            "en": "Required per group",
+            "zh": "每组必选"
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "key": "packagePriceSen",
+          "type": "currency_sen",
+          "labelKey": {
+            "ms": "Harga pakej (RM)",
+            "en": "Package price (RM)",
+            "zh": "套装价 (RM)"
+          },
+          "required": true,
+          "minimum": 1
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "choice_and_autonomy",
+          "explanation": {
+            "ms": "Kawalan penuh atas set sendiri meningkatkan kepuasan.",
+            "en": "Full control of the set raises satisfaction.",
+            "zh": "自主组套提升满意度。"
+          },
+          "limitation": {
+            "ms": "Kos terburuk mesti dikira.",
+            "en": "Worst-case cost must be computed.",
+            "zh": "须计算最坏成本。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "explicit_validation_required",
+        "conflictFlags": [
+          "unknown_package_cost",
+          "duplicate_discount"
+        ],
+        "pricingRuleType": "custom_bundle_selection",
+        "eligibilityRuleType": "none",
+        "affectedProductScope": "product_pool"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "unknown_package_cost"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Nasi",
+                "en": "Rice",
+                "zh": "饭"
+              },
+              "quantity": 1,
+              "costSen": 150,
+              "sellingPriceSen": 300
+            },
+            {
+              "name": {
+                "ms": "Lauk",
+                "en": "Side",
+                "zh": "菜"
+              },
+              "quantity": 1,
+              "costSen": 150,
+              "sellingPriceSen": 350
+            },
+            {
+              "name": {
+                "ms": "Air",
+                "en": "Drink",
+                "zh": "饮料"
+              },
+              "quantity": 1,
+              "costSen": 80,
+              "sellingPriceSen": 150
+            }
+          ],
+          "promotionPriceSen": 800,
+          "description": {
+            "ms": "Pilih 1 nasik + 1 lauk + 1 air: RM8.",
+            "en": "Pick 1 rice + 1 side + 1 drink: RM8.",
+            "zh": "选1饭+1菜+1饮料 RM8。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih",
+                "en": "Kuih",
+                "zh": "糕点"
+              },
+              "quantity": 2,
+              "costSen": 200,
+              "sellingPriceSen": 400
+            },
+            {
+              "name": {
+                "ms": "Kopi",
+                "en": "Coffee",
+                "zh": "咖啡"
+              },
+              "quantity": 1,
+              "costSen": 80,
+              "sellingPriceSen": 250
+            }
+          ],
+          "promotionPriceSen": 700,
+          "description": {
+            "ms": "Pilih 2 kuih + 1 kopi: RM7.",
+            "en": "Pick 2 kuih + 1 coffee: RM7.",
+            "zh": "选2糕点+1咖啡 RM7。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Pelanggan membina set dari kumpulan pilihan wajib.",
+          "en": "Customers build a set from required groups.",
+          "zh": "顾客按必选分组自组套装。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Menu ada kategori jelas."
+          ],
+          "en": [
+            "Menu has clear categories."
+          ],
+          "zh": [
+            "菜单分类清晰。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Tentukan kumpulan dan pilihan wajib.",
+            "Tetapkan harga pakej.",
+            "Kira kos terburuk."
+          ],
+          "en": [
+            "Set groups and required picks.",
+            "Set the price.",
+            "Compute worst-case cost."
+          ],
+          "zh": [
+            "定分组和必选数。",
+            "定价。",
+            "算最坏成本。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Kos terburuk: semua pilih item termahal."
+          ],
+          "en": [
+            "Worst case: priciest picks."
+          ],
+          "zh": [
+            "最坏情况全选最贵。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "build",
+        "bina",
+        "custom set",
+        "自组"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    },
+    {
+      "id": "P30",
+      "slug": "pilihan-tiga-pakej",
+      "categoryIds": [
+        "bundle",
+        "custom_selection"
+      ],
+      "name": {
+        "ms": "Pilihan Tiga Pakej",
+        "en": "Good-Better-Best",
+        "zh": "三档套餐"
+      },
+      "description": {
+        "ms": "Tiga pakej berbeza jelas pada harga berperingkat.",
+        "en": "Three clearly different tiered packages.",
+        "zh": "三个明确分级套餐。"
+      },
+      "example": {
+        "ms": "Kecil RM5 / Sederhana RM8 / Besar RM12",
+        "en": "Small RM5 / Medium RM8 / Large RM12",
+        "zh": "小 RM5 / 中 RM8 / 大 RM12"
+      },
+      "salesGoalIds": [
+        "increase_average_order_value",
+        "increase_profit"
+      ],
+      "suitableBusinessTypes": [
+        "food",
+        "beverage",
+        "bakery"
+      ],
+      "financialModel": "tiered_packages",
+      "productRequirements": {
+        "minimumDistinctProducts": 3,
+        "requiresKnownCost": true,
+        "requiresKnownSellingPrice": true,
+        "requiresKnownStock": false
+      },
+      "configurationFields": [
+        {
+          "key": "packages",
+          "type": "package_tiers",
+          "labelKey": {
+            "ms": "Pakej bertingkat",
+            "en": "Package tiers",
+            "zh": "分级套餐"
+          },
+          "required": true
+        }
+      ],
+      "psychologyCandidates": [
+        {
+          "candidateId": "compromise_effect",
+          "explanation": {
+            "ms": "Pakej tengah menjadi pilihan selamat antara murah dan mahal.",
+            "en": "The middle package feels like the safe pick.",
+            "zh": "中间档成为安全选择。"
+          },
+          "limitation": {
+            "ms": "Perbezaan antara pakej perlu jujur.",
+            "en": "Differences must be honest.",
+            "zh": "套餐差异须诚实。"
+          },
+          "evidenceStatus": "provisional"
+        }
+      ],
+      "compatibility": {
+        "stackingPolicy": "not_stackable",
+        "conflictFlags": [
+          "duplicate_discount",
+          "misleading_reference_price"
+        ],
+        "pricingRuleType": "tiered_packages",
+        "eligibilityRuleType": "none",
+        "affectedProductScope": "selected_products"
+      },
+      "operationalRequirements": [
+        "manual"
+      ],
+      "riskFlags": [
+        "below_cost",
+        "misleading_reference_price"
+      ],
+      "examples": [
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Kuih",
+                "en": "Kuih",
+                "zh": "糕点"
+              },
+              "quantity": 3,
+              "costSen": 300,
+              "sellingPriceSen": 500
+            }
+          ],
+          "promotionPriceSen": 500,
+          "description": {
+            "ms": "Set kuih: Kecil RM5 (3), Sederhana RM8 (5), Besar RM12 (8).",
+            "en": "Kuih sets: Small RM5 (3), Medium RM8 (5), Large RM12 (8).",
+            "zh": "糕点套装：小 RM5（3件），中 RM8（5件），大 RM12（8件）。"
+          }
+        },
+        {
+          "type": "illustrative",
+          "products": [
+            {
+              "name": {
+                "ms": "Air",
+                "en": "Drinks",
+                "zh": "饮料"
+              },
+              "quantity": 1,
+              "costSen": 80,
+              "sellingPriceSen": 200
+            }
+          ],
+          "promotionPriceSen": 300,
+          "description": {
+            "ms": "Minuman: S RM2, M RM3, L RM4.",
+            "en": "Drinks: S RM2, M RM3, L RM4.",
+            "zh": "饮料：小 RM2，中 RM3，大 RM4。"
+          }
+        }
+      ],
+      "merchantGuide": {
+        "whatIsIt": {
+          "ms": "Tawarkan tiga pakej berperingkat yang jelas berbeza.",
+          "en": "Offer three clearly different tiered packages.",
+          "zh": "提供三个差异明确的分级套餐。"
+        },
+        "whenToUse": {
+          "ms": [
+            "Produk boleh dijual pelbagai saiz."
+          ],
+          "en": [
+            "Product suits multiple sizes."
+          ],
+          "zh": [
+            "商品适合多规格。"
+          ]
+        },
+        "howToDo": {
+          "ms": [
+            "Bina 3 pakej dengan nilai sebenar berbeza.",
+            "Tetapkan harga bertingkat."
+          ],
+          "en": [
+            "Build 3 genuinely different packages.",
+            "Set tiered prices."
+          ],
+          "zh": [
+            "构建3个真实不同的套餐。",
+            "定阶梯价。"
+          ]
+        },
+        "cautions": {
+          "ms": [
+            "Perbezaan mesti tulen, bukan helah."
+          ],
+          "en": [
+            "Differences real, not tricks."
+          ],
+          "zh": [
+            "差异须真实。"
+          ]
+        }
+      },
+      "searchAliases": [
+        "tiers",
+        "pakej",
+        "good better best",
+        "三档"
+      ],
+      "enabled": true,
+      "sourceReferences": []
+    }
+  ]
+}

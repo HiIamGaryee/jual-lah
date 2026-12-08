@@ -1,0 +1,1886 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026.12-step10",
+  "records": [
+    {
+      "id": "PSY-001",
+      "canonicalName": "Anchoring Effect",
+      "localizedName": {
+        "ms": "Kesan Penambatan",
+        "en": "Anchoring Effect",
+        "zh": "锚定效应"
+      },
+      "aliases": [],
+      "categories": [
+        "price_perception"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-002",
+      "canonicalName": "Reference Price",
+      "localizedName": {
+        "ms": "Harga Rujukan",
+        "en": "Reference Price",
+        "zh": "参考价格"
+      },
+      "aliases": [],
+      "categories": [
+        "price_perception"
+      ],
+      "conceptType": "commercial_mechanism",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-003",
+      "canonicalName": "Framing Effect",
+      "localizedName": {
+        "ms": "Kesan Pembingkaian",
+        "en": "Framing Effect",
+        "zh": "框架效应"
+      },
+      "aliases": [],
+      "categories": [
+        "price_perception"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-004",
+      "canonicalName": "Loss Aversion",
+      "localizedName": {
+        "ms": "Keengganan Rugi",
+        "en": "Loss Aversion",
+        "zh": "损失厌恶"
+      },
+      "aliases": [],
+      "categories": [
+        "perceived_value"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-005",
+      "canonicalName": "Zero Price Effect",
+      "localizedName": {
+        "ms": "Kesan Harga Sifar",
+        "en": "Zero Price Effect",
+        "zh": "零价格效应"
+      },
+      "aliases": [],
+      "categories": [
+        "perceived_value"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-006",
+      "canonicalName": "Reciprocity",
+      "localizedName": {
+        "ms": "Timbal Balik",
+        "en": "Reciprocity",
+        "zh": "互惠"
+      },
+      "aliases": [],
+      "categories": [
+        "social_influence"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-007",
+      "canonicalName": "Scarcity",
+      "localizedName": {
+        "ms": "Kekurangan Bekalan",
+        "en": "Scarcity",
+        "zh": "稀缺性"
+      },
+      "aliases": [],
+      "categories": [
+        "urgency"
+      ],
+      "conceptType": "research_candidate",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-008",
+      "canonicalName": "Time-limited Offers",
+      "localizedName": {
+        "ms": "Tawaran Masa Terhad",
+        "en": "Time-limited Offers",
+        "zh": "限时优惠"
+      },
+      "aliases": [],
+      "categories": [
+        "urgency"
+      ],
+      "conceptType": "commercial_mechanism",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-009",
+      "canonicalName": "Social Proof",
+      "localizedName": {
+        "ms": "Bukti Sosial",
+        "en": "Social Proof",
+        "zh": "社会认同"
+      },
+      "aliases": [],
+      "categories": [
+        "social_influence"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-010",
+      "canonicalName": "Authority",
+      "localizedName": {
+        "ms": "Autoriti",
+        "en": "Authority",
+        "zh": "权威"
+      },
+      "aliases": [],
+      "categories": [
+        "trust"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-011",
+      "canonicalName": "Commitment and Consistency",
+      "localizedName": {
+        "ms": "Komitmen dan Konsistensi",
+        "en": "Commitment and Consistency",
+        "zh": "承诺与一致性"
+      },
+      "aliases": [],
+      "categories": [
+        "customer_retention"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-012",
+      "canonicalName": "Liking",
+      "localizedName": {
+        "ms": "Kesukaan",
+        "en": "Liking",
+        "zh": "喜好"
+      },
+      "aliases": [],
+      "categories": [
+        "social_influence"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-013",
+      "canonicalName": "Unity",
+      "localizedName": {
+        "ms": "Kesatuan",
+        "en": "Unity",
+        "zh": "共同体认同"
+      },
+      "aliases": [],
+      "categories": [
+        "social_influence"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-014",
+      "canonicalName": "Mental Accounting",
+      "localizedName": {
+        "ms": "Perakaunan Mental",
+        "en": "Mental Accounting",
+        "zh": "心理账户"
+      },
+      "aliases": [],
+      "categories": [
+        "price_perception"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-015",
+      "canonicalName": "Relative Value",
+      "localizedName": {
+        "ms": "Nilai Relatif",
+        "en": "Relative Value",
+        "zh": "相对价值"
+      },
+      "aliases": [],
+      "categories": [
+        "perceived_value"
+      ],
+      "conceptType": "research_candidate",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-016",
+      "canonicalName": "Compromise Effect",
+      "localizedName": {
+        "ms": "Kesan Pilihan Pertengahan",
+        "en": "Compromise Effect",
+        "zh": "折中效应"
+      },
+      "aliases": [],
+      "categories": [
+        "consumer_choice"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-017",
+      "canonicalName": "Contrast Effect",
+      "localizedName": {
+        "ms": "Kesan Kontras",
+        "en": "Contrast Effect",
+        "zh": "对比效应"
+      },
+      "aliases": [],
+      "categories": [
+        "price_perception"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-018",
+      "canonicalName": "Price-quality Inference",
+      "localizedName": {
+        "ms": "Inferens Harga dan Kualiti",
+        "en": "Price-quality Inference",
+        "zh": "价格质量推断"
+      },
+      "aliases": [],
+      "categories": [
+        "price_perception"
+      ],
+      "conceptType": "research_candidate",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-019",
+      "canonicalName": "Left-digit Price Perception",
+      "localizedName": {
+        "ms": "Persepsi Digit Kiri Harga",
+        "en": "Left-digit Price Perception",
+        "zh": "左位数字价格感知"
+      },
+      "aliases": [],
+      "categories": [
+        "price_perception"
+      ],
+      "conceptType": "research_candidate",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-020",
+      "canonicalName": "Quantity Anchoring",
+      "localizedName": {
+        "ms": "Penambatan Kuantiti",
+        "en": "Quantity Anchoring",
+        "zh": "数量锚定"
+      },
+      "aliases": [],
+      "categories": [
+        "purchase_quantity"
+      ],
+      "conceptType": "research_candidate",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-021",
+      "canonicalName": "Choice Overload",
+      "localizedName": {
+        "ms": "Beban Pilihan",
+        "en": "Choice Overload",
+        "zh": "选择过载"
+      },
+      "aliases": [],
+      "categories": [
+        "consumer_choice"
+      ],
+      "conceptType": "research_candidate",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-022",
+      "canonicalName": "Choice Architecture",
+      "localizedName": {
+        "ms": "Susun Atur Pilihan",
+        "en": "Choice Architecture",
+        "zh": "选择架构"
+      },
+      "aliases": [],
+      "categories": [
+        "consumer_choice"
+      ],
+      "conceptType": "commercial_mechanism",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-023",
+      "canonicalName": "Default Effect",
+      "localizedName": {
+        "ms": "Kesan Pilihan Lalai",
+        "en": "Default Effect",
+        "zh": "默认效应"
+      },
+      "aliases": [],
+      "categories": [
+        "consumer_choice"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-024",
+      "canonicalName": "Decision Simplification",
+      "localizedName": {
+        "ms": "Penyederhanaan Keputusan",
+        "en": "Decision Simplification",
+        "zh": "简化决策"
+      },
+      "aliases": [],
+      "categories": [
+        "consumer_choice"
+      ],
+      "conceptType": "commercial_mechanism",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-025",
+      "canonicalName": "Consumer Autonomy",
+      "localizedName": {
+        "ms": "Autonomi Pengguna",
+        "en": "Consumer Autonomy",
+        "zh": "消费者自主权"
+      },
+      "aliases": [],
+      "categories": [
+        "consumer_choice"
+      ],
+      "conceptType": "consumer_context",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-026",
+      "canonicalName": "Product Complementarity",
+      "localizedName": {
+        "ms": "Produk Pelengkap",
+        "en": "Product Complementarity",
+        "zh": "产品互补性"
+      },
+      "aliases": [],
+      "categories": [
+        "perceived_value"
+      ],
+      "conceptType": "commercial_mechanism",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-027",
+      "canonicalName": "Perceived Risk Reduction",
+      "localizedName": {
+        "ms": "Pengurangan Risiko Dirasai",
+        "en": "Perceived Risk Reduction",
+        "zh": "降低感知风险"
+      },
+      "aliases": [],
+      "categories": [
+        "trust"
+      ],
+      "conceptType": "research_candidate",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-028",
+      "canonicalName": "Product Trial",
+      "localizedName": {
+        "ms": "Cubaan Produk",
+        "en": "Product Trial",
+        "zh": "产品试用"
+      },
+      "aliases": [],
+      "categories": [
+        "product_trial"
+      ],
+      "conceptType": "commercial_mechanism",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-029",
+      "canonicalName": "Goal Gradient Effect",
+      "localizedName": {
+        "ms": "Kesan Kemajuan Matlamat",
+        "en": "Goal Gradient Effect",
+        "zh": "目标梯度效应"
+      },
+      "aliases": [],
+      "categories": [
+        "customer_retention"
+      ],
+      "conceptType": "behavioral_effect",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-030",
+      "canonicalName": "Loyalty Incentives",
+      "localizedName": {
+        "ms": "Insentif Kesetiaan",
+        "en": "Loyalty Incentives",
+        "zh": "忠诚激励"
+      },
+      "aliases": [],
+      "categories": [
+        "customer_retention"
+      ],
+      "conceptType": "commercial_mechanism",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-031",
+      "canonicalName": "Immediate Reward",
+      "localizedName": {
+        "ms": "Ganjaran Serta-merta",
+        "en": "Immediate Reward",
+        "zh": "即时奖励"
+      },
+      "aliases": [],
+      "categories": [
+        "perceived_value"
+      ],
+      "conceptType": "commercial_mechanism",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-032",
+      "canonicalName": "Curiosity",
+      "localizedName": {
+        "ms": "Rasa Ingin Tahu",
+        "en": "Curiosity",
+        "zh": "好奇心"
+      },
+      "aliases": [],
+      "categories": [
+        "consumer_choice"
+      ],
+      "conceptType": "research_candidate",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-033",
+      "canonicalName": "Novelty",
+      "localizedName": {
+        "ms": "Kelainan Baharu",
+        "en": "Novelty",
+        "zh": "新颖性"
+      },
+      "aliases": [],
+      "categories": [
+        "product_presentation"
+      ],
+      "conceptType": "research_candidate",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-034",
+      "canonicalName": "Word of Mouth",
+      "localizedName": {
+        "ms": "Cadangan Dari Mulut ke Mulut",
+        "en": "Word of Mouth",
+        "zh": "口碑传播"
+      },
+      "aliases": [],
+      "categories": [
+        "social_influence"
+      ],
+      "conceptType": "consumer_context",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-035",
+      "canonicalName": "Practical Value",
+      "localizedName": {
+        "ms": "Nilai Praktikal",
+        "en": "Practical Value",
+        "zh": "实用价值"
+      },
+      "aliases": [],
+      "categories": [
+        "perceived_value"
+      ],
+      "conceptType": "consumer_context",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-036",
+      "canonicalName": "Contextual Relevance",
+      "localizedName": {
+        "ms": "Kesesuaian Konteks",
+        "en": "Contextual Relevance",
+        "zh": "情境相关性"
+      },
+      "aliases": [],
+      "categories": [
+        "purchase_context"
+      ],
+      "conceptType": "consumer_context",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-037",
+      "canonicalName": "Seasonal Purchase Context",
+      "localizedName": {
+        "ms": "Konteks Pembelian Bermusim",
+        "en": "Seasonal Purchase Context",
+        "zh": "季节性购买情境"
+      },
+      "aliases": [],
+      "categories": [
+        "purchase_context"
+      ],
+      "conceptType": "consumer_context",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-038",
+      "canonicalName": "Shopping Convenience",
+      "localizedName": {
+        "ms": "Kemudahan Membeli-belah",
+        "en": "Shopping Convenience",
+        "zh": "购物便利性"
+      },
+      "aliases": [],
+      "categories": [
+        "convenience"
+      ],
+      "conceptType": "consumer_context",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-039",
+      "canonicalName": "Price Sensitivity",
+      "localizedName": {
+        "ms": "Kepekaan Harga",
+        "en": "Price Sensitivity",
+        "zh": "价格敏感性"
+      },
+      "aliases": [],
+      "categories": [
+        "price_perception"
+      ],
+      "conceptType": "consumer_context",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    },
+    {
+      "id": "PSY-040",
+      "canonicalName": "Group Consumption Context",
+      "localizedName": {
+        "ms": "Konteks Pembelian Berkumpulan",
+        "en": "Group Consumption Context",
+        "zh": "群体消费情境"
+      },
+      "aliases": [],
+      "categories": [
+        "purchase_context"
+      ],
+      "conceptType": "consumer_context",
+      "localizedDescription": {
+        "ms": "Konsep calon untuk disemak; sokongan sumber belum disahkan.",
+        "en": "Research candidate; source support has not been verified.",
+        "zh": "待研究概念；尚未核实来源支持。"
+      },
+      "mechanismSummary": {
+        "ms": "Mekanisme belum disemak.",
+        "en": "Mechanism not yet reviewed.",
+        "zh": "机制尚未审查。"
+      },
+      "sourceReferences": [],
+      "bookIds": [],
+      "evidenceStatus": "pending_review",
+      "evidenceLimitations": [
+        "No source was accessible for review in this environment."
+      ],
+      "applicablePromotionIds": [],
+      "applicableBusinessTypes": [],
+      "applicableSalesGoals": [],
+      "requiredMerchantInputs": [],
+      "applicabilityConditions": [],
+      "contraindications": [],
+      "operationalRequirements": [],
+      "riskFlags": [],
+      "ethicalRestrictions": [
+        "no_fabricated_outcomes"
+      ],
+      "localizedMerchantExplanation": {
+        "ms": "Kaitan ini masih calon dan bukan bukti hasil jualan.",
+        "en": "This is a candidate link, not evidence of sales outcomes.",
+        "zh": "此关联仍是候选内容，并非销售结果证据。"
+      },
+      "reviewedAt": null
+    }
+  ]
+}

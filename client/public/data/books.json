@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026.12-step10",
+  "records": [
+    {
+      "id": "B01",
+      "title": "Influence",
+      "authors": [
+        "Robert Cialdini"
+      ],
+      "edition": null,
+      "publicationYear": null,
+      "researchFocus": [],
+      "sourceReferences": [],
+      "reviewStatus": "metadata_only",
+      "provenance": "user_supplied",
+      "limitation": "Title and author came from the project brief; no edition or book content was independently reviewed."
+    },
+    {
+      "id": "B02",
+      "title": "Predictably Irrational",
+      "authors": [
+        "Dan Ariely"
+      ],
+      "edition": null,
+      "publicationYear": null,
+      "researchFocus": [],
+      "sourceReferences": [],
+      "reviewStatus": "metadata_only",
+      "provenance": "user_supplied",
+      "limitation": "Title and author came from the project brief; no edition or book content was independently reviewed."
+    },
+    {
+      "id": "B03",
+      "title": "Thinking, Fast and Slow",
+      "authors": [
+        "Daniel Kahneman"
+      ],
+      "edition": null,
+      "publicationYear": null,
+      "researchFocus": [],
+      "sourceReferences": [],
+      "reviewStatus": "metadata_only",
+      "provenance": "user_supplied",
+      "limitation": "Title and author came from the project brief; no edition or book content was independently reviewed."
+    },
+    {
+      "id": "B04",
+      "title": "Why We Buy",
+      "authors": [
+        "Paco Underhill"
+      ],
+      "edition": null,
+      "publicationYear": null,
+      "researchFocus": [],
+      "sourceReferences": [],
+      "reviewStatus": "metadata_only",
+      "provenance": "user_supplied",
+      "limitation": "Title and author came from the project brief; no edition or book content was independently reviewed."
+    },
+    {
+      "id": "B05",
+      "title": "Priceless",
+      "authors": [
+        "William Poundstone"
+      ],
+      "edition": null,
+      "publicationYear": null,
+      "researchFocus": [],
+      "sourceReferences": [],
+      "reviewStatus": "metadata_only",
+      "provenance": "user_supplied",
+      "limitation": "Title and author came from the project brief; no edition or book content was independently reviewed."
+    },
+    {
+      "id": "B06",
+      "title": "The Choice Factory",
+      "authors": [
+        "Richard Shotton"
+      ],
+      "edition": null,
+      "publicationYear": null,
+      "researchFocus": [],
+      "sourceReferences": [],
+      "reviewStatus": "metadata_only",
+      "provenance": "user_supplied",
+      "limitation": "Title and author came from the project brief; no edition or book content was independently reviewed."
+    },
+    {
+      "id": "B07",
+      "title": "The Psychology of Price",
+      "authors": [
+        "Leigh Caldwell"
+      ],
+      "edition": null,
+      "publicationYear": null,
+      "researchFocus": [],
+      "sourceReferences": [],
+      "reviewStatus": "metadata_only",
+      "provenance": "user_supplied",
+      "limitation": "Title and author came from the project brief; no edition or book content was independently reviewed."
+    },
+    {
+      "id": "B08",
+      "title": "Nudge",
+      "authors": [
+        "Richard Thaler",
+        "Cass Sunstein"
+      ],
+      "edition": null,
+      "publicationYear": null,
+      "researchFocus": [],
+      "sourceReferences": [],
+      "reviewStatus": "metadata_only",
+      "provenance": "user_supplied",
+      "limitation": "Title and author came from the project brief; no edition or book content was independently reviewed."
+    },
+    {
+      "id": "B09",
+      "title": "Contagious",
+      "authors": [
+        "Jonah Berger"
+      ],
+      "edition": null,
+      "publicationYear": null,
+      "researchFocus": [],
+      "sourceReferences": [],
+      "reviewStatus": "metadata_only",
+      "provenance": "user_supplied",
+      "limitation": "Title and author came from the project brief; no edition or book content was independently reviewed."
+    },
+    {
+      "id": "B10",
+      "title": "The Art of Choosing",
+      "authors": [
+        "Sheena Iyengar"
+      ],
+      "edition": null,
+      "publicationYear": null,
+      "researchFocus": [],
+      "sourceReferences": [],
+      "reviewStatus": "metadata_only",
+      "provenance": "user_supplied",
+      "limitation": "Title and author came from the project brief; no edition or book content was independently reviewed."
+    }
+  ]
+}

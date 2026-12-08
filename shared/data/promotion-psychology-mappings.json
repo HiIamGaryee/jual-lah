@@ -1,0 +1,657 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026.12-step10",
+  "records": [
+    {
+      "promotionId": "P01",
+      "psychologyId": "PSY-001",
+      "rationale": {
+        "ms": "Harga biasa produk menjadi jangkar supaya harga pakej nampak lebih berbaloi.",
+        "en": "Normal item prices anchor the package price as a better deal.",
+        "zh": "单件正价作为锚点，让套餐显得更划算。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Effect depends on the customer."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P01",
+      "psychologyId": "PSY-014",
+      "rationale": {
+        "ms": "Satu pakej terasa seperti satu belanja berbanding beberapa pembelian.",
+        "en": "One package feels like one expense instead of several.",
+        "zh": "套餐被视为一次消费而非多笔购买。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Not a sales guarantee."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P02",
+      "psychologyId": "PSY-005",
+      "rationale": {
+        "ms": "Perkataan \"percuma\" lebih menarik daripada diskaun sama nilai.",
+        "en": "The word \"free\" attracts more than an equal-value discount.",
+        "zh": "“免费”比等值折扣更吸引。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "The free unit cost must be covered."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P03",
+      "psychologyId": "PSY-020",
+      "rationale": {
+        "ms": "Angka \"beli 3\" memberi rujukan yang dorong beli lebih.",
+        "en": "The \"buy 3\" figure nudges larger purchases.",
+        "zh": "“买3”促使更大购买量。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Some customers avoid large quantities."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P04",
+      "psychologyId": "PSY-025",
+      "rationale": {
+        "ms": "Memilih sendiri rasa lebih memuaskan berbanding set tetap.",
+        "en": "Choosing yourself feels better than a fixed set.",
+        "zh": "自选比固定套装更令人满足。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Too many options can confuse."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P05",
+      "psychologyId": "PSY-014",
+      "rationale": {
+        "ms": "Harga tambahan kecil terasa seperti \"sikit je\" berbanding harga penuh.",
+        "en": "A small add-on price feels minor versus the full price.",
+        "zh": "小额加购价感觉比正价轻松。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Can be declined if unappealing."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P06",
+      "psychologyId": "PSY-020",
+      "rationale": {
+        "ms": "Kuantiti besar memberi rujukan \"beli lebih, jimat lebih\".",
+        "en": "Large quantities signal \"buy more, save more\".",
+        "zh": "大数量传达“多买多省”。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Per-unit margin shrinks."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P07",
+      "psychologyId": "PSY-005",
+      "rationale": {
+        "ms": "Hadiah \"percuma\" menambah nilai tanpa turunkan harga.",
+        "en": "A \"free\" gift adds value without dropping the price.",
+        "zh": "“免费”赠品在不降价的情况下增值。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Gift cost cuts margin."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P08",
+      "psychologyId": "PSY-008",
+      "rationale": {
+        "ms": "Had masa mendorong beli sekarang.",
+        "en": "A deadline nudges buying now.",
+        "zh": "期限促使立即购买。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "The discount must be genuine."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P09",
+      "psychologyId": "PSY-008",
+      "rationale": {
+        "ms": "Ganjaran bermasa mengalihkan permintaan ke jam lengang.",
+        "en": "Time rewards shift demand to quiet hours.",
+        "zh": "时间激励转移需求到冷门时段。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "May cut busy-hour margin."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P10",
+      "psychologyId": "PSY-008",
+      "rationale": {
+        "ms": "Hari yang hampir tamat menjadikan tawaran benar terhad.",
+        "en": "The day ending makes it genuinely limited.",
+        "zh": "当日将尽使优惠真实有限。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Use only when stock must clear."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P11",
+      "psychologyId": "PSY-007",
+      "rationale": {
+        "ms": "Had sebenar mendorong tindakan awal.",
+        "en": "A real limit motivates early action.",
+        "zh": "真实限额促进行动。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "The limit must be enforced."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P12",
+      "psychologyId": "PSY-014",
+      "rationale": {
+        "ms": "Satu harga satu hidangan senang keputusan.",
+        "en": "One price one meal is easy.",
+        "zh": "一价一餐便于决策。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Fits group customers."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P13",
+      "psychologyId": "PSY-040",
+      "rationale": {
+        "ms": "Set berdua terasa sesuai untuk pasangan.",
+        "en": "A duo set feels right for couples.",
+        "zh": "双人餐适合情侣。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Solo diners may skip."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P14",
+      "psychologyId": "PSY-039",
+      "rationale": {
+        "ms": "Pelajar sensitif harga; tawaran pengaruhi pilihan.",
+        "en": "Students are price-sensitive; deals sway choice.",
+        "zh": "学生对价格敏感。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Verify eligibility reasonably."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P15",
+      "psychologyId": "PSY-029",
+      "rationale": {
+        "ms": "Semakin hampir ganjaran, semakin kuat dorongan.",
+        "en": "Closer rewards boost motivation.",
+        "zh": "越接近奖励动力越强。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Needs diligent records."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P16",
+      "psychologyId": "PSY-028",
+      "rationale": {
+        "ms": "Insentif pertama mengurangkan halangan untuk cuba.",
+        "en": "A first-time incentive lowers the barrier to try.",
+        "zh": "首次激励降低尝试门槛。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "You must know who is new."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P17",
+      "psychologyId": "PSY-030",
+      "rationale": {
+        "ms": "Baucar memberi sebab untuk kembali semula.",
+        "en": "A voucher gives a reason to return.",
+        "zh": "券给了回头的理由。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Cost only on redemption, but must be managed."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P18",
+      "psychologyId": "PSY-009",
+      "rationale": {
+        "ms": "Cadangan daripada orang kenalan lebih dipercayai.",
+        "en": "Recommendations from acquaintances are trusted.",
+        "zh": "熟人推荐更可信。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Referral verification is manual."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P19",
+      "psychologyId": "PSY-032",
+      "rationale": {
+        "ms": "Ketidaktahuan menjadikan pembelian lebih menarik.",
+        "en": "Not knowing makes the purchase exciting.",
+        "zh": "未知使购买更刺激。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Never hide product safety info."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P20",
+      "psychologyId": "PSY-027",
+      "rationale": {
+        "ms": "Saiz kecil mengurangkan risiko cuba produk baru.",
+        "en": "A small size lowers the risk of trying.",
+        "zh": "小份降低尝试风险。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Trial cost must be computed separately."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P21",
+      "psychologyId": "PSY-028",
+      "rationale": {
+        "ms": "Mencuba percuma mencipta rasa balas budi dan keyakinan.",
+        "en": "Free tasting builds trust and reciprocity.",
+        "zh": "免费试吃建立信任与回馈感。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Sample cost must pay off."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P22",
+      "psychologyId": "PSY-015",
+      "rationale": {
+        "ms": "Perbandingan dua pilihan menjadikan naik taraf nampak berbaloi.",
+        "en": "Comparing two options makes the upgrade look worthwhile.",
+        "zh": "两个选项的对比让升级显得划算。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Some customers stay with the base."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P23",
+      "psychologyId": "PSY-026",
+      "rationale": {
+        "ms": "Produk pelengkap melengkapkan pengalaman.",
+        "en": "Complementary items complete the experience.",
+        "zh": "互补品完善体验。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Do not over-suggest."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P24",
+      "psychologyId": "PSY-036",
+      "rationale": {
+        "ms": "Pembelian sekitar perayaan meningkat; tema menarik perhatian.",
+        "en": "Festive spending rises; theming draws attention.",
+        "zh": "节日消费上升，主题吸引注意。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Seasonal; preparation cost needs planning."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P25",
+      "psychologyId": "PSY-040",
+      "rationale": {
+        "ms": "Membeli bersama rasa lebih berbaloi dan seronok.",
+        "en": "Buying together feels worthwhile and fun.",
+        "zh": "一起买更划算也更有趣。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Effort to gather buyers."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P26",
+      "psychologyId": "PSY-020",
+      "rationale": {
+        "ms": "Tahap belanja memberi sasaran jelas untuk tambah sikit lagi.",
+        "en": "A threshold gives a clear add-a-bit-more target.",
+        "zh": "门槛给“再加一点”的明确目标。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Some stop exactly at the threshold."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P27",
+      "psychologyId": "PSY-007",
+      "rationale": {
+        "ms": "Keterhadan sebenar meningkatkan nilai dirasakan.",
+        "en": "Genuine scarcity raises perceived value.",
+        "zh": "真实稀缺提升感知价值。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Never fake limits; that deceives customers."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P28",
+      "psychologyId": "PSY-024",
+      "rationale": {
+        "ms": "Satu harga menghapuskan keraguan memilih.",
+        "en": "One price removes choice hesitation.",
+        "zh": "单一价格消除选择犹豫。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "All items must cost under the fixed price."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P29",
+      "psychologyId": "PSY-025",
+      "rationale": {
+        "ms": "Kawalan penuh atas set sendiri meningkatkan kepuasan.",
+        "en": "Full control of the set raises satisfaction.",
+        "zh": "自主组套提升满意度。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Worst-case cost must be computed."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    },
+    {
+      "promotionId": "P30",
+      "psychologyId": "PSY-016",
+      "rationale": {
+        "ms": "Pakej tengah menjadi pilihan selamat antara murah dan mahal.",
+        "en": "The middle package feels like the safe pick.",
+        "zh": "中间档成为安全选择。"
+      },
+      "sourceReferences": [],
+      "applicabilityConditions": [
+        "Merchant context and genuine offer conditions require review."
+      ],
+      "limitations": [
+        "Differences must be honest."
+      ],
+      "mappingStatus": "pending_review",
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ]
+    }
+  ]
+}

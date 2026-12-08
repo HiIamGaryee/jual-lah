@@ -1,0 +1,1278 @@
+{
+  "app": {
+    "name": "Jual Lah",
+    "tagline": "做促销。算利润。马上卖。"
+  },
+  "setup": {
+    "title": "开发状态",
+    "step": "第 {{step}} 步，共 {{totalSteps}} 步",
+    "stepTitle": "项目基础",
+    "frontend": "前端",
+    "frontendOnline": "前端运行中",
+    "backend": "后端",
+    "backendOnline": "后端已连接",
+    "backendOffline": "后端无法连接",
+    "backendChecking": "正在检查后端连接...",
+    "database": "数据库",
+    "databaseConnected": "MongoDB 已连接",
+    "databaseDisconnected": "MongoDB 未连接",
+    "databaseConnecting": "MongoDB 正在连接",
+    "databaseUnconfigured": "MongoDB 未配置",
+    "devPreview": "开发预览 — 最终设计将在后续步骤中呈现。"
+  },
+  "common": {
+    "language": "语言",
+    "loading": "加载中...",
+    "error": "错误",
+    "retry": "重试",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "close": "关闭",
+    "cancel": "取消",
+    "confirm": "确认",
+    "delete": "删除",
+    "deleteConfirmation": "确定吗？此操作无法撤销。",
+    "deleted": "产品已删除",
+    "saveFailed": "连接失败",
+    "tryAgain": "请重试",
+    "generating": "正在生成建议",
+    "saved": "产品已保存",
+    "priceTooLow": "促销价格过低",
+    "showcaseTitle": "设计系统",
+    "showcaseBadge": "仅限开发",
+    "devDataNotice": "本页所有财务信息均为开发演示数据 — 并非真实结果。",
+    "carouselLabel": "卡片示例",
+    "dialogTitle": "对话框示例",
+    "dialogBody": "大屏幕居中显示，手机端为底部弹层。",
+    "openDialog": "打开对话框",
+    "openSheet": "打开底部弹层",
+    "confirmDelete": "删除产品",
+    "deleteProduct": "删除示例产品？",
+    "languageChanged": "语言已切换",
+    "toastDemo": "提示",
+    "fieldsTitle": "表单字段",
+    "sampleProductName": "椰浆饭包装",
+    "samplePromoTitle": "早餐套餐优惠",
+    "samplePromoDesc": "同时购买两份早餐可省更多。",
+    "retryHint": "请重试。"
+  },
+  "errors": {
+    "notFoundTitle": "页面未找到",
+    "notFoundBody": "您访问的页面不存在或已被移动。",
+    "backHome": "返回首页"
+  },
+  "member": {
+    "devPreviewBadge": "开发预览",
+    "devPreviewNotice": "会员版面仍在开发中。Google 登录将于第 04 步实现。",
+    "comingSoon": "即将推出",
+    "nav": {
+      "home": "首页",
+      "products": "我的产品",
+      "promotions": "促销点子",
+      "builder": "促销构建器",
+      "recommendations": "AI 建议",
+      "references": "商业参考",
+      "profit": "利润模拟器",
+      "compare": "促销对比",
+      "poster": "海报制作",
+      "saved": "已保存促销",
+      "settings": "设置",
+      "return": "返回官网"
+    },
+    "workspaceTitle": "商业工作区",
+    "group": {
+      "workspace": "工作区",
+      "account": "商家"
+    },
+    "home": {
+      "greeting": "欢迎，{{name}}！",
+      "heading": "今天要卖什么？",
+      "headingWithBusiness": "{{business}}",
+      "heroEyebrow": "开始吧",
+      "heroTitle": "做新促销。",
+      "heroDesc": "吸引人的点子，划算的价格。",
+      "heroCta": "做促销"
+    },
+    "summary": {
+      "products": "我的产品",
+      "saved": "已存促销",
+      "modulePending": "此模块即将推出。",
+      "viewProducts": "查看产品",
+      "viewSaved": "查看促销"
+    },
+    "objectives": {
+      "title": "老板的目标是什么？",
+      "sellMore": "卖更多",
+      "sellMoreDesc": "增加销量",
+      "clearStock": "清库存",
+      "clearStockDesc": "减少存货",
+      "attract": "吸引顾客",
+      "attractDesc": "新顾客",
+      "moreProfit": "更赚钱",
+      "moreProfitDesc": "守住利润",
+      "pendingNote": "规则促销建议现已可用。AI 建议仍计划在第 12 步推出。",
+      "goal_increase_sales_volume": "卖更多",
+      "goal_clear_inventory": "清库存",
+      "goal_attract_new_customers": "吸引顾客",
+      "goal_increase_profit": "更赚钱"
+    },
+    "ideasPreview": {
+      "title": "促销点子",
+      "viewAll": "查看全部",
+      "libraryNote": "入门概念。完整的 30 个促销库将在第 07 步推出。",
+      "libraryNoteFull": "来自完整的30个促销库。"
+    },
+    "productsPreview": {
+      "title": "我的产品",
+      "pendingTitle": "产品模块尚未就绪",
+      "pendingDesc": "您的真实产品将显示在这里。产品管理在第 06 步实现。",
+      "addProduct": "添加产品",
+      "emptyTitle": "还没有产品。",
+      "emptyDesc": "添加您的第一个产品，开始做促销。"
+    },
+    "savedPreview": {
+      "title": "我的促销",
+      "pendingDesc": "保存的促销将在保存模块实现后显示（第 13 步）。"
+    },
+    "help": {
+      "title": "刚开始？",
+      "description": "添加产品，并选择适合您生意的促销类型。",
+      "addProducts": "添加产品",
+      "viewIdeas": "查看促销点子",
+      "backToDemo": "前往公开演示",
+      "dismiss": "关闭帮助"
+    },
+    "sidebar": {
+      "collapse": "收起菜单",
+      "expand": "展开菜单",
+      "accountLabel": "您的账户"
+    },
+    "modulePending": "此模块将在后续步骤实现。",
+    "recommendations": {
+      "goalSaved": "已选目标：{{goal}}。将在建议功能可用时使用。",
+      "noGoal": "从首页选择目标以预填建议表单。",
+      "pendingNote": "AI 建议需要 ILMU AI 集成（第 12 步）。"
+    },
+    "builder": {
+      "templateSelected": "已选模板：{{id}}。将在构建器就绪时使用。",
+      "noTemplate": "从促销库选择一个类型开始。",
+      "pendingNote": "促销构建器将在第08步实现。"
+    }
+  },
+  "public": {
+    "loginTitle": "使用 Google 登录",
+    "loginComingSoon": "Google 登录将于第 04 步实现。",
+    "privacyTitle": "隐私政策",
+    "privacyBody": "完整的隐私政策将在正式上线前发布。",
+    "termsTitle": "条款与条件",
+    "termsBody": "完整的条款与条件将在正式上线前发布。",
+    "aboutTitle": "关于 Jual Lah!",
+    "nav": {
+      "about": "关于",
+      "privacy": "隐私",
+      "terms": "条款",
+      "login": "登录"
+    }
+  },
+  "promotionTypes": {
+    "combo": "一起买，省更多",
+    "bogo": "买一送一",
+    "addon": "特价加购商品",
+    "bulk": "买得多，单价更低",
+    "gift": "购买即赠礼品"
+  },
+  "financial": {
+    "price": "价格",
+    "cost": "成本",
+    "profit": "利润",
+    "margin": "利润率",
+    "savings": "节省",
+    "belowTarget": "低于目标",
+    "lowMargin": "利润率偏低"
+  },
+  "landing": {
+    "nav": {
+      "features": "功能",
+      "howItWorks": "使用方法",
+      "promotionIdeas": "促销点子",
+      "aboutUs": "关于我们",
+      "startCta": "开始吧",
+      "tryDemo": "试算"
+    },
+    "hero": {
+      "eyebrow": "为大马小贩而设",
+      "titleLine1": "想卖得",
+      "titleLine2": "更多？",
+      "description": "设计吸引人的促销、计算利润，更有信心地售卖。全部一站式完成。",
+      "primaryCta": "做促销",
+      "secondaryCta": "看使用方法",
+      "supportLine": "不用再为促销价烦恼。",
+      "promoCardLabel": "促销",
+      "comboName": "超值组合",
+      "comboItems": "椰浆饭 + 冰茶",
+      "profitLabel": "每套利润",
+      "marginLabel": "利润率",
+      "exampleLabel": "示例数字"
+    },
+    "problem": {
+      "eyebrow": "小贩的烦恼",
+      "title": "想做促销，又怕亏本？",
+      "description": "有时价格对顾客很有吸引力，但对商家来说未必划算。",
+      "one": "不知道做什么促销。",
+      "oneDesc": "促销种类很多，但很难选到适合自己产品的。",
+      "two": "不确定还剩多少利润。",
+      "twoDesc": "售价降了，但进货成本没变。",
+      "three": "要卖得更多，不是更便宜。",
+      "threeDesc": "商家需要既能吸引顾客、又不忽略利润的点子。"
+    },
+    "features": {
+      "eyebrow": "能做什么？",
+      "titleLine1": "小生意。",
+      "titleLine2": "大点子。",
+      "description": "老板建立促销所需的一切，更有信心。",
+      "builder": "做促销。",
+      "builderDesc": "组合产品、选择促销类型、自己定价。",
+      "builderCta": "立即试用",
+      "addPromo": "添加促销",
+      "profit": "算利润。",
+      "profitDesc": "决定之前，先核对成本、售价和利润率。",
+      "ai": "给老板的点子。",
+      "aiDesc": "根据您的产品和销售目标获得促销建议。",
+      "aiEyebrow": "规划中",
+      "aiCard1": "超值组合 — 搭配产品",
+      "aiCard2": "买一送一 — 吸引顾客",
+      "aiCard3": "分级定价 — 更多选择",
+      "aiPlannedNote": "AI 建议将在集成完成后提供（第 12 步）。",
+      "ideas": "售卖方式多。",
+      "ideasDesc": "从小生意适用的多种促销类型中选择。",
+      "references": "看看别人怎么做。",
+      "referencesDesc": "从适合您业务的促销示例中获取灵感。",
+      "poster": "做海报。马上卖。",
+      "posterDesc": "把促销点子变成可以分享给顾客的宣传品。",
+      "exampleLabel": "示例",
+      "comboName": "超值组合"
+    },
+    "how": {
+      "eyebrow": "很简单",
+      "titleLine1": "3 个步骤。",
+      "titleLine2": "马上就能开始。",
+      "stepOne": "添加产品",
+      "stepOneDesc": "添加产品名称、成本和售价。",
+      "stepTwo": "选促销",
+      "stepTwoDesc": "选择促销类型或获取合适的建议。",
+      "stepThree": "核算并售卖",
+      "stepThreeDesc": "检查利润、确定价格、开始售卖。",
+      "cta": "来试试"
+    },
+    "stepVisual": {
+      "cost": "成本",
+      "price": "售价",
+      "contribution": "利润"
+    },
+    "demo": {
+      "eyebrow": "实时计算",
+      "title": "自己来算算。",
+      "description": "看看您的促销价能赚多少。",
+      "products": {
+        "nasiLemak": "椰浆饭",
+        "tehAis": "冰茶",
+        "karipap": "咖喱角"
+      },
+      "costLabel": "成本：",
+      "priceLabel": "售价：",
+      "quantityLabel": "数量",
+      "promoPriceLabel": "促销价（RM）",
+      "promoPriceHint": "一套促销的售价。",
+      "extraCostLabel": "额外成本（RM）",
+      "extraCostHint": "如包装、酱料、容器。",
+      "targetMarginLabel": "目标利润率（%）",
+      "targetMarginHint": "您想达到的最低利润率。",
+      "reset": "重置",
+      "contributionLabel": "每次促销利润",
+      "originalPrice": "原价（合计）",
+      "totalCost": "总成本",
+      "breakEven": "保本价",
+      "targetPrice": "最低目标价",
+      "savings": "顾客节省",
+      "savingsNegative": "促销价高于原价",
+      "status": {
+        "noSelection": "请至少选择一个产品开始计算。",
+        "belowCost": "促销价低于成本。",
+        "belowTarget": "利润率尚未达标。",
+        "onTarget": "促销价符合目标利润率。"
+      },
+      "disclaimer": "此估算仅基于您输入的成本。租金、人工和其他开销可能未包含在内。"
+    },
+    "promotions": {
+      "eyebrow": "促销点子",
+      "title": "不只是打折。",
+      "description": "让顾客对老板的产品更感兴趣，方法有很多。",
+      "carouselLabel": "促销点子",
+      "exampleLabel": "示例",
+      "goalLabel": "目标",
+      "moreLabel": "查看更多",
+      "ideaLabel": "点子",
+      "dialogNote": "这是介绍性概念。完整规则将在会员应用中提供。",
+      "dialogCta": "注册",
+      "combo": "超值组合",
+      "comboDesc": "多件产品一起卖，价格更划算。",
+      "comboExample": "椰浆饭 + 冰茶",
+      "comboGoal": "提高单笔销售额",
+      "bogo": "买一送一",
+      "bogoDesc": "买一件，送一件。",
+      "bogoExample": "买 1 个咖喱角送 1 个",
+      "bogoGoal": "加快库存周转",
+      "addon": "低价加购",
+      "addonDesc": "以特惠价加购其他商品。",
+      "addonExample": "+RM1.50 加冰茶",
+      "addonGoal": "提高平均消费",
+      "bulk": "多买多省",
+      "bulkDesc": "买得越多，单价越低。",
+      "bulkExample": "3 件 RM10",
+      "bulkGoal": "提高销量",
+      "gift": "免费赠品",
+      "giftDesc": "购物即得赠品。",
+      "giftExample": "免费贴纸套装",
+      "giftGoal": "吸引顾客注意",
+      "limited": "限时促销",
+      "limitedDesc": "真实的限时优惠。",
+      "limitedExample": "仅限星期五",
+      "limitedGoal": "制造紧迫感",
+      "duo": "双人套餐",
+      "duoDesc": "适合两人分享的套餐。",
+      "duoExample": "双人套餐 RM12",
+      "duoGoal": "吸引结伴顾客",
+      "tiered": "分级定价",
+      "tieredDesc": "小、中、大尺寸选择。",
+      "tieredExample": "小/中/大",
+      "tieredGoal": "给顾客更多选择"
+    },
+    "ai": {
+      "eyebrow": "幕后的智能",
+      "titleLine1": "更合适的点子。",
+      "titleLine2": "不是瞎猜。",
+      "description": "Jual Lah 旨在先了解您的产品、成本和销售目标，再建议合适的促销。",
+      "supporting": "建议将结合消费心理学知识、促销规则和 ILMU AI。",
+      "plannedNote": "AI 架构正在规划中 — 知识收集（第 10 步）、决策引擎（第 11 步）和 ILMU AI 集成（第 12 步）。",
+      "pipelineLabel": "促销建议流程",
+      "pipeline": {
+        "products": "您的产品",
+        "rules": "智能规则",
+        "ilmu": "ILMU AI",
+        "suggestions": "促销建议",
+        "profitCheck": "利润核算"
+      }
+    },
+    "merchants": {
+      "eyebrow": "为小老板而设",
+      "title": "卖什么都行。",
+      "description": "Jual Lah 适合马来西亚各种小生意。",
+      "categories": {
+        "pasarMalam": "夜市",
+        "gerai": "美食摊位",
+        "bakery": "家庭烘焙",
+        "kuih": "糕点小贩",
+        "minuman": "饮品",
+        "runcit": "杂货店",
+        "aksesori": "饰品",
+        "online": "网店卖家"
+      }
+    },
+    "about": {
+      "eyebrow": "OUR STORY",
+      "titleLine1": "Small tools.",
+      "titleLine2": "Real impact.",
+      "description": "Jual Lah is a project built to explore how practical technology can help Malaysian small traders make better promotion decisions.",
+      "context": "ILMUcode: Jom Bina 项目作品。",
+      "cta": "关于我们"
+    },
+    "faq": {
+      "eyebrow": "常见问题",
+      "title": "老板有疑问？",
+      "whatIs": {
+        "question": "什么是 Jual Lah？",
+        "answer": "Jual Lah 是帮助小贩创建促销并核算优惠财务影响的工具。"
+      },
+      "whoFor": {
+        "question": "谁可以使用 Jual Lah？",
+        "answer": "专为马来西亚小贩、美食摊位、家庭式生意和小型零售卖家设计。"
+      },
+      "needMarketing": {
+        "question": "需要懂营销吗？",
+        "answer": "不需要。界面围绕简单的产品信息和销售目标设计。"
+      },
+      "howProfit": {
+        "question": "利润是怎么算的？",
+        "answer": "系统会从促销售价中扣除您输入的成本。其他业务开销需在相关时一并计入。"
+      },
+      "guaranteedSales": {
+        "question": "我的销售一定会增加吗？",
+        "answer": "不会。促销效果取决于顾客、产品、定价、竞争和其他经营条件。"
+      },
+      "mobile": {
+        "question": "可以用手机吗？",
+        "answer": "可以。本网站为手机、平板和桌面设备设计。"
+      },
+      "needAccount": {
+        "question": "需要注册账户吗？",
+        "answer": "公开演示无需账户即可使用。个人产品和已保存的促销将使用会员账户系统。"
+      },
+      "aiQuestion": {
+        "question": "Jual Lah 使用 AI 吗？",
+        "answer": "ILMU AI 集成已在规划中，将提供有情境的促销建议，并以结构化知识和财务核算为支撑。"
+      }
+    },
+    "finalCta": {
+      "titleLine1": "准备好了吗，老板？",
+      "description": "做更有吸引力的促销，也不忘计算利润。",
+      "secondaryCta": "试算一下"
+    },
+    "footer": {
+      "tagline": "做促销。算利润。马上卖。",
+      "description": "为马来西亚小贩打造的促销规划与利润核算工具。",
+      "productColumn": "产品",
+      "aboutColumn": "关于",
+      "legalColumn": "法律",
+      "projectContext": "ILMUcode: Jom Bina 项目。",
+      "privacy": "隐私政策",
+      "terms": "条款与条件",
+      "madeFor": "Made for Malaysian small traders.",
+      "bottomNote": "利润有保障。"
+    }
+  },
+  "auth": {
+    "brandEyebrow": "为大马小贩而设",
+    "brandTitleLine1": "小生意。",
+    "brandTitleLine2": "大梦想。",
+    "heading": "老板好！",
+    "description": "登录后马上做您的第一个促销。",
+    "loadingSdk": "正在准备 Google 登录...",
+    "verifying": "正在验证您的账户",
+    "sdkError": "无法加载 Google 登录。",
+    "notConfiguredHint": "此环境尚未配置 Google 登录。",
+    "authUnavailable": "登录暂不可用",
+    "dbUnavailable": "数据库当前不可用。",
+    "invalidCredential": "Google 账户无效，请重试。",
+    "sessionExpired": "会话已过期，请重新登录。",
+    "accountDisabled": "该账户已被停用。",
+    "rateLimited": "尝试次数过多，请稍后再试。",
+    "network": "连接失败，请检查网络。",
+    "popupClosed": "登录窗口在完成前被关闭。",
+    "generic": "登录未成功，请重试。",
+    "agreePrefix": "登录即表示您同意",
+    "backHome": "返回首页",
+    "welcomeNew": "欢迎使用 Jual Lah！",
+    "welcomeBack": "欢迎回来，老板！",
+    "welcomeTitle": "你好，{{name}}！",
+    "bossFallback": "老板",
+    "accountMenu": "账户菜单",
+    "myAccount": "我的账户",
+    "logout": "退出登录",
+    "logoutSuccess": "您已退出登录。",
+    "logoutUnconfirmed": "已在此设备上退出，但无法确认服务器端的会话撤销。",
+    "homeUnderConstruction": "完整仪表板将在后续步骤推出。您的产品和促销数据将安全地保存在此账户下。"
+  },
+  "privacyPage": {
+    "intro": "本政策说明已实现的功能。完整法律内容将在公开发布前完成（见第 15 步）。",
+    "sections": [
+      {
+        "headingKey": "h1",
+        "bodyKey": "b1"
+      },
+      {
+        "headingKey": "h2",
+        "bodyKey": "b2"
+      },
+      {
+        "headingKey": "h3",
+        "bodyKey": "b3"
+      },
+      {
+        "headingKey": "h4",
+        "bodyKey": "b4"
+      },
+      {
+        "headingKey": "h5",
+        "bodyKey": "b5"
+      },
+      {
+        "headingKey": "h6",
+        "bodyKey": "b6"
+      }
+    ],
+    "h1": "本地工作区",
+    "b1": "无需 Google 登录。此工作区仅保存在当前浏览器中，并非经过身份验证的云账户。",
+    "h2": "商家信息",
+    "b2": "您输入的商家名称、类别和设置选择保存在此浏览器中，不会自动跨设备同步。",
+    "h3": "偏好设置",
+    "b3": "语言和布局偏好保存在此浏览器中。",
+    "h6": "AI 建议",
+    "b6": "如果您主动选择生成 AI 促销方案，所选商品资料（包括成本和价格）、商家类别、目标与限制会通过安全函数发送给已配置的 AI 服务商。服务商可能根据自身条款处理或保留数据。仅使用本地规则推荐时不会发送这些数据。",
+    "h4": "网站数据",
+    "b4": "清除浏览器网站数据可能删除本地记录。请备份重要信息。",
+    "h5": "本地备份",
+    "b5": "您可以导出包含商家资料、商品和语言设置的 JSON 备份。文件在浏览器中生成，不会上传。导入备份会在确认后替换本地记录。"
+  },
+  "termsPage": {
+    "intro": "本条款说明已实现的功能。完整条款将在公开发布前完成。",
+    "sections": [
+      {
+        "headingKey": "h1",
+        "bodyKey": "b1"
+      },
+      {
+        "headingKey": "h2",
+        "bodyKey": "b2"
+      },
+      {
+        "headingKey": "h3",
+        "bodyKey": "b3"
+      },
+      {
+        "headingKey": "h4",
+        "bodyKey": "b4"
+      }
+    ],
+    "h1": "服务",
+    "b1": "Jual Lah 是面向小贩的促销规划与利润核算工具。公开演示和首页中的数字均为示例，并非结果保证。",
+    "h2": "本地工作区",
+    "b2": "无需 Google 登录即可使用本地工作区。请保护您的设备及浏览器数据。",
+    "h3": "财务计算",
+    "b3": "所有利润计算仅基于您输入的成本。其他业务开销（租金、人工、水电）可能未包含在内。",
+    "h4": "可用性与 AI",
+    "b4": "清除网站数据可能导致本地记录丢失。AI 建议尚未启用。服务按现状提供，不附带保证。"
+  },
+  "onboarding": {
+    "title": "让我们了解您的生意。",
+    "subtitle": "以便我们推荐更合适的促销。",
+    "businessName": "商家名称",
+    "businessNamePlaceholder": "例如：Siti 姐小档",
+    "optionalHint": "选填 — 没有店名可以留空。",
+    "categoryLabel": "老板卖什么？",
+    "skip": "跳过",
+    "save": "保存",
+    "bossFallback": "老板"
+  },
+  "categories": {
+    "food": "食物",
+    "beverage": "饮品",
+    "bakery": "糕点烘焙",
+    "clothing": "服饰",
+    "accessories": "饰品",
+    "grocery": "杂货",
+    "beauty": "美妆",
+    "handmade": "手作",
+    "services": "服务",
+    "other": "其他"
+  },
+  "settings": {
+    "eyebrow": "账户",
+    "title": "设置",
+    "description": "更新您的个人资料和账户偏好。",
+    "profileSection": "个人资料",
+    "displayName": "显示名称",
+    "businessName": "商家名称",
+    "save": "保存",
+    "reset": "重置",
+    "saved": "设置已保存。",
+    "saveFailed": "保存失败，请重试。",
+    "preferencesSection": "偏好",
+    "languageHint": "语言保存在账户中，并在所有设备上使用。",
+    "languageSaved": "语言已更新。",
+    "language_ms": "Bahasa Melayu",
+    "language_en": "English",
+    "language_zh": "中文",
+    "readOnlySection": "固定信息",
+    "email": "电子邮件",
+    "googleId": "Google 账户",
+    "managedByGoogle": "由 Google 验证",
+    "accountCreated": "账户创建于"
+  },
+  "products": {
+    "title": "我的产品",
+    "description": "在这里管理您生意的所有产品和价格。",
+    "addCta": "添加产品",
+    "archivedBadge": "已归档",
+    "searchLabel": "搜索产品",
+    "searchPlaceholder": "搜索产品...",
+    "sortLabel": "排序",
+    "allCategories": "全部",
+    "summary": {
+      "totalActive": "产品总数",
+      "categories": "类别",
+      "totalSaved": "已存产品",
+      "unavailable": "无法获取"
+    },
+    "statusTabs": {
+      "label": "产品状态",
+      "active": "有效",
+      "archived": "归档"
+    },
+    "categoryFiltersLabel": "筛选类别",
+    "sorts": {
+      "sortNewest": "最新",
+      "sortOldest": "最早",
+      "sortNameAsc": "名称 A–Z",
+      "sortNameDesc": "名称 Z–A",
+      "sortPriceLow": "售价：从低到高",
+      "sortPriceHigh": "售价：从高到低",
+      "sortProfitHigh": "利润最高"
+    },
+    "units": {
+      "unit": "单位",
+      "piece": "件",
+      "pack": "包",
+      "set": "套",
+      "cup": "杯",
+      "bottle": "瓶",
+      "box": "盒",
+      "kg": "公斤",
+      "gram": "克",
+      "litre": "升",
+      "service": "次"
+    },
+    "card": {
+      "cost": "成本",
+      "price": "售价",
+      "profit": "利润",
+      "margin": "利润率",
+      "marginUnavailable": "利润率不可用",
+      "belowCost": "注意：此产品低于成本销售。",
+      "breakEven": "售价等于成本。",
+      "stock": "库存"
+    },
+    "form": {
+      "addTitle": "添加产品",
+      "editTitle": "编辑产品",
+      "description": "输入您的产品信息。",
+      "sectionDetails": "产品信息",
+      "sectionPricing": "价格",
+      "sectionExtra": "其他（选填）",
+      "name": "产品名称",
+      "namePlaceholder": "例如：奶咖啡",
+      "category": "类别",
+      "unit": "产品单位",
+      "cost": "单位成本（RM）",
+      "costHint": "生产或采购一个单位的成本是多少？",
+      "price": "单位售价（RM）",
+      "priceHint": "您向顾客收取的价格是多少？",
+      "stock": "现有库存（选填）",
+      "stockPlaceholder": "例如：50",
+      "stockHint": "供未来清库存促销参考的估算。",
+      "descriptionLabel": "备注（选填）",
+      "descriptionPlaceholder": "例如：马六甲糖奶咖啡。",
+      "costPreview": "单位成本",
+      "pricePreview": "售价",
+      "profitPreview": "单位利润",
+      "marginPreview": "利润率",
+      "hintProfit": "此产品可盈利。",
+      "hintBreakEven": "售价等于成本。",
+      "hintLoss": "注意：此产品低于成本销售。",
+      "hintZeroPrice": "利润率不可用。",
+      "saveNew": "保存产品",
+      "saveEdit": "保存更改"
+    },
+    "validation": {
+      "REQUIRED": "需要填写产品名称。",
+      "TOO_LONG": "过长。",
+      "INVALID": "数值无效。"
+    },
+    "actions": {
+      "menuLabel": "{{name}} 的操作",
+      "edit": "编辑",
+      "archive": "归档",
+      "restore": "恢复",
+      "delete": "删除"
+    },
+    "detail": {
+      "cost": "单位成本",
+      "price": "单位售价",
+      "profit": "单位利润",
+      "margin": "利润率",
+      "unit": "单位",
+      "stock": "现有库存",
+      "description": "备注",
+      "created": "创建日期",
+      "updated": "最后更新"
+    },
+    "delete": {
+      "title": "删除产品？",
+      "description": "此产品将从您的产品列表中移除。",
+      "confirm": "删除产品"
+    },
+    "empty": {
+      "title": "还没有产品。",
+      "description": "添加您的第一个产品，开始做促销。",
+      "noResults": "未找到产品。",
+      "clearSearch": "清空搜索",
+      "noArchived": "没有归档产品。"
+    },
+    "pagination": {
+      "prev": "上一页",
+      "next": "下一页"
+    },
+    "errors": {
+      "loadFailed": "无法加载产品。",
+      "saveFailed": "保存产品失败，请重试。"
+    },
+    "notifications": {
+      "created": "产品已保存。",
+      "updated": "产品已更新。",
+      "deleted": "产品已删除。",
+      "archived": "产品已归档。",
+      "restored": "产品已恢复。",
+      "actionFailed": "操作失败，请重试。",
+      "deleteFailed": "删除产品失败，请重试。"
+    }
+  },
+  "promotionCategories": {
+    "bundle": "套餐",
+    "quantity": "数量",
+    "discount": "折扣",
+    "gift": "赠品",
+    "time_based": "限时",
+    "customer_acquisition": "获客",
+    "retention": "留存",
+    "upgrade": "升级",
+    "seasonal": "季节性",
+    "custom_selection": "自选"
+  },
+  "promotions": {
+    "eyebrow": "为老板的生意而设的点子",
+    "title": "促销点子。",
+    "description": "选一个，按您的生意调整，马上开卖。",
+    "searchLabel": "搜索促销类型",
+    "searchPlaceholder": "搜索促销类型...",
+    "featuredTitle": "不只是打折。",
+    "featuredDesc": "寻找吸引顾客的新方法。",
+    "featuredForBusiness": "适合{{business}}：{{name}}",
+    "featuredCta": "查看此促销",
+    "goalFilterTitle": "销售目标",
+    "categoryFilterTitle": "促销类型",
+    "businessFilterTitle": "生意类型",
+    "allCategories": "全部",
+    "allBusinesses": "全部生意",
+    "useMyBusiness": "按我的生意筛选（{{business}}）",
+    "resultCount": "{{count}} 个促销点子",
+    "resetFilters": "重置筛选",
+    "goals": {
+      "all": "全部",
+      "goalSellMore": "卖更多",
+      "goalAov": "提高客单价",
+      "goalAttract": "吸引新客",
+      "goalClearStock": "清库存",
+      "goalProfit": "更赚钱",
+      "goalRepeat": "回头客"
+    },
+    "card": {
+      "exampleLabel": "示例",
+      "viewLabel": "查看详情"
+    },
+    "empty": {
+      "noResults": "未找到促销。",
+      "hint": "请尝试更改搜索或筛选条件。"
+    },
+    "errors": {
+      "loadFailed": "无法加载促销点子。"
+    },
+    "detail": {
+      "loading": "正在加载促销...",
+      "backToLibrary": "返回促销点子",
+      "notFoundTitle": "未找到促销",
+      "notFoundDesc": "此促销链接无效或已被移动。",
+      "guideTitle": "快速指南",
+      "whatIsIt": "这是什么促销？",
+      "whenToUse": "什么时候适合？",
+      "howToDo": "怎么做？",
+      "examplesTitle": "示例优惠",
+      "promoPrice": "促销价",
+      "exampleDisclaimer": "示例仅供参考 — 并非真实商家成果。",
+      "cautionsTitle": "注意事项",
+      "trackingNote": "此促销需要老板手工记录 — 应用尚未自动追踪兑换。",
+      "psychologyTitle": "为什么能吸引顾客？",
+      "psychologyLimitation": "局限",
+      "psychologyEvidence": "证据状态",
+      "psychologyPendingNote": "心理映射仍属初步。真实研究参考文献将在第10步审核后加入。",
+      "referencesPending": "真实商家案例尚未提供 — 将在验证案例收集后加入。",
+      "relatedTitle": "相关点子",
+      "relatedNote": "基于共同特征的推荐 — 不保证可叠加使用。",
+      "useCtaTitle": "准备使用{{name}}了吗？",
+      "useCtaDesc": "把这个促销带到促销构建器，选择您的产品和价格。",
+      "useCta": "使用此促销",
+      "builderPendingNote": "促销构建器将在第08步实现。",
+      "suitableBusinesses": "适用于",
+      "yourBusiness": "您的生意"
+    }
+  },
+  "psychologyCandidates": {
+    "anchoring_effect": "锚定效应",
+    "zero_price_effect": "零价格效应",
+    "quantity_anchoring": "数量锚定",
+    "choice_and_autonomy": "选择与自主",
+    "mental_accounting": "心理账户",
+    "time_limited_offers": "限时优惠",
+    "temporal_incentives": "时间激励",
+    "genuine_scarcity": "真实稀缺",
+    "group_consumption_context": "群体消费",
+    "price_sensitivity": "价格敏感",
+    "goal_gradient_effect": "目标梯度",
+    "trial_incentives": "试用激励",
+    "future_purchase_incentives": "回购激励",
+    "social_influence": "社会影响",
+    "curiosity_and_uncertainty": "好奇心",
+    "perceived_risk_reduction": "降低风险感",
+    "product_trial_and_reciprocity": "试用与互惠",
+    "relative_value": "相对价值",
+    "complementarity": "互补性",
+    "contextual_relevance": "情境相关",
+    "social_consumption": "社交消费",
+    "spending_thresholds": "消费门槛",
+    "scarcity_effect": "稀缺效应",
+    "decision_simplicity": "决策简化",
+    "compromise_effect": "折中效应"
+  },
+  "evidenceStatus": {
+    "pending_review": "待审核",
+    "provisional": "初步",
+    "verified": "已验证"
+  },
+  "builder": {
+    "eyebrow": "做促销",
+    "title": "做促销。",
+    "description": "组合点子，创造自己的优惠。",
+    "loading": "正在准备构建器...",
+    "addCta": "添加促销",
+    "limitReached": "每个活动最多10个促销块。",
+    "empty": {
+      "title": "还没有促销。",
+      "hint": "添加您的第一个促销开始。"
+    },
+    "campaign": {
+      "name": "促销名称",
+      "namePlaceholder": "例如：傍晚组合优惠",
+      "goal": "老板的目标是什么？",
+      "description": "促销备注",
+      "start": "开始日期",
+      "end": "结束日期",
+      "periodHint": "此期限仅描述优惠 — 不会自动生效。"
+    },
+    "combination": {
+      "title": "组合方式",
+      "modeIndependent": "独立促销",
+      "modeIndependentDesc": "每个促销独立运行。",
+      "modeCombined": "合并促销",
+      "modeCombinedDesc": "多个促销适用于同一笔消费（需审核）。",
+      "modeAlternative": "顾客选一个",
+      "modeAlternativeDesc": "顾客只能使用一个促销。"
+    },
+    "selector": {
+      "title": "添加促销",
+      "description": "为您的活动选择促销类型。",
+      "searchLabel": "搜索促销类型",
+      "searchPlaceholder": "搜索促销类型..."
+    },
+    "fields": {
+      "quantity": "数量",
+      "addProduct": "添加产品",
+      "removeProduct": "移除{{name}}",
+      "until": "至",
+      "selectOption": "请选择...",
+      "tiersHint": "通过分级套餐字段配置套餐。"
+    },
+    "products": {
+      "searchLabel": "搜索产品",
+      "searchPlaceholder": "搜索产品...",
+      "cost": "成本",
+      "price": "售价",
+      "selected": "已选",
+      "noMatch": "没有匹配的产品。",
+      "empty": "老板还没有添加产品。",
+      "addProduct": "添加产品",
+      "loadFailed": "无法加载产品。"
+    },
+    "status": {
+      "complete": "完整",
+      "incomplete": "未完整",
+      "needsReview": "需审核"
+    },
+    "blocks": {
+      "moveUp": "上移{{name}}",
+      "moveDown": "下移{{name}}",
+      "duplicate": "复制{{name}}",
+      "remove": "移除{{name}}",
+      "trackingNote": "此促销需要老板手工记录 — 应用尚未自动追踪兑换。"
+    },
+    "conflicts": {
+      "emptySelection": "此块的产品选择为空。",
+      "zeroQuantity": "此块赠品数量为零。",
+      "conflictingPrices": "同一产品有两个不同的固定价格。",
+      "duplicateDiscount": "同一产品存在重复折扣。",
+      "notStackableCombined": "此促销在合并模式下不可叠加。",
+      "requiresReview": "此组合需要审核。",
+      "dateOutsideCampaign": "某块日期超出活动期限。"
+    },
+    "summary": {
+      "title": "活动摘要",
+      "name": "名称",
+      "goal": "目标",
+      "blocks": "促销",
+      "products": "产品",
+      "incomplete": "未完整",
+      "compatibility": "兼容性",
+      "requiresReview": "需审核",
+      "ok": "正常",
+      "readyNote": "促销设置已可提交进行利润核算。"
+    },
+    "cta": {
+      "checkProfit": "检查利润",
+      "incomplete": "有字段未填写完整，请先完成后再继续。",
+      "pending": "利润核算将在第09步实现。",
+      "pendingNote": "尚未进行利润核算。"
+    },
+    "validation": {
+      "REQUIRED": "此字段必填。",
+      "TOO_LONG": "过长。",
+      "NO_BLOCKS": "请至少添加一个促销。",
+      "TOO_MANY_BLOCKS": "限制10个促销块。",
+      "DATE_ORDER": "结束日期不能早于开始日期。"
+    },
+    "localDraft": {
+      "saved": "草稿已保存在此设备",
+      "unsaved": "更改尚未保存",
+      "error": "草稿无法保存",
+      "invalid": "本地草稿已损坏",
+      "invalidHint": "原始数据已保留。开始新草稿前请先保存存储副本。",
+      "saveError": "草稿无法保存。",
+      "replaceConfirmation": "替换当前草稿？未导出的更改将丢失。",
+      "newDraft": "新草稿",
+      "incomingTitle": "已选择促销",
+      "incomingDescription": "将此促销添加到当前草稿，或开始新草稿。",
+      "addToDraft": "添加到草稿",
+      "startNew": "开始新草稿"
+    },
+    "packageTiers": {
+      "label": "套餐名称",
+      "price": "套餐价格（RM）",
+      "remove": "删除套餐",
+      "add": "添加套餐"
+    }
+  },
+  "profit": {
+    "disclaimer": "利润估算基于输入的成本。其他开销可能未包含。",
+    "calculating": "正在计算...",
+    "error": "无法计算利润。",
+    "outdated": "输入已更改 — 请重新计算以获取最新结果。",
+    "status": {
+      "calculated": "计算完成",
+      "conditional": "有条件估算",
+      "requires_input": "需要更多信息",
+      "incompatible": "组合不兼容",
+      "unsupported": "不支持",
+      "invalid": "配置无效"
+    },
+    "result": {
+      "title": "财务结果",
+      "contribution": "利润 / 交易",
+      "margin": "利润率",
+      "normalValue": "正常价值",
+      "discount": "折扣",
+      "revenue": "顾客支付",
+      "savings": "顾客节省",
+      "breakEven": "保本价",
+      "minTarget": "最低目标价"
+    },
+    "breakdown": {
+      "paidProducts": "付费产品",
+      "freeProducts": "免费产品",
+      "additional": "额外成本",
+      "total": "总变动成本"
+    },
+    "volume": {
+      "cannotRecover": "促销利润为零或负 — 额外交易无法追回原利润。",
+      "requiredMessage": "老板需要至少卖出 {{required}} 套才能等同于正常价 {{baseline}} 套的利润。",
+      "additional": "套额外",
+      "notPrediction": "这是数学要求，不是销售预测。"
+    },
+    "warnings": {
+      "priceAboveNormal": "促销价超过正常价值。",
+      "belowCost": "低于成本销售。",
+      "zeroContribution": "利润为零。",
+      "belowTargetMargin": "利润率低于目标。",
+      "unknownStock": "库存未知。",
+      "insufficientStock": "库存不足以满足此情景。",
+      "unknownPromotion": "未知促销。",
+      "duplicateDiscountOnFixedPrice": "固定价格上重复折扣。",
+      "worstCaseLoss": "最坏成本超过套餐价格。",
+      "futureTrackingNote": "此促销需手工记录 — 应用尚未追踪兑换。",
+      "sampleExpenditureNote": "试吃是推广支出，不是销售。",
+      "tierSelectionRequired": "选择套餐以获得精确计算。",
+      "additionalCostNote": "额外成本已计入。"
+    },
+    "trace": {
+      "title": "计算明细",
+      "toggle": "查看计算明细",
+      "stages": {
+        "scenario": "交易情景已设定",
+        "price_override": "促销价已应用",
+        "quantity_pricing": "数量定价已应用",
+        "addon": "加购已处理",
+        "line_discount": "单项折扣已应用",
+        "order_discount": "订单折扣已应用",
+        "reward": "奖励已处理",
+        "fees": "费用与额外成本已应用",
+        "contribution": "利润已计算"
+      }
+    },
+    "check": {
+      "title": "检查利润",
+      "description": "基于您真实产品和价格的精确计算。",
+      "backToBuilder": "返回做促销",
+      "noDraftTitle": "没有促销配置",
+      "noDraftDesc": "请先在做促销中构建促销才能在此检查利润。",
+      "blockLabel": "块 {{index}}",
+      "productsInvolved": "涉及产品",
+      "baselineLabel": "正常价能卖多少套？",
+      "calculate": "立即计算",
+      "compareAction": "对比促销"
+    },
+    "simulator": {
+      "eyebrow": "利润模拟器",
+      "title": "利润模拟器",
+      "description": "在定价前先算利润。",
+      "products": "选择产品",
+      "normalTotal": "正常价值",
+      "proposedPrice": "建议促销价 (RM)",
+      "priceHint": "一次交易套装的售价。",
+      "targetMargin": "目标利润率 (%)",
+      "calculate": "计算利润",
+      "idleHint": "选择产品并输入价格开始计算。"
+    },
+    "compare": {
+      "eyebrow": "对比促销",
+      "title": "对比促销。",
+      "description": "哪个对老板更划算？",
+      "scenarioLabel": "情景 {{index}}",
+      "bundlePrice": "套餐价格 (RM)",
+      "addScenario": "添加情景",
+      "run": "立即对比",
+      "duplicate": "复制情景",
+      "remove": "移除情景",
+      "copy": "(副本)",
+      "noDraftTitle": "没有促销配置",
+      "differingContents": "各情景产品内容不同 — 请谨慎对比。",
+      "chartTitle": "成本 vs 利润",
+      "cost": "成本",
+      "contribution": "利润",
+      "bestContribution": "最高利润",
+      "bestMargin": "最高利润率",
+      "lowestPayment": "最低支付",
+      "mostSavings": "最大节省",
+      "meetsTarget": "达到目标",
+      "additionalTx": "额外交易",
+      "idleHint": "为每个情景设定价格并按对比。"
+    },
+    "localSimulation": {
+      "title": "活动模拟",
+      "hint": "根据您输入的交易数量计算，不是需求预测。",
+      "transactions": "交易数量",
+      "fixedCost": "活动固定成本（RM）",
+      "calculate": "计算模拟",
+      "error": "模拟输入无效或无法计算。",
+      "revenue": "总收入",
+      "cost": "总变动成本",
+      "contribution": "总贡献",
+      "afterCost": "扣除活动成本后",
+      "chooseOffer": "选择要计算的优惠",
+      "selectOffer": "请选择优惠",
+      "packaging": "包装费（RM）",
+      "delivery": "配送费（RM）",
+      "otherCost": "其他成本（RM）",
+      "productChanged": "产品信息已更改。请重新计算以获取最新结果。",
+      "chooseTier": "选择套餐等级",
+      "selectTier": "请选择等级",
+      "acceptAddOn": "顾客接受加购 {{id}}",
+      "confirmEligibility": "已确认 {{id}} 的顾客资格"
+    },
+    "localErrors": {
+      "PRODUCT_NOT_FOUND": "找不到引用的产品。请检查草稿。",
+      "PRODUCT_ARCHIVED": "产品已归档。请选择有效产品。",
+      "PRODUCT_DATA_INVALID": "产品数据已损坏。请先恢复数据。",
+      "PRODUCT_STORAGE_UNAVAILABLE": "产品存储不可用。",
+      "SELECT_ALTERNATIVE_OFFER": "请选择一个备选优惠。",
+      "SELECT_INDEPENDENT_OFFER": "请选择一个独立优惠。",
+      "PROMOTION_NOT_FOUND": "找不到促销类型。",
+      "SCENARIO_NOT_CALCULATED": "此情景尚无法计算。"
+    }
+  },
+  "localWorkspace": {
+    "title": "我的商业工作区",
+    "profile": "商家资料",
+    "salesGoal": "主要销售目标",
+    "optional": "可选",
+    "productsPending": "本地商品迁移完成后才会显示商品信息。",
+    "migrationTitle": "此工作区功能正在迁移",
+    "migrationDescription": "此功能仍依赖旧服务器，将在后续迁移步骤恢复。",
+    "selectedTemplate": "已选促销：{{template}}",
+    "browsePromotions": "浏览促销创意",
+    "privacyNotice": "此本地工作区的商家数据保存在当前浏览器中，不会自动跨设备同步。清除网站数据可能删除记录。无需 Google 登录；此工作区不是经过身份验证的云账户。未来的 AI 建议可能会将必要输入发送至所配置的 AI 服务。",
+    "storageError": "无法读取或保存浏览器存储。现有记录未被覆盖。"
+  },
+  "localSettings": {
+    "description": "管理本地商家资料和浏览器数据。",
+    "languageHint": "语言设置保存在此浏览器中。",
+    "storageTitle": "本地存储",
+    "storageNotice": "商家数据保存在此浏览器中，不会跨设备同步。清除网站数据可能删除记录。",
+    "productCount": "已保存商品",
+    "workspaceId": "工作区 ID",
+    "persistence": "存储状态",
+    "backupTitle": "备份与恢复",
+    "backupNotice": "清除浏览器数据前请导出 JSON 备份。导入会在确认后替换此工作区和商品。",
+    "export": "导出备份",
+    "import": "导入备份",
+    "exportFailed": "无法导出本地数据。",
+    "invalidBackup": "备份文件无效或过大。",
+    "imported": "备份已恢复。",
+    "importFailed": "无法恢复备份。已尽可能保留原有记录。",
+    "confirmImport": "替换本地商家数据？",
+    "importWarning": "这将替换当前商家资料和商品。如果存储空间允许，会在浏览器中保留恢复副本。",
+    "exportDate": "导出日期",
+    "schemaVersion": "备份版本",
+    "aboutTitle": "关于",
+    "status": {
+      "saved": "已保存在本地",
+      "missing": "尚未保存",
+      "invalid": "存储数据无效",
+      "unavailable": "浏览器存储不可用",
+      "write-failed": "更改未保存"
+    },
+    "missingDraftProducts": "草稿中有 {{count}} 个缺失的产品引用。导入后请修正选择。"
+  },
+  "knowledgeReferences": {
+    "title": "促销灵感。",
+    "description": "参考促销示例，并按您的业务情况调整。",
+    "search": "搜索促销示例",
+    "businessFilter": "业务类别",
+    "promotionFilter": "促销类型",
+    "allBusinesses": "所有业务",
+    "allPromotions": "所有促销",
+    "verifiedTitle": "已核实的商业案例",
+    "noVerified": "目前没有已核实的商业案例。",
+    "noVerifiedHint": "公开资料仍待审查。下方示例仅供参考。",
+    "exampleTitle": "本地示例",
+    "exampleNotice": "原创示例仅供参考。使用前请核算实际成本并确认条款。",
+    "noExamples": "没有符合条件的示例。",
+    "illustrative": "示例",
+    "usePromotion": "使用此促销",
+    "originalSource": "原始来源",
+    "loadError": "无法加载参考资料。"
+  },
+  "recommendations": {
+    "title": "寻找促销方案。",
+    "description": "根据您的产品和业务目标寻找合适的促销方式。",
+    "contextTitle": "业务与目标",
+    "businessType": "业务类别",
+    "salesGoal": "销售目标",
+    "products": "选择产品",
+    "targetMargin": "最低目标利润率（%）— 可选",
+    "budget": "促销预算（RM）— 可选",
+    "advanced": "高级设置",
+    "allowFree": "允许赠送产品",
+    "allowStack": "允许组合促销",
+    "confirmPair": "我确认前两件产品适合组合销售",
+    "find": "寻找促销方案",
+    "unknown": "未知",
+    "noProducts": "目前没有在售产品。",
+    "addProduct": "添加产品",
+    "productError": "无法读取产品资料。",
+    "loadError": "请检查输入和本地资料后重试。",
+    "transferError": "无法转移促销方案，请检查当前产品与草稿。",
+    "startHint": "选择实际产品以查看规则建议。",
+    "ruleBasedNotice": "评分表示规则适用程度，不代表销售成功概率。心理学研究尚未核实。",
+    "bounded": "搜索范围有限，结果并非全局最优。",
+    "emptyTitle": "目前没有合适的建议。",
+    "emptyHint": "请检查产品、成本、库存及财务条件。系统不会自动降低安全要求。",
+    "recommended": "推荐",
+    "alternative": "其他选择",
+    "revenue": "促销价格",
+    "contribution": "贡献额",
+    "margin": "利润率",
+    "score": "适用评分 {{score}} / 100 · 数据覆盖 {{coverage}}%",
+    "why": "为什么适合？",
+    "unavailable": "暂无资料",
+    "evidenceNotice": "目前没有已核实的心理学来源或商业案例。",
+    "use": "使用此促销",
+    "excludedTitle": "需要更多资料或已排除的促销",
+    "draftChoiceTitle": "已有草稿",
+    "draftChoiceHint": "您可以添加至现有草稿或建立新草稿；不会擅自覆盖。",
+    "addToDraft": "加入草稿",
+    "replaceDraft": "新草稿",
+    "dimensions": {
+      "financial": "财务",
+      "objective": "销售目标",
+      "product": "产品",
+      "psychology": "心理学证据",
+      "business": "业务背景",
+      "operational": "运营",
+      "reference": "商业案例"
+    },
+    "reasons": {
+      "complementarity_unconfirmed": "产品搭配关系尚未确认。",
+      "below_cost": "售价低于成本。",
+      "minimum_contribution": "贡献额低于最低要求。",
+      "below_target_margin": "利润率低于目标。",
+      "promotion_budget": "超出促销预算。",
+      "maximum_discount": "超出折扣上限。",
+      "free_products_disabled": "不允许赠送产品。",
+      "stacking_disabled": "不允许组合促销。",
+      "insufficient_stock": "库存不足。",
+      "unknown_stock": "库存未知。",
+      "deferred_rewards_disabled": "不允许延期奖励。",
+      "configuration_input_required": "需要进一步配置。",
+      "requires_input": "需要更多资料。",
+      "conditional": "需要进一步审查。",
+      "unsupported_financial_configuration": "财务模型暂不支持。",
+      "promotion_budget_required": "亏损促销必须设定预算。",
+      "sales_volume_assumption_required": "利润目标需要销量假设，才能评估折扣。",
+      "stock_information_required": "清理库存需要实际库存资料。",
+      "promotion_quantity_limit_required": "必须设定交易上限才能控制预算。",
+      "additional_cost": "已计入额外成本。",
+      "discount_exceeds_subtotal": "折扣超过购物金额。",
+      "duplicate_discount": "重叠折扣需要核查。",
+      "future_tracking_required": "需要记录顾客资格。",
+      "price_above_normal": "促销价高于原价。",
+      "sample_expenditure": "免费试用品属于促销支出。",
+      "tier_selection_required": "必须选择套餐等级。",
+      "unknown_promotion": "促销类型未知。",
+      "worst_case_loss": "最高成本情境可能亏损。",
+      "zero_contribution": "单笔交易贡献额为零。"
+    },
+    "chooseGoal": "请选择销售目标",
+    "savings": "顾客节省",
+    "quantityLimit": "促销交易上限 — 设定预算时必填",
+    "ruleTrace": "{{count}} 条待核实候选规则相符。"
+  },
+  "ai": {
+    "title": "AI 促销建议",
+    "disclosure": "生成 AI 建议时，所选商品名称、成本、价格、商家类型、目标和限制会发送给 AI 服务商。点击下方按钮前不会发送数据。",
+    "reviewNotice": "使用前请检查所有促销文案。财务结果由应用计算，而非 AI。",
+    "generate": "生成 AI 促销方案", "cancel": "取消", "requesting": "正在请求 AI 建议…", "copy": "复制文案", "copyLabel": "促销文案", "caption": "社交媒体文案", "cta": "行动号召", "details": "条件与步骤", "conditions": "条件", "steps": "步骤", "assumptions": "假设", "psychology": "消费者概念", "references": "商业参考", "warnings": "提醒",
+    "usage": "服务商令牌：输入 {{input}}，输出 {{output}}",
+    "fallback": "AI 暂时不可用。仍可使用规则推荐。",
+    "errors": { "AI_DISABLED": "AI 尚未启用。仍可使用规则推荐。", "AI_GUARD_NOT_READY": "AI 尚未开放公开使用。", "AI_NOT_CONFIGURED": "AI 尚未配置。", "AI_RATE_LIMITED": "已达到 AI 使用限制，请稍后再试。", "AI_TIMEOUT": "AI 请求超时。", "AI_INVALID_RESPONSE": "AI 回复无效。仍可使用本地推荐。", "AI_CANCELLED": "请求已取消。已发送的请求仍可能产生费用。" }
+  },
+  "promptPreview": {
+    "title": "提示词预览",
+    "description": "本地技术预览。资料不会发送给 AI。",
+    "generate": "生成完整提示词",
+    "copy": "复制完整提示词",
+    "download": "下载提示词 JSON",
+    "expand": "查看完整提示词",
+    "fullPrompt": "生成的完整提示词",
+    "copied": "提示词已复制。",
+    "copyFailed": "无法复制提示词。",
+    "staleOrInvalid": "产品或建议已更改，请重新生成建议。",
+    "estimateNotice": "仅为 token 估算；ILMU 模型上限尚未核实。",
+    "OPTIONAL_CONTEXT_REDUCED": "为符合大小限制，已缩减可选内容。",
+    "summary": "版本 {{version}} · {{products}} 件产品 · {{rules}} 条规则 · {{psychology}} 个概念 · {{references}} 个案例 · {{candidates}} 个候选 · 约 {{tokens}} token"
+  }
+}

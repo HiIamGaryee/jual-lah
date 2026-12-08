@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026.12-step10",
+  "records": [
+    {
+      "id": "EX-001",
+      "businessType": "food",
+      "exampleProducts": [
+        {
+          "ms": "Nasi Lemak",
+          "en": "Nasi Lemak",
+          "zh": "Nasi Lemak"
+        },
+        {
+          "ms": "Teh Ais",
+          "en": "Teh Ais",
+          "zh": "Teh Ais"
+        }
+      ],
+      "salesGoal": "increase_average_order_value",
+      "promotionId": "P01",
+      "relatedPsychologyIds": [],
+      "illustrativeConfiguration": {
+        "ms": "Gabungkan makanan yang sesuai selepas menyemak jumlah kos sebenar.",
+        "en": "Bundle complementary foods only after checking actual combined costs.",
+        "zh": "核算实际总成本后，才组合适合一起销售的食品。"
+      },
+      "operationalRequirements": [
+        "Confirm products and promotion conditions before use."
+      ],
+      "potentialRisks": [
+        "Example prices and outcomes are not provided."
+      ],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "exampleStatus": "illustrative"
+    },
+    {
+      "id": "EX-002",
+      "businessType": "food",
+      "exampleProducts": [
+        {
+          "ms": "Burger",
+          "en": "Burger",
+          "zh": "Burger"
+        },
+        {
+          "ms": "Air Mineral",
+          "en": "Air Mineral",
+          "zh": "Air Mineral"
+        }
+      ],
+      "salesGoal": "increase_average_order_value",
+      "promotionId": "P05",
+      "relatedPsychologyIds": [],
+      "illustrativeConfiguration": {
+        "ms": "Tawarkan minuman sebagai tambahan pilihan dan ambil kira kosnya.",
+        "en": "Offer a drink as an optional add-on with its cost included.",
+        "zh": "提供可选饮品加购，并计入其成本。"
+      },
+      "operationalRequirements": [
+        "Confirm products and promotion conditions before use."
+      ],
+      "potentialRisks": [
+        "Example prices and outcomes are not provided."
+      ],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "exampleStatus": "illustrative"
+    },
+    {
+      "id": "EX-003",
+      "businessType": "beverage",
+      "exampleProducts": [
+        {
+          "ms": "Teh Ais",
+          "en": "Teh Ais",
+          "zh": "Teh Ais"
+        },
+        {
+          "ms": "Kopi Ais",
+          "en": "Kopi Ais",
+          "zh": "Kopi Ais"
+        }
+      ],
+      "salesGoal": "increase_sales_volume",
+      "promotionId": "P06",
+      "relatedPsychologyIds": [],
+      "illustrativeConfiguration": {
+        "ms": "Paparkan harga kuantiti minuman yang sebenar.",
+        "en": "Show a genuine quantity price for drinks.",
+        "zh": "展示真实的饮品多件价格。"
+      },
+      "operationalRequirements": [
+        "Confirm products and promotion conditions before use."
+      ],
+      "potentialRisks": [
+        "Example prices and outcomes are not provided."
+      ],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "exampleStatus": "illustrative"
+    },
+    {
+      "id": "EX-004",
+      "businessType": "bakery",
+      "exampleProducts": [
+        {
+          "ms": "Kek Coklat",
+          "en": "Kek Coklat",
+          "zh": "Kek Coklat"
+        },
+        {
+          "ms": "Karipap",
+          "en": "Karipap",
+          "zh": "Karipap"
+        }
+      ],
+      "salesGoal": "attract_new_customers",
+      "promotionId": "P20",
+      "relatedPsychologyIds": [],
+      "illustrativeConfiguration": {
+        "ms": "Tawarkan saiz percubaan kecil yang dilabel dengan jelas.",
+        "en": "Offer a clearly labeled small trial portion.",
+        "zh": "提供标示清楚的小份试用装。"
+      },
+      "operationalRequirements": [
+        "Confirm products and promotion conditions before use."
+      ],
+      "potentialRisks": [
+        "Example prices and outcomes are not provided."
+      ],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "exampleStatus": "illustrative"
+    },
+    {
+      "id": "EX-005",
+      "businessType": "clothing",
+      "exampleProducts": [
+        {
+          "ms": "Baju",
+          "en": "Baju",
+          "zh": "Baju"
+        },
+        {
+          "ms": "Seluar",
+          "en": "Seluar",
+          "zh": "Seluar"
+        }
+      ],
+      "salesGoal": "increase_average_order_value",
+      "promotionId": "P04",
+      "relatedPsychologyIds": [],
+      "illustrativeConfiguration": {
+        "ms": "Benarkan pelanggan memilih daripada set pakaian yang layak.",
+        "en": "Let customers choose from an eligible clothing set.",
+        "zh": "让顾客从符合条件的服装组合中选择。"
+      },
+      "operationalRequirements": [
+        "Confirm products and promotion conditions before use."
+      ],
+      "potentialRisks": [
+        "Example prices and outcomes are not provided."
+      ],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "exampleStatus": "illustrative"
+    },
+    {
+      "id": "EX-006",
+      "businessType": "accessories",
+      "exampleProducts": [
+        {
+          "ms": "Beg",
+          "en": "Beg",
+          "zh": "Beg"
+        },
+        {
+          "ms": "Pin Hiasan",
+          "en": "Pin Hiasan",
+          "zh": "Pin Hiasan"
+        }
+      ],
+      "salesGoal": "increase_average_order_value",
+      "promotionId": "P23",
+      "relatedPsychologyIds": [],
+      "illustrativeConfiguration": {
+        "ms": "Tawarkan aksesori padanan pada harga tambahan yang dinyatakan.",
+        "en": "Offer a matching accessory at a disclosed add-on price.",
+        "zh": "以明确标示的加购价提供搭配配饰。"
+      },
+      "operationalRequirements": [
+        "Confirm products and promotion conditions before use."
+      ],
+      "potentialRisks": [
+        "Example prices and outcomes are not provided."
+      ],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "exampleStatus": "illustrative"
+    },
+    {
+      "id": "EX-007",
+      "businessType": "grocery",
+      "exampleProducts": [
+        {
+          "ms": "Beras",
+          "en": "Beras",
+          "zh": "Beras"
+        },
+        {
+          "ms": "Minyak Masak",
+          "en": "Minyak Masak",
+          "zh": "Minyak Masak"
+        }
+      ],
+      "salesGoal": "increase_sales_volume",
+      "promotionId": "P26",
+      "relatedPsychologyIds": [],
+      "illustrativeConfiguration": {
+        "ms": "Berikan diskaun ambang hanya apabila jumlah belian memenuhi syarat.",
+        "en": "Apply a threshold discount only when the basket qualifies.",
+        "zh": "仅在购物金额达到门槛时提供折扣。"
+      },
+      "operationalRequirements": [
+        "Confirm products and promotion conditions before use."
+      ],
+      "potentialRisks": [
+        "Example prices and outcomes are not provided."
+      ],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "exampleStatus": "illustrative"
+    },
+    {
+      "id": "EX-008",
+      "businessType": "beauty",
+      "exampleProducts": [
+        {
+          "ms": "Sabun Muka",
+          "en": "Sabun Muka",
+          "zh": "Sabun Muka"
+        },
+        {
+          "ms": "Pelembap",
+          "en": "Pelembap",
+          "zh": "Pelembap"
+        }
+      ],
+      "salesGoal": "attract_new_customers",
+      "promotionId": "P07",
+      "relatedPsychologyIds": [],
+      "illustrativeConfiguration": {
+        "ms": "Nyatakan syarat pembelian dan butiran hadiah dengan jelas.",
+        "en": "Disclose the qualifying purchase and gift details.",
+        "zh": "清楚说明符合条件的购买及赠品详情。"
+      },
+      "operationalRequirements": [
+        "Confirm products and promotion conditions before use."
+      ],
+      "potentialRisks": [
+        "Example prices and outcomes are not provided."
+      ],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "exampleStatus": "illustrative"
+    },
+    {
+      "id": "EX-009",
+      "businessType": "handmade",
+      "exampleProducts": [
+        {
+          "ms": "Lilin",
+          "en": "Lilin",
+          "zh": "Lilin"
+        },
+        {
+          "ms": "Kad Hadiah",
+          "en": "Kad Hadiah",
+          "zh": "Kad Hadiah"
+        }
+      ],
+      "salesGoal": "increase_average_order_value",
+      "promotionId": "P12",
+      "relatedPsychologyIds": [],
+      "illustrativeConfiguration": {
+        "ms": "Sediakan pakej hadiah keluarga dengan harga biasa yang sebenar.",
+        "en": "Prepare a family gift package with genuine regular prices.",
+        "zh": "以真实的常规价格组合家庭礼盒。"
+      },
+      "operationalRequirements": [
+        "Confirm products and promotion conditions before use."
+      ],
+      "potentialRisks": [
+        "Example prices and outcomes are not provided."
+      ],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "exampleStatus": "illustrative"
+    },
+    {
+      "id": "EX-010",
+      "businessType": "services",
+      "exampleProducts": [
+        {
+          "ms": "Cuci Kasut",
+          "en": "Cuci Kasut",
+          "zh": "Cuci Kasut"
+        },
+        {
+          "ms": "Rawatan Kasut",
+          "en": "Rawatan Kasut",
+          "zh": "Rawatan Kasut"
+        }
+      ],
+      "salesGoal": "encourage_repeat_purchase",
+      "promotionId": "P17",
+      "relatedPsychologyIds": [],
+      "illustrativeConfiguration": {
+        "ms": "Terangkan syarat baucar dan kos penebusan pada masa depan.",
+        "en": "Explain voucher conditions and future redemption exposure.",
+        "zh": "说明优惠券条件及未来兑换成本。"
+      },
+      "operationalRequirements": [
+        "Confirm products and promotion conditions before use."
+      ],
+      "potentialRisks": [
+        "Example prices and outcomes are not provided."
+      ],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "exampleStatus": "illustrative"
+    },
+    {
+      "id": "EX-011",
+      "businessType": "food",
+      "exampleProducts": [
+        {
+          "ms": "Kuih",
+          "en": "Kuih",
+          "zh": "Kuih"
+        },
+        {
+          "ms": "Teh Panas",
+          "en": "Teh Panas",
+          "zh": "Teh Panas"
+        }
+      ],
+      "salesGoal": "clear_inventory",
+      "promotionId": "P10",
+      "relatedPsychologyIds": [],
+      "illustrativeConfiguration": {
+        "ms": "Gunakan tempoh tutup kedai yang sebenar untuk barangan mudah rosak.",
+        "en": "Use a genuine closing period for perishable items.",
+        "zh": "对易腐商品使用真实的收档时段。"
+      },
+      "operationalRequirements": [
+        "Confirm products and promotion conditions before use."
+      ],
+      "potentialRisks": [
+        "Example prices and outcomes are not provided."
+      ],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "exampleStatus": "illustrative"
+    },
+    {
+      "id": "EX-012",
+      "businessType": "beverage",
+      "exampleProducts": [
+        {
+          "ms": "Kopi",
+          "en": "Kopi",
+          "zh": "Kopi"
+        },
+        {
+          "ms": "Biskut",
+          "en": "Biskut",
+          "zh": "Biskut"
+        }
+      ],
+      "salesGoal": "encourage_repeat_purchase",
+      "promotionId": "P15",
+      "relatedPsychologyIds": [],
+      "illustrativeConfiguration": {
+        "ms": "Tawarkan ganjaran kesetiaan hanya jika rekod pelanggan boleh dijejak.",
+        "en": "Offer a loyalty reward only when tracking is available.",
+        "zh": "仅在能够记录顾客资格时提供忠诚奖励。"
+      },
+      "operationalRequirements": [
+        "Confirm products and promotion conditions before use."
+      ],
+      "potentialRisks": [
+        "Example prices and outcomes are not provided."
+      ],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "exampleStatus": "illustrative"
+    }
+  ]
+}

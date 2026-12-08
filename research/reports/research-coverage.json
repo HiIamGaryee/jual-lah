@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-08T03:21:34.350Z",
+  "counts": {
+    "bookProfileCount": 10,
+    "reviewedBookCount": 0,
+    "sourceCount": 0,
+    "verifiedSourceCount": 0,
+    "psychologyEntryCount": 40,
+    "reviewedPsychologyCount": 0,
+    "promotionCount": 30,
+    "illustrativePromotionExampleCount": 60,
+    "verifiedBusinessReferenceCount": 0,
+    "illustrativeLocalExampleCount": 12,
+    "candidateRuleCount": 8,
+    "reviewedRuleCount": 0,
+    "pendingResearchCount": 89
+  },
+  "accessibleSources": [],
+  "inaccessibleSources": [],
+  "booksWithReviewedMaterial": [],
+  "metadataOnlyBooks": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "B09",
+    "B10"
+  ],
+  "limitations": [
+    "No public research source could be retrieved in this environment because DNS resolution failed.",
+    "Book profiles contain user-supplied title and author only; no book content was reviewed.",
+    "Psychology links, local examples, and candidate rules are provisional or illustrative.",
+    "No business promotion case is verified; no campaign outcome is claimed."
+  ]
+}

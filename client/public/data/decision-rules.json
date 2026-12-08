@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026.12-step10",
+  "records": [
+    {
+      "ruleId": "RULE-001",
+      "ruleName": "Complementary products",
+      "ruleCategory": "product_context",
+      "conditionGroup": {
+        "all": [
+          {
+            "field": "primarySalesGoal",
+            "operator": "equals",
+            "value": "increase_average_order_value"
+          },
+          {
+            "field": "complementaryProductsConfirmed",
+            "operator": "equals",
+            "value": true
+          }
+        ]
+      },
+      "requiredInputs": [
+        "primarySalesGoal",
+        "complementaryProductsConfirmed"
+      ],
+      "candidatePromotionIds": [
+        "P01",
+        "P23"
+      ],
+      "relatedPsychologyIds": [],
+      "relatedSourceIds": [],
+      "businessRationale": {
+        "ms": "Hipotesis padanan perniagaan untuk semakan lanjut; bukan cadangan yang telah disahkan.",
+        "en": "Business-fit hypothesis for later review, not a validated recommendation.",
+        "zh": "供后续审查的业务适配假设，并非已验证建议。"
+      },
+      "exclusionConditions": [],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "operationalRequirements": [
+        "Confirm merchant inputs before applying."
+      ],
+      "reviewStatus": "pending_review",
+      "priorityCategory": "relevance"
+    },
+    {
+      "ruleId": "RULE-002",
+      "ruleName": "Known stock for quantity deals",
+      "ruleCategory": "operational_context",
+      "conditionGroup": {
+        "all": [
+          {
+            "field": "primarySalesGoal",
+            "operator": "equals",
+            "value": "increase_sales_volume"
+          },
+          {
+            "field": "knownStock",
+            "operator": "equals",
+            "value": true
+          }
+        ]
+      },
+      "requiredInputs": [
+        "primarySalesGoal",
+        "knownStock"
+      ],
+      "candidatePromotionIds": [
+        "P06",
+        "P25"
+      ],
+      "relatedPsychologyIds": [],
+      "relatedSourceIds": [],
+      "businessRationale": {
+        "ms": "Hipotesis padanan perniagaan untuk semakan lanjut; bukan cadangan yang telah disahkan.",
+        "en": "Business-fit hypothesis for later review, not a validated recommendation.",
+        "zh": "供后续审查的业务适配假设，并非已验证建议。"
+      },
+      "exclusionConditions": [],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "operationalRequirements": [
+        "Confirm merchant inputs before applying."
+      ],
+      "reviewStatus": "pending_review",
+      "priorityCategory": "relevance"
+    },
+    {
+      "ruleId": "RULE-003",
+      "ruleName": "Real time limit for flash offers",
+      "ruleCategory": "operational_context",
+      "conditionGroup": {
+        "all": [
+          {
+            "field": "primarySalesGoal",
+            "operator": "equals",
+            "value": "clear_inventory"
+          },
+          {
+            "field": "genuineTimeLimitConfirmed",
+            "operator": "equals",
+            "value": true
+          }
+        ]
+      },
+      "requiredInputs": [
+        "primarySalesGoal",
+        "genuineTimeLimitConfirmed"
+      ],
+      "candidatePromotionIds": [
+        "P08",
+        "P09"
+      ],
+      "relatedPsychologyIds": [],
+      "relatedSourceIds": [],
+      "businessRationale": {
+        "ms": "Hipotesis padanan perniagaan untuk semakan lanjut; bukan cadangan yang telah disahkan.",
+        "en": "Business-fit hypothesis for later review, not a validated recommendation.",
+        "zh": "供后续审查的业务适配假设，并非已验证建议。"
+      },
+      "exclusionConditions": [],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "operationalRequirements": [
+        "Confirm merchant inputs before applying."
+      ],
+      "reviewStatus": "pending_review",
+      "priorityCategory": "relevance"
+    },
+    {
+      "ruleId": "RULE-004",
+      "ruleName": "Genuine price comparison",
+      "ruleCategory": "promotion_context",
+      "conditionGroup": {
+        "all": [
+          {
+            "field": "primarySalesGoal",
+            "operator": "equals",
+            "value": "increase_average_order_value"
+          },
+          {
+            "field": "genuineReferencePriceConfirmed",
+            "operator": "equals",
+            "value": true
+          }
+        ]
+      },
+      "requiredInputs": [
+        "primarySalesGoal",
+        "genuineReferencePriceConfirmed"
+      ],
+      "candidatePromotionIds": [
+        "P01",
+        "P28"
+      ],
+      "relatedPsychologyIds": [],
+      "relatedSourceIds": [],
+      "businessRationale": {
+        "ms": "Hipotesis padanan perniagaan untuk semakan lanjut; bukan cadangan yang telah disahkan.",
+        "en": "Business-fit hypothesis for later review, not a validated recommendation.",
+        "zh": "供后续审查的业务适配假设，并非已验证建议。"
+      },
+      "exclusionConditions": [],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "operationalRequirements": [
+        "Confirm merchant inputs before applying."
+      ],
+      "reviewStatus": "pending_review",
+      "priorityCategory": "relevance"
+    },
+    {
+      "ruleId": "RULE-005",
+      "ruleName": "More than one active product",
+      "ruleCategory": "product_context",
+      "conditionGroup": {
+        "all": [
+          {
+            "field": "primarySalesGoal",
+            "operator": "equals",
+            "value": "increase_average_order_value"
+          },
+          {
+            "field": "activeProductCount",
+            "operator": "greater_than_or_equal",
+            "value": 2
+          }
+        ]
+      },
+      "requiredInputs": [
+        "primarySalesGoal",
+        "activeProductCount"
+      ],
+      "candidatePromotionIds": [
+        "P04",
+        "P29"
+      ],
+      "relatedPsychologyIds": [],
+      "relatedSourceIds": [],
+      "businessRationale": {
+        "ms": "Hipotesis padanan perniagaan untuk semakan lanjut; bukan cadangan yang telah disahkan.",
+        "en": "Business-fit hypothesis for later review, not a validated recommendation.",
+        "zh": "供后续审查的业务适配假设，并非已验证建议。"
+      },
+      "exclusionConditions": [],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "operationalRequirements": [
+        "Confirm merchant inputs before applying."
+      ],
+      "reviewStatus": "pending_review",
+      "priorityCategory": "relevance"
+    },
+    {
+      "ruleId": "RULE-006",
+      "ruleName": "Target margin review",
+      "ruleCategory": "financial_context",
+      "conditionGroup": {
+        "all": [
+          {
+            "field": "primarySalesGoal",
+            "operator": "equals",
+            "value": "increase_profit"
+          },
+          {
+            "field": "targetMarginBps",
+            "operator": "greater_than",
+            "value": 0
+          }
+        ]
+      },
+      "requiredInputs": [
+        "primarySalesGoal",
+        "targetMarginBps"
+      ],
+      "candidatePromotionIds": [
+        "P01",
+        "P07"
+      ],
+      "relatedPsychologyIds": [],
+      "relatedSourceIds": [],
+      "businessRationale": {
+        "ms": "Hipotesis padanan perniagaan untuk semakan lanjut; bukan cadangan yang telah disahkan.",
+        "en": "Business-fit hypothesis for later review, not a validated recommendation.",
+        "zh": "供后续审查的业务适配假设，并非已验证建议。"
+      },
+      "exclusionConditions": [],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "operationalRequirements": [
+        "Confirm merchant inputs before applying."
+      ],
+      "reviewStatus": "pending_review",
+      "priorityCategory": "relevance"
+    },
+    {
+      "ruleId": "RULE-007",
+      "ruleName": "Repeat-purchase objective",
+      "ruleCategory": "business_context",
+      "conditionGroup": {
+        "all": [
+          {
+            "field": "primarySalesGoal",
+            "operator": "equals",
+            "value": "encourage_repeat_purchase"
+          }
+        ]
+      },
+      "requiredInputs": [
+        "primarySalesGoal"
+      ],
+      "candidatePromotionIds": [
+        "P15",
+        "P17"
+      ],
+      "relatedPsychologyIds": [],
+      "relatedSourceIds": [],
+      "businessRationale": {
+        "ms": "Hipotesis padanan perniagaan untuk semakan lanjut; bukan cadangan yang telah disahkan.",
+        "en": "Business-fit hypothesis for later review, not a validated recommendation.",
+        "zh": "供后续审查的业务适配假设，并非已验证建议。"
+      },
+      "exclusionConditions": [],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "operationalRequirements": [
+        "Confirm merchant inputs before applying."
+      ],
+      "reviewStatus": "pending_review",
+      "priorityCategory": "relevance"
+    },
+    {
+      "ruleId": "RULE-008",
+      "ruleName": "New-customer objective",
+      "ruleCategory": "business_context",
+      "conditionGroup": {
+        "all": [
+          {
+            "field": "primarySalesGoal",
+            "operator": "equals",
+            "value": "attract_new_customers"
+          }
+        ]
+      },
+      "requiredInputs": [
+        "primarySalesGoal"
+      ],
+      "candidatePromotionIds": [
+        "P16",
+        "P20"
+      ],
+      "relatedPsychologyIds": [],
+      "relatedSourceIds": [],
+      "businessRationale": {
+        "ms": "Hipotesis padanan perniagaan untuk semakan lanjut; bukan cadangan yang telah disahkan.",
+        "en": "Business-fit hypothesis for later review, not a validated recommendation.",
+        "zh": "供后续审查的业务适配假设，并非已验证建议。"
+      },
+      "exclusionConditions": [],
+      "requiredFinancialChecks": [
+        "positive_contribution",
+        "target_margin"
+      ],
+      "operationalRequirements": [
+        "Confirm merchant inputs before applying."
+      ],
+      "reviewStatus": "pending_review",
+      "priorityCategory": "relevance"
+    }
+  ]
+}

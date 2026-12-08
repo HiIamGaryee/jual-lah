@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026.12-step10",
+  "generatedAt": "2026-12-08T03:21:34.350Z",
+  "bookProfileCount": 10,
+  "reviewedBookCount": 0,
+  "sourceCount": 0,
+  "verifiedSourceCount": 0,
+  "psychologyEntryCount": 40,
+  "reviewedPsychologyCount": 0,
+  "promotionCount": 30,
+  "illustrativePromotionExampleCount": 60,
+  "verifiedBusinessReferenceCount": 0,
+  "illustrativeLocalExampleCount": 12,
+  "candidateRuleCount": 8,
+  "reviewedRuleCount": 0,
+  "pendingResearchCount": 89,
+  "checksums": {
+    "data/books.json": "9cb16db088bbe113190c94d84f6b90903e785e235f351db7da422667f59c3ec7",
+    "data/sources.json": "70691ac5214aeb291db124d6ffe9def0737e676d5599501fdc2da1510ecc3e2b",
+    "data/psychology.json": "2ebb7a39708fdb5f49a2612c0ab96e25ff7a900c699490c6ee25f8c57e85d659",
+    "data/business-references.json": "70691ac5214aeb291db124d6ffe9def0737e676d5599501fdc2da1510ecc3e2b",
+    "data/promotion-psychology-mappings.json": "68dd10dc1802f6845b2700a22dc51c0dd46fb1c23cbe89c5677b2e16cc12fae6",
+    "data/psychology-aliases.json": "d632e23df1256a865ea796cd8662793870ae377c0d3ff5a4f8831c363dd747ee",
+    "data/local-examples.json": "37f1a5601f6eea3a129b3e05bec3f172af008931d7ba79e003f4c4eef2142e16",
+    "data/decision-rules.json": "b4e7bf776270efd71892d8be6b42b9c82e746541fccee0a17c18000f83e23642",
+    "data/prompt-templates.json": "c3105d9d3c9e056c5f148df4ffcb0c4bb08da08449fc91076d7d84de04334064",
+    "promotions.json": "f97e13f3ef81d2d8a082125869883484f62c6b219c095876e0abcf94e1cea82f"
+  },
+  "knownLimitations": [
+    "No public research source could be retrieved in this environment because DNS resolution failed.",
+    "Book profiles contain user-supplied title and author only; no book content was reviewed.",
+    "Psychology links, local examples, and candidate rules are provisional or illustrative.",
+    "No business promotion case is verified; no campaign outcome is claimed."
+  ]
+}

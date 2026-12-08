@@ -1,0 +1,1280 @@
+{
+  "app": {
+    "name": "Jual Lah",
+    "tagline": "Buat Promo. Kira Untung. Terus Jual."
+  },
+  "setup": {
+    "title": "Status Pembangunan",
+    "step": "Langkah {{step}} daripada {{totalSteps}}",
+    "stepTitle": "Asas Projek",
+    "frontend": "Frontend",
+    "frontendOnline": "Frontend berjalan",
+    "backend": "Backend",
+    "backendOnline": "Backend disambungkan",
+    "backendOffline": "Backend tidak dapat dihubungi",
+    "backendChecking": "Menyemak sambungan backend...",
+    "database": "Pangkalan Data",
+    "databaseConnected": "MongoDB disambungkan",
+    "databaseDisconnected": "MongoDB tidak disambungkan",
+    "databaseConnecting": "MongoDB sedang menyambung",
+    "databaseUnconfigured": "MongoDB belum dikonfigurasi",
+    "devPreview": "Pratonton Pembangunan — Reka bentuk akhir akan datang dalam langkah seterusnya."
+  },
+  "common": {
+    "language": "Bahasa",
+    "loading": "Sedang memuatkan...",
+    "error": "Ralat",
+    "retry": "Cuba semula",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "close": "Tutup",
+    "cancel": "Batal",
+    "confirm": "Sahkan",
+    "delete": "Padam",
+    "deleteConfirmation": "Adakah anda pasti? Tindakan ini tidak boleh diundur.",
+    "deleted": "Produk berjaya dipadam",
+    "saveFailed": "Sambungan gagal",
+    "tryAgain": "Sila cuba lagi",
+    "generating": "Sedang menjana cadangan",
+    "saved": "Produk berjaya disimpan",
+    "priceTooLow": "Harga promosi terlalu rendah",
+    "showcaseTitle": "Sistem Reka Bentuk",
+    "showcaseBadge": "Pembangunan Sahaja",
+    "devDataNotice": "Semua maklumat kewangan di halaman ini adalah data demonstrasi pembangunan — bukan hasil sebenar.",
+    "carouselLabel": "Contoh kad",
+    "dialogTitle": "Contoh Dialog",
+    "dialogBody": "Dialog berpusat pada skrin besar, helaian bawah pada mudah alih.",
+    "openDialog": "Buka Dialog",
+    "openSheet": "Buka Helaian Bawah",
+    "confirmDelete": "Padam Produk",
+    "deleteProduct": "Padam produk contoh?",
+    "languageChanged": "Bahasa ditukar",
+    "toastDemo": "Toast",
+    "fieldsTitle": "Medan Borang",
+    "sampleProductName": "Nasi Lemak Bungkus",
+    "samplePromoTitle": "Combo Jimat Sarapan",
+    "samplePromoDesc": "Belikan dua set sarapan bersama dan jimat lebih.",
+    "retryHint": "Sila cuba lagi."
+  },
+  "errors": {
+    "notFoundTitle": "Halaman tidak dijumpai",
+    "notFoundBody": "Halaman yang anda cari tidak wujud atau telah dipindahkan.",
+    "backHome": "Kembali ke Utama"
+  },
+  "member": {
+    "devPreviewBadge": "Pratonton Pembangunan",
+    "devPreviewNotice": "Layout ahli ini masih dalam pembangunan. Log masuk Google akan dilaksanakan dalam Langkah 04.",
+    "comingSoon": "Akan datang",
+    "nav": {
+      "home": "Utama",
+      "products": "Produk Saya",
+      "promotions": "Idea Promo",
+      "builder": "Pembina Promo",
+      "recommendations": "Cadangan AI",
+      "references": "Rujukan Perniagaan",
+      "profit": "Simulator Untung",
+      "compare": "Perbandingan Promo",
+      "poster": "Pembuat Poster",
+      "saved": "Promo Tersimpan",
+      "settings": "Tetapan",
+      "return": "Kembali ke Laman Utama"
+    },
+    "workspaceTitle": "Ruang kerja perniagaan",
+    "group": {
+      "workspace": "Ruang Kerja",
+      "account": "Perniagaan"
+    },
+    "home": {
+      "greeting": "Selamat datang, {{name}}!",
+      "heading": "Nak jual apa hari ini?",
+      "headingWithBusiness": "{{business}}",
+      "heroEyebrow": "JOM MULA",
+      "heroTitle": "Buat promo baru.",
+      "heroDesc": "Idea menarik, harga yang berbaloi.",
+      "heroCta": "Buat Promo"
+    },
+    "summary": {
+      "products": "Produk Saya",
+      "saved": "Promo Disimpan",
+      "modulePending": "Modul ini akan tersedia tidak lama lagi.",
+      "viewProducts": "Lihat Produk",
+      "viewSaved": "Lihat Promo"
+    },
+    "objectives": {
+      "title": "Apa target boss?",
+      "sellMore": "Jual Lebih",
+      "sellMoreDesc": "Tambah jualan",
+      "clearStock": "Habiskan Stok",
+      "clearStockDesc": "Kurangkan baki",
+      "attract": "Tarik Customer",
+      "attractDesc": "Pelanggan baru",
+      "moreProfit": "Untung Lebih",
+      "moreProfitDesc": "Jaga margin",
+      "pendingNote": "Idea promo berasaskan peraturan tersedia sekarang. Cadangan AI masih menunggu Langkah 12.",
+      "goal_increase_sales_volume": "Jual Lebih",
+      "goal_clear_inventory": "Habiskan Stok",
+      "goal_attract_new_customers": "Tarik Customer",
+      "goal_increase_profit": "Untung Lebih"
+    },
+    "ideasPreview": {
+      "title": "Idea Promo",
+      "viewAll": "Lihat Semua",
+      "libraryNote": "Konsep pengenalan. Pustaka penuh 30 promosi akan datang dalam Langkah 07.",
+      "libraryNoteFull": "Daripada pustaka 30 jenis promo penuh."
+    },
+    "productsPreview": {
+      "title": "Produk Saya",
+      "pendingTitle": "Modul produk belum sedia",
+      "pendingDesc": "Produk sebenar boss akan muncul di sini. Pengurusan produk dilaksanakan dalam Langkah 06.",
+      "addProduct": "Tambah Produk",
+      "emptyTitle": "Belum ada produk.",
+      "emptyDesc": "Jom tambah produk pertama boss untuk mula buat promo."
+    },
+    "savedPreview": {
+      "title": "Promo Saya",
+      "pendingDesc": "Promo yang disimpan akan muncul di sini selepas modul disimpan dilaksanakan (Langkah 13)."
+    },
+    "help": {
+      "title": "Baru nak mula?",
+      "description": "Tambah produk dan pilih jenis promo yang sesuai dengan bisnes boss.",
+      "addProducts": "Tambah Produk",
+      "viewIdeas": "Lihat Idea Promo",
+      "backToDemo": "Ke Demo Awam",
+      "dismiss": "Tutup bantuan"
+    },
+    "sidebar": {
+      "collapse": "Kecilkan menu",
+      "expand": "Besarkan menu",
+      "accountLabel": "Akaun anda"
+    },
+    "modulePending": "Modul ini akan dilaksanakan dalam langkah seterusnya.",
+    "recommendations": {
+      "goalSaved": "Target dipilih: {{goal}}. Ia akan digunakan apabila cadangan tersedia.",
+      "noGoal": "Pilih target dari halaman utama untuk praisi borang cadangan.",
+      "pendingNote": "Cadangan AI memerlukan integrasi ILMU AI (Langkah 12)."
+    },
+    "builder": {
+      "templateSelected": "Templat dipilih: {{id}}. Ia akan digunakan bila builder sedia.",
+      "noTemplate": "Pilih jenis promo dari pustaka untuk mula.",
+      "pendingNote": "Promotion Builder akan dilaksanakan dalam Langkah 08."
+    }
+  },
+  "public": {
+    "loginTitle": "Log masuk dengan Google",
+    "loginComingSoon": "Log masuk Google akan dilaksanakan dalam Langkah 04.",
+    "privacyTitle": "Polisi Privasi",
+    "privacyBody": "Polisi privasi penuh akan diterbitkan sebelum pelancaran produksi.",
+    "termsTitle": "Terma dan Syarat",
+    "termsBody": "Terma dan syarat penuh akan diterbitkan sebelum pelancaran produksi.",
+    "aboutTitle": "Tentang Jual Lah!",
+    "nav": {
+      "about": "Tentang",
+      "privacy": "Privasi",
+      "terms": "Terma",
+      "login": "Log Masuk"
+    }
+  },
+  "promotionTypes": {
+    "combo": "Belanja sekali, jimat lebih",
+    "bogo": "Beli satu, dapat satu percuma",
+    "addon": "Tambah item dengan harga istimewa",
+    "bulk": "Beli lebih banyak, harga lebih jimat",
+    "gift": "Dapat hadiah dengan pembelian"
+  },
+  "financial": {
+    "price": "Harga",
+    "cost": "Kos",
+    "profit": "Untung",
+    "margin": "Margin",
+    "savings": "Jimat",
+    "belowTarget": "bawah sasaran",
+    "lowMargin": "Margin rendah"
+  },
+  "landing": {
+    "nav": {
+      "features": "Ciri-ciri",
+      "howItWorks": "Cara Guna",
+      "promotionIdeas": "Idea Promo",
+      "aboutUs": "Tentang Kami",
+      "startCta": "Jom Mula",
+      "tryDemo": "Cuba Demo"
+    },
+    "hero": {
+      "eyebrow": "UNTUK PENIAGA KECIL MALAYSIA",
+      "titleLine1": "Nak jual",
+      "titleLine2": "lebih?",
+      "description": "Buat promosi yang menarik, kira keuntungan dan jual dengan lebih yakin. Semua dalam satu tempat.",
+      "primaryCta": "Jom Buat Promo",
+      "secondaryCta": "Tengok Cara Guna",
+      "supportLine": "Tak perlu pening fikir harga promo.",
+      "promoCardLabel": "Promosi",
+      "comboName": "Combo Jimat",
+      "comboItems": "Nasi Lemak + Teh Ais",
+      "profitLabel": "Untung / set",
+      "marginLabel": "Margin",
+      "exampleLabel": "Contoh angka"
+    },
+    "problem": {
+      "eyebrow": "MASALAH PENIAGA",
+      "title": "Nak buat promo, tapi takut rugi?",
+      "description": "Kadang-kadang harga nampak menarik untuk pelanggan, tapi belum tentu berbaloi untuk peniaga.",
+      "one": "Tak tahu nak buat promo apa.",
+      "oneDesc": "Banyak jenis promosi, tapi susah nak pilih yang sesuai dengan produk sendiri.",
+      "two": "Tak pasti untung berapa.",
+      "twoDesc": "Harga dah turun, tapi kos barang masih sama.",
+      "three": "Nak jual lebih, bukan murah saja.",
+      "threeDesc": "Peniaga perlukan idea yang boleh menarik pelanggan tanpa mengabaikan keuntungan."
+    },
+    "features": {
+      "eyebrow": "APA YANG BOLEH BUAT?",
+      "titleLine1": "Bisnes kecil.",
+      "titleLine2": "Idea besar.",
+      "description": "Semua yang boss perlukan untuk buat promosi dengan lebih yakin.",
+      "builder": "Buat Promo.",
+      "builderDesc": "Gabungkan produk, pilih jenis promo dan tetapkan harga sendiri.",
+      "builderCta": "Cuba Sekarang",
+      "addPromo": "Tambah Promo",
+      "profit": "Kira Untung.",
+      "profitDesc": "Semak kos, harga jual dan margin sebelum buat keputusan.",
+      "ai": "Idea Untuk Boss.",
+      "aiDesc": "Dapatkan cadangan promo berdasarkan produk dan sasaran jualan anda.",
+      "aiEyebrow": "DALAM PERANCANGAN",
+      "aiCard1": "Combo Jimat — padankan produk",
+      "aiCard2": "Beli 1 Percuma 1 — tarik pelanggan",
+      "aiCard3": "Harga Bertingkat — banyak pilihan",
+      "aiPlannedNote": "Cadangan AI akan tersedia apabila integrasi selesai (Langkah 12).",
+      "ideas": "Banyak Cara Nak Jual.",
+      "ideasDesc": "Pilih daripada pelbagai jenis promosi yang sesuai dengan bisnes kecil.",
+      "references": "Tengok Orang Lain Buat.",
+      "referencesDesc": "Dapatkan inspirasi daripada contoh promosi yang sesuai dengan bisnes anda.",
+      "poster": "Buat Poster. Terus Jual.",
+      "posterDesc": "Tukarkan idea promosi kepada bahan yang boleh dikongsi dengan pelanggan.",
+      "exampleLabel": "Contoh",
+      "comboName": "Combo Jimat"
+    },
+    "how": {
+      "eyebrow": "SENANG JE",
+      "titleLine1": "3 langkah.",
+      "titleLine2": "Terus boleh mula.",
+      "stepOne": "Masukkan Produk",
+      "stepOneDesc": "Tambah nama produk, kos dan harga jual.",
+      "stepTwo": "Pilih Promo",
+      "stepTwoDesc": "Pilih jenis promosi atau dapatkan cadangan yang sesuai.",
+      "stepThree": "Kira & Jual",
+      "stepThreeDesc": "Semak keuntungan, pilih harga dan mula jual.",
+      "cta": "Jom Cuba"
+    },
+    "stepVisual": {
+      "cost": "Kos",
+      "price": "Harga",
+      "contribution": "Untung"
+    },
+    "demo": {
+      "eyebrow": "KIRAAN LIVE",
+      "title": "Cuba kira sendiri.",
+      "description": "Tengok berapa untung daripada harga promo anda.",
+      "products": {
+        "nasiLemak": "Nasi Lemak",
+        "tehAis": "Teh Ais",
+        "karipap": "Karipap"
+      },
+      "costLabel": "Kos:",
+      "priceLabel": "Harga:",
+      "quantityLabel": "Kuantiti",
+      "promoPriceLabel": "Harga promo (RM)",
+      "promoPriceHint": "Harga jual untuk satu set promo.",
+      "extraCostLabel": "Kos tambahan (RM)",
+      "extraCostHint": "Cth. bungkusan, sos, Bekas.",
+      "targetMarginLabel": "Sasaran margin (%)",
+      "targetMarginHint": "Margin minimum yang boss nak capai.",
+      "reset": "Set Semula",
+      "contributionLabel": "Untung / promosi",
+      "originalPrice": "Harga biasa (gabungan)",
+      "totalCost": "Jumlah kos",
+      "breakEven": "Harga pulang modal",
+      "targetPrice": "Harga minimum sasaran",
+      "savings": "Jimat pelanggan",
+      "savingsNegative": "Harga promo lebih tinggi daripada harga biasa",
+      "status": {
+        "noSelection": "Pilih sekurang-kurangnya satu produk untuk mula kira.",
+        "belowCost": "Harga promo bawah kos.",
+        "belowTarget": "Margin belum capai sasaran.",
+        "onTarget": "Harga promo menepati sasaran margin."
+      },
+      "disclaimer": "Anggaran ini berdasarkan kos yang dimasukkan sahaja. Kos sewa, pekerja dan perbelanjaan lain mungkin belum termasuk."
+    },
+    "promotions": {
+      "eyebrow": "IDEA PROMO",
+      "title": "Bukan diskaun saja.",
+      "description": "Ada banyak cara untuk buat pelanggan lebih tertarik dengan produk boss.",
+      "carouselLabel": "Idea promosi",
+      "exampleLabel": "Contoh",
+      "goalLabel": "Sasaran",
+      "moreLabel": "Tengok lagi",
+      "ideaLabel": "Idea",
+      "dialogNote": "Ini konsep pengenalan. Peraturan penuh akan tersedia dalam aplikasi ahli.",
+      "dialogCta": "Jom Daftar",
+      "combo": "Combo Jimat",
+      "comboDesc": "Jual beberapa produk sekali dengan harga lebih jimat.",
+      "comboExample": "Nasi Lemak + Teh Ais",
+      "comboGoal": "Naikkan nilai per jualan",
+      "bogo": "Beli 1 Percuma 1",
+      "bogoDesc": "Beli satu, dapat satu percuma.",
+      "bogoExample": "Beli 1 Karipap, free 1",
+      "bogoGoal": "Lajukan pergerakan stok",
+      "addon": "Tambah Murah",
+      "addonDesc": "Tambah item lain dengan harga istimewa.",
+      "addonExample": "+Teh Ais dengan RM1.50",
+      "addonGoal": "Naikkan purata belanja",
+      "bulk": "Beli Banyak, Jimat",
+      "bulkDesc": "Beli lebih banyak, harga lebih jimat.",
+      "bulkExample": "3 keping RM10",
+      "bulkGoal": "Jual kuantiti lebih",
+      "gift": "Hadiah Percuma",
+      "giftDesc": "Dapat hadiah dengan pembelian.",
+      "giftExample": "Free sticker set",
+      "giftGoal": "Tarik perhatian pelanggan",
+      "limited": "Promo Terhad",
+      "limitedDesc": "Promosi masa terhad yang sebenar.",
+      "limitedExample": "Hari Jumaat sahaja",
+      "goalTmp": "",
+      "limitedGoal": "Cipta ketergesaan",
+      "duo": "Set Berdua",
+      "duoDesc": "Pakej sesuai untuk dua orang.",
+      "duoExample": "Set berdua RM12",
+      "duoGoal": "Tarik pelanggan berkongsi",
+      "tiered": "Harga Bertingkat",
+      "tieredDesc": "Pilihan saiz kecil, sederhana dan besar.",
+      "tieredExample": "Kecil/Sederhana/Besar",
+      "tieredGoal": "Berikan pilihan kepada pelanggan"
+    },
+    "ai": {
+      "eyebrow": "PINTAR DI BELAKANG TABIR",
+      "titleLine1": "Idea yang lebih sesuai.",
+      "titleLine2": "Bukan main teka.",
+      "description": "Jual Lah direka untuk memahami produk, kos dan sasaran jualan anda sebelum mencadangkan promosi yang sesuai.",
+      "supporting": "Cadangan akan menggunakan pengetahuan psikologi pembelian, peraturan promosi dan ILMU AI.",
+      "plannedNote": "Infrastruktur AI sedang dalam perancangan — koleksi pengetahuan (Langkah 10), enjin keputusan (Langkah 11) dan integrasi ILMU AI (Langkah 12).",
+      "pipelineLabel": "Aliran cadangan promosi",
+      "pipeline": {
+        "products": "Produk Anda",
+        "rules": "Peraturan Bijak",
+        "ilmu": "ILMU AI",
+        "suggestions": "Cadangan Promosi",
+        "profitCheck": "Semakan Untung"
+      }
+    },
+    "merchants": {
+      "eyebrow": "DIBUAT UNTUK BOS KECIL",
+      "title": "Apa pun boss jual.",
+      "description": "Jual Lah sesuai untuk pelbagai jenis bisnes kecil di Malaysia.",
+      "categories": {
+        "pasarMalam": "Pasar Malam",
+        "gerai": "Gerai Makanan",
+        "bakery": "Home Bakery",
+        "kuih": "Penjual Kuih",
+        "minuman": "Minuman",
+        "runcit": "Kedai Runcit",
+        "aksesori": "Aksesori",
+        "online": "Online Seller"
+      }
+    },
+    "about": {
+      "eyebrow": "OUR STORY",
+      "titleLine1": "Small tools.",
+      "titleLine2": "Real impact.",
+      "description": "Jual Lah is a project built to explore how practical technology can help Malaysian small traders make better promotion decisions.",
+      "context": "Dibangunkan sebagai projek ILMUcode: Jom Bina.",
+      "cta": "Tentang Kami"
+    },
+    "faq": {
+      "eyebrow": "SOALAN LAZIM",
+      "title": "Ada soalan, boss?",
+      "whatIs": {
+        "question": "Apa itu Jual Lah?",
+        "answer": "Jual Lah ialah alat untuk bantu peniaga kecil buat promosi dan semak kesan kewangan tawaran mereka."
+      },
+      "whoFor": {
+        "question": "Siapa boleh guna Jual Lah?",
+        "answer": "Ia direka untuk peniaga kecil Malaysia, gerai makanan, bisnes rumah dan penjual runcit kecil."
+      },
+      "needMarketing": {
+        "question": "Perlu pandai marketing ke?",
+        "answer": "Tak perlu. Antara muka direka berdasarkan maklumat produk ringkas dan sasaran jualan."
+      },
+      "howProfit": {
+        "question": "Macam mana keuntungan dikira?",
+        "answer": "Sistem menolak kos yang dimasukkan daripada harga jualan promosi. Perbelanjaan bisnes lain perlu dimasukkan jika berkaitan."
+      },
+      "guaranteedSales": {
+        "question": "Adakah jualan saya pasti naik?",
+        "answer": "Tidak. Keberkesanan promosi bergantung pada pelanggan, produk, harga, persaingan dan keadaan bisnes lain."
+      },
+      "mobile": {
+        "question": "Boleh guna telefon?",
+        "answer": "Boleh. Laman web ini direka untuk mudah alih, tablet dan desktop."
+      },
+      "needAccount": {
+        "question": "Perlu daftar akaun?",
+        "answer": "Demo awam boleh digunakan tanpa akaun. Produk peribadi dan promo tersimpan akan guna sistem akaun ahli."
+      },
+      "aiQuestion": {
+        "question": "Adakah Jual Lah menggunakan AI?",
+        "answer": "Integrasi ILMU AI dirancang untuk memberikan cadangan promosi kontekstual, disokong pengetahuan berstruktur dan pengesahan kewangan."
+      }
+    },
+    "finalCta": {
+      "titleLine1": "Dah ready, boss?",
+      "description": "Buat promo yang lebih menarik tanpa lupa kira untung.",
+      "secondaryCta": "Cuba Demo"
+    },
+    "footer": {
+      "tagline": "Buat Promo. Kira Untung. Terus Jual.",
+      "description": "Alat bantu promosi dan kiraan untung untuk peniaga kecil Malaysia.",
+      "productColumn": "Produk",
+      "aboutColumn": "Tentang",
+      "legalColumn": "Legal",
+      "projectContext": "Projek ILMUcode: Jom Bina.",
+      "privacy": "Polisi Privasi",
+      "terms": "Terma dan Syarat",
+      "madeFor": "Made for Malaysian small traders.",
+      "bottomNote": "Untung terjaga."
+    }
+  },
+  "auth": {
+    "brandEyebrow": "UNTUK PENIAGA MALAYSIA",
+    "brandTitleLine1": "Bisnes kecil.",
+    "brandTitleLine2": "Impian besar.",
+    "heading": "Hai, boss!",
+    "description": "Log masuk dan jom buat promo pertama anda.",
+    "loadingSdk": "Sediakan log masuk Google...",
+    "verifying": "Sedang mengesahkan akaun anda",
+    "sdkError": "Log masuk Google tidak dapat dimuatkan.",
+    "notConfiguredHint": "Log masuk Google belum dikonfigurasi untuk persekitaran ini.",
+    "authUnavailable": "Log masuk belum tersedia",
+    "dbUnavailable": "Pangkalan data tidak tersedia buat masa ini.",
+    "invalidCredential": "Akaun Google tidak sah. Sila cuba lagi.",
+    "sessionExpired": "Sesi telah tamat. Sila log masuk semula.",
+    "accountDisabled": "Akaun ini telah dilumpuhkan.",
+    "rateLimited": "Terlalu banyak percubaan. Sila cuba lagi nanti.",
+    "network": "Sambungan gagal. Semak internet anda.",
+    "popupClosed": "Tetingkap log masuk ditutup sebelum selesai.",
+    "generic": "Log masuk tidak berjaya. Sila cuba lagi.",
+    "agreePrefix": "Dengan log masuk, anda bersetuju dengan",
+    "backHome": "Kembali ke laman utama",
+    "welcomeNew": "Selamat datang ke Jual Lah!",
+    "welcomeBack": "Selamat kembali, boss!",
+    "welcomeTitle": "Hai, {{name}}!",
+    "bossFallback": "boss",
+    "accountMenu": "Menu akaun",
+    "myAccount": "Akaun Saya",
+    "logout": "Log keluar",
+    "logoutSuccess": "Anda telah log keluar.",
+    "logoutUnconfirmed": "Log keluar berjaya di peranti ini, tetapi pelayan tidak dapat disahkan.",
+    "homeUnderConstruction": "Papan pemuka penuh akan datang dalam langkah seterusnya. Data produk dan promosi anda akan disimpan dengan selamat dalam akaun ini."
+  },
+  "privacyPage": {
+    "intro": "Polisi ini menerangkan fungsi yang telah dilaksanakan. Kandungan undang-undang penuh akan disiapkan sebelum pelancaran awam (rujuk Langkah 15).",
+    "sections": [
+      {
+        "headingKey": "h1",
+        "bodyKey": "b1"
+      },
+      {
+        "headingKey": "h2",
+        "bodyKey": "b2"
+      },
+      {
+        "headingKey": "h3",
+        "bodyKey": "b3"
+      },
+      {
+        "headingKey": "h4",
+        "bodyKey": "b4"
+      },
+      {
+        "headingKey": "h5",
+        "bodyKey": "b5"
+      },
+      {
+        "headingKey": "h6",
+        "bodyKey": "b6"
+      }
+    ],
+    "h1": "Ruang niaga tempatan",
+    "b1": "Log Masuk Google tidak diperlukan. Ruang niaga ini berada dalam pelayar ini dan bukan akaun awan yang disahkan.",
+    "h2": "Maklumat perniagaan",
+    "b2": "Nama, kategori dan pilihan persediaan perniagaan disimpan dalam pelayar ini. Data tidak disegerakkan antara peranti secara automatik.",
+    "h3": "Keutamaan",
+    "b3": "Bahasa dan susun atur disimpan dalam pelayar ini.",
+    "h6": "Cadangan AI",
+    "b6": "Jika anda memilih Jana Promo AI, maklumat produk terpilih termasuk kos dan harga, kategori bisnes, matlamat serta kekangan dihantar melalui fungsi selamat kepada penyedia AI yang dikonfigurasi. Penyedia mungkin memproses atau menyimpan data mengikut terma mereka. Tiada data dihantar apabila menggunakan cadangan tempatan sahaja.",
+    "h4": "Data laman",
+    "b4": "Mengosongkan data laman dalam pelayar mungkin memadam rekod tempatan. Simpan salinan maklumat penting.",
+    "h5": "Sandaran tempatan",
+    "b5": "Boss boleh mengeksport sandaran JSON yang mengandungi profil perniagaan, produk dan pilihan bahasa. Fail dijana dalam pelayar dan tidak dimuat naik. Mengimport sandaran menggantikan rekod tempatan selepas pengesahan."
+  },
+  "termsPage": {
+    "intro": "Terma ini menerangkan fungsi yang telah dilaksanakan. Terma penuh akan disiapkan sebelum pelancaran awam.",
+    "sections": [
+      {
+        "headingKey": "h1",
+        "bodyKey": "b1"
+      },
+      {
+        "headingKey": "h2",
+        "bodyKey": "b2"
+      },
+      {
+        "headingKey": "h3",
+        "bodyKey": "b3"
+      },
+      {
+        "headingKey": "h4",
+        "bodyKey": "b4"
+      }
+    ],
+    "h1": "Perkhidmatan",
+    "b1": "Jual Lah ialah alat bantu perancangan promosi dan pengiraan untung untuk peniaga kecil. Angka dalam demo awam dan halaman utama adalah contoh, bukan jaminan hasil.",
+    "h2": "Ruang niaga tempatan",
+    "b2": "Ruang niaga ini boleh digunakan tanpa Log Masuk Google. Lindungi akses kepada peranti dan data pelayar anda.",
+    "h3": "Pengiraan kewangan",
+    "b3": "Semua pengiraan untung berdasarkan kos yang anda masukkan sahaja. Kos perniagaan lain (sewa, pekerja, utiliti) mungkin tidak termasuk.",
+    "h4": "Ketersediaan dan AI",
+    "b4": "Rekod tempatan mungkin hilang jika data laman dikosongkan. Cadangan AI belum aktif. Perkhidmatan disediakan seadanya tanpa waranti."
+  },
+  "onboarding": {
+    "title": "Kenali bisnes boss.",
+    "subtitle": "Supaya kami boleh cadangkan promo yang lebih sesuai.",
+    "businessName": "Nama Bisnes",
+    "businessNamePlaceholder": "Contoh: Gerai Kak Siti",
+    "optionalHint": "Pilihan — boleh kosongkan jika tiada nama bisnes.",
+    "categoryLabel": "Boss jual apa?",
+    "skip": "Langkau",
+    "save": "Simpan",
+    "bossFallback": "boss"
+  },
+  "categories": {
+    "food": "Makanan",
+    "beverage": "Minuman",
+    "bakery": "Kuih & Bakeri",
+    "clothing": "Pakaian",
+    "accessories": "Aksesori",
+    "grocery": "Barangan Runcit",
+    "beauty": "Kecantikan",
+    "handmade": "Kraftangan",
+    "services": "Perkhidmatan",
+    "other": "Lain-lain"
+  },
+  "settings": {
+    "eyebrow": "AKAUN",
+    "title": "Tetapan",
+    "description": "Kemas kini maklumat profil dan keutamaan akaun anda.",
+    "profileSection": "Profil",
+    "displayName": "Nama paparan",
+    "businessName": "Nama bisnes",
+    "save": "Simpan",
+    "reset": "Set semula",
+    "saved": "Tetapan disimpan.",
+    "saveFailed": "Tetapan gagal disimpan. Sila cuba lagi.",
+    "preferencesSection": "Keutamaan",
+    "languageHint": "Bahasa disimpan dalam akaun anda dan digunakan pada semua peranti.",
+    "languageSaved": "Bahasa dikemas kini.",
+    "language_ms": "Bahasa Melayu",
+    "language_en": "English",
+    "language_zh": "中文",
+    "readOnlySection": "Maklumat tetap",
+    "email": "E-mel",
+    "googleId": "Akaun Google",
+    "managedByGoogle": "Disahkan oleh Google",
+    "accountCreated": "Akaun dicipta"
+  },
+  "products": {
+    "title": "Produk Saya",
+    "description": "Urus semua produk dan harga bisnes boss di sini.",
+    "addCta": "Tambah Produk",
+    "archivedBadge": "Diarkibkan",
+    "searchLabel": "Cari produk",
+    "searchPlaceholder": "Cari produk...",
+    "sortLabel": "Susun",
+    "allCategories": "Semua",
+    "searchA11y": "Cari produk",
+    "summary": {
+      "totalActive": "Jumlah Produk",
+      "categories": "Kategori",
+      "totalSaved": "Produk Disimpan",
+      "unavailable": "Tidak tersedia"
+    },
+    "statusTabs": {
+      "label": "Status produk",
+      "active": "Aktif",
+      "archived": "Arkib"
+    },
+    "categoryFiltersLabel": "Tapis kategori",
+    "sorts": {
+      "sortNewest": "Terbaru",
+      "sortOldest": "Terlama",
+      "sortNameAsc": "Nama A–Z",
+      "sortNameDesc": "Nama Z–A",
+      "sortPriceLow": "Harga jual: rendah ke tinggi",
+      "sortPriceHigh": "Harga jual: tinggi ke rendah",
+      "sortProfitHigh": "Untung tertinggi"
+    },
+    "units": {
+      "unit": "unit",
+      "piece": "keping",
+      "pack": "pakej",
+      "set": "set",
+      "cup": "cawan",
+      "bottle": "botol",
+      "box": "kotak",
+      "kg": "kg",
+      "gram": "gram",
+      "litre": "liter",
+      "service": "servis"
+    },
+    "card": {
+      "cost": "Kos",
+      "price": "Harga Jual",
+      "profit": "Untung",
+      "margin": "Margin",
+      "marginUnavailable": "Margin tidak tersedia",
+      "belowCost": "Perhatian: Produk ini dijual di bawah kos.",
+      "breakEven": "Harga jual sama dengan kos.",
+      "stock": "Stok"
+    },
+    "form": {
+      "addTitle": "Tambah Produk",
+      "editTitle": "Edit Produk",
+      "description": "Masukkan maklumat produk boss.",
+      "sectionDetails": "Maklumat Produk",
+      "sectionPricing": "Harga",
+      "sectionExtra": "Tambahan (Pilihan)",
+      "name": "Nama Produk",
+      "namePlaceholder": "Contoh: Kopi Susu",
+      "category": "Kategori",
+      "unit": "Unit Produk",
+      "cost": "Kos Seunit (RM)",
+      "costHint": "Berapa kos untuk menghasilkan atau membeli satu unit produk?",
+      "price": "Harga Jual Seunit (RM)",
+      "priceHint": "Berapa harga boss jual kepada pelanggan?",
+      "stock": "Stok Tersedia (Pilihan)",
+      "stockPlaceholder": "Contoh: 50",
+      "stockHint": "Anggaran stok untuk rujukan promo habis stok.",
+      "descriptionLabel": "Catatan (Pilihan)",
+      "descriptionPlaceholder": "Contoh: Kopi susu dengan gula Melaka.",
+      "costPreview": "Kos Seunit",
+      "pricePreview": "Harga Jual",
+      "profitPreview": "Untung Seunit",
+      "marginPreview": "Margin Keuntungan",
+      "hintProfit": "Produk ini menghasilkan keuntungan.",
+      "hintBreakEven": "Harga jual sama dengan kos.",
+      "hintLoss": "Perhatian: Produk ini dijual di bawah kos.",
+      "hintZeroPrice": "Margin tidak tersedia.",
+      "saveNew": "Simpan Produk",
+      "saveEdit": "Simpan Perubahan"
+    },
+    "validation": {
+      "REQUIRED": "Nama produk diperlukan.",
+      "TOO_LONG": "Terlalu panjang.",
+      "INVALID": "Nilai tidak sah."
+    },
+    "actions": {
+      "menuLabel": "Tindakan untuk {{name}}",
+      "edit": "Edit",
+      "archive": "Arkibkan",
+      "restore": "Pulihkan",
+      "delete": "Padam"
+    },
+    "detail": {
+      "cost": "Kos seunit",
+      "price": "Harga jual seunit",
+      "profit": "Untung seunit",
+      "margin": "Margin keuntungan",
+      "unit": "Unit",
+      "stock": "Stok tersedia",
+      "description": "Catatan",
+      "created": "Tarikh dicipta",
+      "updated": "Kemas kini terakhir"
+    },
+    "delete": {
+      "title": "Padam Produk?",
+      "description": "Produk ini akan dipadam daripada senarai produk boss.",
+      "confirm": "Padam Produk"
+    },
+    "empty": {
+      "title": "Belum ada produk.",
+      "description": "Jom tambah produk pertama boss untuk mula buat promo.",
+      "noResults": "Tiada produk dijumpai.",
+      "clearSearch": "Kosongkan carian",
+      "noArchived": "Tiada produk diarkibkan."
+    },
+    "pagination": {
+      "prev": "Sebelum",
+      "next": "Seterusnya"
+    },
+    "errors": {
+      "loadFailed": "Tak dapat muatkan produk.",
+      "saveFailed": "Gagal simpan produk. Sila cuba lagi."
+    },
+    "notifications": {
+      "created": "Produk berjaya disimpan.",
+      "updated": "Produk berjaya dikemas kini.",
+      "deleted": "Produk berjaya dipadam.",
+      "archived": "Produk diarkibkan.",
+      "restored": "Produk dipulihkan.",
+      "actionFailed": "Tindakan gagal. Sila cuba lagi.",
+      "deleteFailed": "Gagal padam produk. Sila cuba lagi."
+    }
+  },
+  "promotionCategories": {
+    "bundle": "Pakej",
+    "quantity": "Kuantiti",
+    "discount": "Diskaun",
+    "gift": "Hadiah",
+    "time_based": "Berdasarkan Masa",
+    "customer_acquisition": "Tarik Pelanggan",
+    "retention": "Pelanggan Setia",
+    "upgrade": "Naik Taraf",
+    "seasonal": "Bermusim",
+    "custom_selection": "Pilihan Sendiri"
+  },
+  "promotions": {
+    "eyebrow": "IDEA UNTUK BISNES BOSS",
+    "title": "Idea Promo.",
+    "description": "Pilih satu. Ubah ikut bisnes. Terus jual.",
+    "searchLabel": "Cari jenis promo",
+    "searchPlaceholder": "Cari jenis promo...",
+    "featuredTitle": "Bukan diskaun saja.",
+    "featuredDesc": "Cari cara baru untuk tarik pelanggan.",
+    "featuredForBusiness": "Sesuai untuk {{business}}: {{name}}",
+    "featuredCta": "Tengok Promo Ini",
+    "goalFilterTitle": "Target Jualan",
+    "categoryFilterTitle": "Jenis Promo",
+    "businessFilterTitle": "Jenis Bisnes",
+    "allCategories": "Semua",
+    "allBusinesses": "Semua Bisnes",
+    "useMyBusiness": "Tapis ikut bisnes saya ({{business}})",
+    "resultCount": "{{count}} idea promo",
+    "resetFilters": "Set Semula Tapisan",
+    "goals": {
+      "all": "Semua",
+      "goalSellMore": "Jual Lebih Banyak",
+      "goalAov": "Tambah Nilai Pembelian",
+      "goalAttract": "Tarik Pelanggan Baru",
+      "goalClearStock": "Habiskan Stok",
+      "goalProfit": "Untung Lebih",
+      "goalRepeat": "Pelanggan Datang Lagi"
+    },
+    "card": {
+      "exampleLabel": "Contoh",
+      "viewLabel": "Tengok Detail"
+    },
+    "empty": {
+      "noResults": "Tiada promo dijumpai.",
+      "hint": "Cuba tukar carian atau tapisan."
+    },
+    "errors": {
+      "loadFailed": "Tak dapat muatkan idea promo."
+    },
+    "detail": {
+      "loading": "Memuatkan promo...",
+      "backToLibrary": "Kembali ke Idea Promo",
+      "notFoundTitle": "Promo tidak dijumpai",
+      "notFoundDesc": "Pautan promo ini tidak sah atau telah dialihkan.",
+      "guideTitle": "Panduan Ringkas",
+      "whatIsIt": "Apa promo ini?",
+      "whenToUse": "Bila sesuai guna?",
+      "howToDo": "Macam mana nak buat?",
+      "examplesTitle": "Contoh Tawaran",
+      "promoPrice": "Harga Promo",
+      "exampleDisclaimer": "Contoh ini ilustrasi sahaja — bukan hasil sebenar peniaga.",
+      "cautionsTitle": "Apa perlu jaga?",
+      "trackingNote": "Promo ini perlukan penjejak manual oleh boss — aplikasi belum menjejak penebusan secara automatik.",
+      "psychologyTitle": "Kenapa promo ini boleh menarik pelanggan?",
+      "psychologyLimitation": "Had",
+      "psychologyEvidence": "Status bukti",
+      "psychologyPendingNote": "Pemetaan psikologi masih awal. Rujukan kajian sebenar akan ditambah selepas semakan Langkah 10.",
+      "referencesPending": "Rujukan bisnes sebenar belum tersedia — akan ditambah selepas pengumpulan kes berverifikasi.",
+      "relatedTitle": "Idea Berkaitan",
+      "relatedNote": "Cadangan berdasarkan ciri sama — bukan jaminan boleh digabungkan.",
+      "useCtaTitle": "Sedia guna {{name}}?",
+      "useCtaDesc": "Bawa promo ini ke Promotion Builder untuk pilih produk dan harga boss.",
+      "useCta": "Guna Promo Ini",
+      "builderPendingNote": "Promotion Builder akan dilaksanakan dalam Langkah 08.",
+      "suitableBusinesses": "Sesuai untuk",
+      "yourBusiness": "Bisnes anda"
+    }
+  },
+  "psychologyCandidates": {
+    "anchoring_effect": "Kesan Jangkar",
+    "zero_price_effect": "Kesan Harga Sifar",
+    "quantity_anchoring": "Jangkar Kuantiti",
+    "choice_and_autonomy": "Pilihan & Autonomi",
+    "mental_accounting": "Perakaunan Minda",
+    "time_limited_offers": "Tawaran Terhad Masa",
+    "temporal_incentives": "Insentif Masa",
+    "genuine_scarcity": "Kesegeraan Tulen",
+    "group_consumption_context": "Konteks Makan Berkumpulan",
+    "price_sensitivity": "Sensitif Harga",
+    "goal_gradient_effect": "Kesan Gradien Sasaran",
+    "trial_incentives": "Insentif Percubaan",
+    "future_purchase_incentives": "Insentif Beli Lagi",
+    "social_influence": "Pengaruh Sosial",
+    "curiosity_and_uncertainty": "Sifat Ingin Tahu",
+    "perceived_risk_reduction": "Kurangkan Risiko",
+    "product_trial_and_reciprocity": "Cuba & Balas Budi",
+    "relative_value": "Nilai Relatif",
+    "complementarity": "Saling Melengkapi",
+    "contextual_relevance": "Relevan Konteks",
+    "social_consumption": "Konsumsi Sosial",
+    "spending_thresholds": "Ambang Belanja",
+    "scarcity_effect": "Kesan Kekurangan",
+    "decision_simplicity": "Kemudahan Keputusan",
+    "compromise_effect": "Kesan Kompromi"
+  },
+  "evidenceStatus": {
+    "pending_review": "Menunggu semakan",
+    "provisional": "Awal",
+    "verified": "Diverifikasi"
+  },
+  "builder": {
+    "eyebrow": "BINA PROMO",
+    "title": "Bina Promo.",
+    "description": "Gabungkan idea. Cipta tawaran sendiri.",
+    "loading": "Menyiapkan bina promo...",
+    "addCta": "Tambah Promo",
+    "limitReached": "Had maksimum 10 blok promo setiap kempen.",
+    "empty": {
+      "title": "Belum ada promo.",
+      "hint": "Tambah promosi pertama boss untuk mula."
+    },
+    "campaign": {
+      "name": "Nama Promo",
+      "namePlaceholder": "Contoh: Combo Petang Jimat",
+      "goal": "Apa target boss?",
+      "description": "Catatan Promo",
+      "start": "Tarikh mula",
+      "end": "Tarikh tamat",
+      "periodHint": "Tempoh ini hanya penerangan tawaran — ia tidak aktif secara automatik."
+    },
+    "combination": {
+      "title": "Cara gabung promo",
+      "modeIndependent": "Promo Berasingan",
+      "modeIndependentDesc": "Setiap promo jalan sendiri.",
+      "modeCombined": "Gabungkan Promo",
+      "modeCombinedDesc": "Beberapa promo dipakai pada pembelian yang sama (perlu semakan).",
+      "modeAlternative": "Pelanggan Pilih Satu",
+      "modeAlternativeDesc": "Pelanggan hanya boleh guna satu promo."
+    },
+    "selector": {
+      "title": "Tambah Promo",
+      "description": "Pilih jenis promosi untuk kempen boss.",
+      "searchLabel": "Cari jenis promo",
+      "searchPlaceholder": "Cari jenis promo..."
+    },
+    "fields": {
+      "quantity": "Kuantiti",
+      "addProduct": "Tambah Produk",
+      "removeProduct": "Buang {{name}}",
+      "until": "Hingga",
+      "selectOption": "Pilih...",
+      "tiersHint": "Tetapkan pakej melalui medan pakej bertingkat."
+    },
+    "products": {
+      "searchLabel": "Cari produk",
+      "searchPlaceholder": "Cari produk...",
+      "cost": "Kos",
+      "price": "Jual",
+      "selected": "Dipilih",
+      "noMatch": "Tiada produk sepadan.",
+      "empty": "Boss belum tambah produk lagi.",
+      "addProduct": "Tambah Produk",
+      "loadFailed": "Tak dapat muatkan produk."
+    },
+    "status": {
+      "complete": "Lengkap",
+      "incomplete": "Belum Lengkap",
+      "needsReview": "Perlu Semakan"
+    },
+    "blocks": {
+      "moveUp": "Naikkan {{name}}",
+      "moveDown": "Turunkan {{name}}",
+      "duplicate": "Duplikasi {{name}}",
+      "remove": "Buang {{name}}",
+      "trackingNote": "Promo ini perlukan penjejak manual oleh boss — aplikasi belum menjejak penebusan secara automatik."
+    },
+    "conflicts": {
+      "emptySelection": "Pemilihan produk kosong dalam blok ini.",
+      "zeroQuantity": "Kuantiti ganjaran sifar dalam blok ini.",
+      "conflictingPrices": "Produk yang sama mempunyai dua harga tetap berbeza.",
+      "duplicateDiscount": "Diskaun berganda pada produk yang sama.",
+      "notStackableCombined": "Promo ini tidak boleh digabungkan dalam mod gabung.",
+      "requiresReview": "Gabungan ini memerlukan semakan.",
+      "dateOutsideCampaign": "Tarikh blok di luar tempoh kempen."
+    },
+    "summary": {
+      "title": "Ringkasan Kempen",
+      "name": "Nama",
+      "goal": "Target",
+      "blocks": "Promo",
+      "products": "Produk",
+      "incomplete": "Belum lengkap",
+      "compatibility": "Keserasian",
+      "requiresReview": "Perlu semakan",
+      "ok": "OK",
+      "readyNote": "Tetapan promo sudah boleh dihantar untuk semakan untung."
+    },
+    "cta": {
+      "checkProfit": "Semak Untung",
+      "incomplete": "Ada medan yang belum lengkap. Lengkapkan dulu sebelum teruskan.",
+      "pending": "Semakan untung akan dilaksanakan dalam Langkah 09.",
+      "pendingNote": "Semakan untung belum dibuat."
+    },
+    "validation": {
+      "REQUIRED": "Medan ini diperlukan.",
+      "TOO_LONG": "Terlalu panjang.",
+      "NO_BLOCKS": "Tambah sekurang-kurangnya satu promo.",
+      "TOO_MANY_BLOCKS": "Had 10 blok promo.",
+      "DATE_ORDER": "Tarikh tamat tidak boleh lebih awal daripada mula."
+    },
+    "localDraft": {
+      "saved": "Draf disimpan pada peranti",
+      "unsaved": "Perubahan belum disimpan",
+      "error": "Draf tidak dapat disimpan",
+      "invalid": "Draf tempatan rosak",
+      "invalidHint": "Data asal dikekalkan. Muat turun salinan storan sebelum memulakan draf baharu.",
+      "saveError": "Draf tidak dapat disimpan.",
+      "replaceConfirmation": "Gantikan draf semasa? Perubahan yang belum dieksport akan hilang.",
+      "newDraft": "Draf baharu",
+      "incomingTitle": "Promo dipilih",
+      "incomingDescription": "Tambah promo ini pada draf semasa atau mulakan draf baharu.",
+      "addToDraft": "Tambah pada draf",
+      "startNew": "Mula draf baharu"
+    },
+    "packageTiers": {
+      "label": "Nama pakej",
+      "price": "Harga pakej (RM)",
+      "remove": "Buang pakej",
+      "add": "Tambah pakej"
+    }
+  },
+  "profit": {
+    "disclaimer": "Anggaran untung berdasarkan kos yang dimasukkan. Perbelanjaan lain mungkin belum termasuk.",
+    "calculating": "Sedang mengira...",
+    "error": "Tak dapat kira untung.",
+    "outdated": "Input telah berubah — tekan kira semula untuk hasil terkini.",
+    "status": {
+      "calculated": "Berjaya dikira",
+      "conditional": "Anggaran bersyarat",
+      "requires_input": "Perlukan maklumat tambahan",
+      "incompatible": "Gabungan tidak serasi",
+      "unsupported": "Tidak disokong",
+      "invalid": "Tetapan tidak sah"
+    },
+    "result": {
+      "title": "Keputusan Kewangan",
+      "contribution": "Untung / transaksi",
+      "margin": "Margin",
+      "normalValue": "Nilai biasa",
+      "discount": "Diskaun",
+      "revenue": "Bayaran pelanggan",
+      "savings": "Jimat pelanggan",
+      "breakEven": "Harga pulang modal",
+      "minTarget": "Harga minimum sasaran"
+    },
+    "breakdown": {
+      "paidProducts": "Produk berbayar",
+      "freeProducts": "Produk percuma",
+      "additional": "Kos tambahan",
+      "total": "Jumlah kos berubah"
+    },
+    "volume": {
+      "cannotRecover": "Untung promo sifar atau negatif — jumlah transaksi tambahan tidak dapat menyamai untung asal.",
+      "requiredMessage": "Boss perlu jual sekurang-kurangnya {{required}} set untuk menyamai untung {{baseline}} set pada harga biasa.",
+      "additional": "set tambahan",
+      "notPrediction": "Ini keperluan matematik, bukan ramalan jualan."
+    },
+    "warnings": {
+      "priceAboveNormal": "Harga promo melebihi nilai biasa.",
+      "belowCost": "Harga jual di bawah kos.",
+      "zeroContribution": "Untung sifar.",
+      "belowTargetMargin": "Margin di bawah sasaran.",
+      "unknownStock": "Stok tidak diketahui.",
+      "insufficientStock": "Stok tidak mencukupi untuk senario ini.",
+      "unknownPromotion": "Promo tidak dikenali.",
+      "duplicateDiscountOnFixedPrice": "Diskaun berganda pada harga tetap.",
+      "worstCaseLoss": "Kos terburuk melebihi harga pakej.",
+      "futureTrackingNote": "Promo ini perlukan penjejak manual — aplikasi belum menjejak penebusan.",
+      "sampleExpenditureNote": "Sampel ialah belanja promosi, bukan jualan.",
+      "tierSelectionRequired": "Pilih pakej untuk kiraan tepat.",
+      "additionalCostNote": "Kos tambahan dimasukkan dalam kiraan."
+    },
+    "trace": {
+      "title": "Pecahan Kiraan",
+      "toggle": "Tengok pecahan kiraan",
+      "stages": {
+        "scenario": "Senario transaksi ditetapkan",
+        "price_override": "Harga promo digunakan",
+        "quantity_pricing": "Harga kuantiti digunakan",
+        "addon": "Tambahan diselesaikan",
+        "line_discount": "Diskaun baris digunakan",
+        "order_discount": "Diskaun pesanan digunakan",
+        "reward": "Ganjaran diselesaikan",
+        "fees": "Yuran & kos tambahan digunakan",
+        "contribution": "Untung dikira"
+      }
+    },
+    "check": {
+      "title": "Semak Untung",
+      "description": "Kiraan tepat berasaskan produk dan harga sebenar boss.",
+      "backToBuilder": "Kembali ke Bina Promo",
+      "noDraftTitle": "Tiada tetapan promo",
+      "noDraftDesc": "Bina promo dulu dalam Bina Promo untuk semak untung di sini.",
+      "blockLabel": "Blok {{index}}",
+      "productsInvolved": "Produk terlibat",
+      "baselineLabel": "Berapa set pada harga biasa?",
+      "calculate": "Kira Sekarang",
+      "compareAction": "Banding Promo"
+    },
+    "simulator": {
+      "eyebrow": "SIMULATOR UNTUNG",
+      "title": "Simulator Untung",
+      "description": "Kira untung sebelum boss tetapkan harga promo.",
+      "products": "Pilih Produk",
+      "normalTotal": "Nilai biasa",
+      "proposedPrice": "Harga promo dicadangkan (RM)",
+      "priceHint": "Harga jual untuk satu set transaksi.",
+      "targetMargin": "Sasaran margin (%)",
+      "calculate": "Kira Untung",
+      "idleHint": "Pilih produk dan masukkan harga untuk mula kira."
+    },
+    "compare": {
+      "eyebrow": "BANDING PROMO",
+      "title": "Banding Promo.",
+      "description": "Mana satu lebih berbaloi untuk boss?",
+      "scenarioLabel": "Senario {{index}}",
+      "bundlePrice": "Harga pakej (RM)",
+      "addScenario": "Tambah Senario",
+      "run": "Banding Sekarang",
+      "duplicate": "Duplikasi senario",
+      "remove": "Buang senario",
+      "copy": "(salinan)",
+      "noDraftTitle": "Tiada tetapan promo",
+      "differingContents": "Senario ini mempunyai kandungan produk berbeza — banding dengan berhati-hati.",
+      "chartTitle": "Kos vs Untung",
+      "cost": "Kos",
+      "contribution": "Untung",
+      "bestContribution": "Untung tertinggi",
+      "bestMargin": "Margin tertinggi",
+      "lowestPayment": "Bayaran terendah",
+      "mostSavings": "Jimat terbesar",
+      "meetsTarget": "Capai sasaran",
+      "additionalTx": "Transaksi tambahan",
+      "idleHint": "Tetapkan harga untuk setiap senario dan tekan Banding."
+    },
+    "localSimulation": {
+      "title": "Simulasi kempen",
+      "hint": "Berdasarkan bilangan transaksi yang boss masukkan, bukan ramalan permintaan.",
+      "transactions": "Bilangan transaksi",
+      "fixedCost": "Kos tetap kempen (RM)",
+      "calculate": "Kira simulasi",
+      "error": "Input simulasi tidak sah atau tidak dapat dikira.",
+      "revenue": "Jumlah hasil",
+      "cost": "Jumlah kos berubah",
+      "contribution": "Jumlah sumbangan",
+      "afterCost": "Selepas kos kempen",
+      "chooseOffer": "Pilih tawaran untuk dikira",
+      "selectOffer": "Pilih satu tawaran",
+      "packaging": "Pembungkusan (RM)",
+      "delivery": "Penghantaran (RM)",
+      "otherCost": "Kos lain (RM)",
+      "productChanged": "Maklumat produk berubah. Kira semula untuk hasil terkini.",
+      "chooseTier": "Pilih pakej",
+      "selectTier": "Pilih satu pakej",
+      "acceptAddOn": "Pelanggan menerima tambahan {{id}}",
+      "confirmEligibility": "Syarat pelanggan {{id}} disahkan"
+    },
+    "localErrors": {
+      "PRODUCT_NOT_FOUND": "Produk rujukan tidak ditemui. Semak draf.",
+      "PRODUCT_ARCHIVED": "Produk telah diarkibkan. Pilih produk aktif.",
+      "PRODUCT_DATA_INVALID": "Data produk rosak. Pulihkan data sebelum mengira.",
+      "PRODUCT_STORAGE_UNAVAILABLE": "Storan produk tidak tersedia.",
+      "SELECT_ALTERNATIVE_OFFER": "Pilih satu tawaran alternatif.",
+      "SELECT_INDEPENDENT_OFFER": "Pilih satu tawaran bebas.",
+      "PROMOTION_NOT_FOUND": "Jenis promosi tidak ditemui.",
+      "SCENARIO_NOT_CALCULATED": "Senario belum dapat dikira."
+    }
+  },
+  "localWorkspace": {
+    "title": "Ruang Niaga Saya",
+    "profile": "Profil perniagaan",
+    "salesGoal": "Matlamat jualan utama",
+    "optional": "Pilihan",
+    "productsPending": "Maklumat produk akan tersedia selepas migrasi produk tempatan.",
+    "migrationTitle": "Ciri ruang niaga ini sedang dipindahkan",
+    "migrationDescription": "Ciri ini masih bergantung pada pelayan lama. Ia akan kembali dalam langkah migrasi seterusnya.",
+    "selectedTemplate": "Promosi dipilih: {{template}}",
+    "browsePromotions": "Lihat idea promosi",
+    "privacyNotice": "Data peniaga dalam ruang niaga ini disimpan dalam pelayar ini. Data tidak disegerakkan secara automatik antara peranti. Mengosongkan data laman mungkin memadamkannya. Log Masuk Google tidak diperlukan; ini bukan akaun awan yang disahkan. Cadangan AI pada masa depan mungkin menghantar input yang diperlukan kepada perkhidmatan AI yang dikonfigurasi.",
+    "storageError": "Storan pelayar tidak dapat dibaca atau disimpan. Rekod sedia ada tidak ditimpa."
+  },
+  "localSettings": {
+    "description": "Urus profil perniagaan dan data pelayar tempatan.",
+    "languageHint": "Bahasa disimpan dalam pelayar ini.",
+    "storageTitle": "Storan tempatan",
+    "storageNotice": "Data perniagaan disimpan dalam pelayar ini dan tidak disegerakkan antara peranti. Mengosongkan data laman boleh memadamkannya.",
+    "productCount": "Produk disimpan",
+    "workspaceId": "ID ruang niaga",
+    "persistence": "Status storan",
+    "backupTitle": "Sandaran dan pemulihan",
+    "backupNotice": "Eksport sandaran JSON sebelum mengosongkan data pelayar. Import akan menggantikan ruang niaga dan produk selepas pengesahan.",
+    "export": "Eksport sandaran",
+    "import": "Import sandaran",
+    "exportFailed": "Data tempatan tidak dapat dieksport.",
+    "invalidBackup": "Fail sandaran tidak sah atau terlalu besar.",
+    "imported": "Sandaran dipulihkan.",
+    "importFailed": "Sandaran tidak dapat dipulihkan. Rekod sedia ada dikekalkan jika boleh.",
+    "confirmImport": "Gantikan data perniagaan tempatan?",
+    "importWarning": "Ini akan menggantikan profil perniagaan dan produk semasa. Salinan pemulihan disimpan dalam pelayar jika storan membenarkan.",
+    "exportDate": "Tarikh eksport",
+    "schemaVersion": "Versi sandaran",
+    "aboutTitle": "Perihal",
+    "status": {
+      "saved": "Disimpan secara tempatan",
+      "missing": "Belum disimpan",
+      "invalid": "Data tersimpan tidak sah",
+      "unavailable": "Storan pelayar tidak tersedia",
+      "write-failed": "Perubahan tidak disimpan"
+    },
+    "missingDraftProducts": "Draf mempunyai {{count}} rujukan produk yang tiada. Betulkan pilihan selepas import."
+  },
+  "knowledgeReferences": {
+    "title": "Inspirasi Promo.",
+    "description": "Lihat contoh promo dan sesuaikan dengan bisnes boss.",
+    "search": "Cari contoh promo",
+    "businessFilter": "Kategori bisnes",
+    "promotionFilter": "Jenis promosi",
+    "allBusinesses": "Semua bisnes",
+    "allPromotions": "Semua promosi",
+    "verifiedTitle": "Rujukan bisnes yang disahkan",
+    "noVerified": "Belum ada rujukan bisnes yang disahkan.",
+    "noVerifiedHint": "Kajian sumber awam masih menunggu semakan. Contoh di bawah hanyalah ilustrasi.",
+    "exampleTitle": "Contoh ilustrasi tempatan",
+    "exampleNotice": "Contoh rekaan untuk inspirasi. Semak kos dan syarat sebenar sebelum digunakan.",
+    "noExamples": "Tiada contoh yang sepadan.",
+    "illustrative": "Ilustrasi",
+    "usePromotion": "Guna Promo Ini",
+    "originalSource": "Sumber asal",
+    "loadError": "Data rujukan tidak dapat dimuatkan."
+  },
+  "recommendations": {
+    "title": "Cari Idea Promo.",
+    "description": "Cari promo yang sesuai dengan produk dan matlamat bisnes boss.",
+    "contextTitle": "Bisnes & Matlamat",
+    "businessType": "Jenis bisnes",
+    "salesGoal": "Matlamat jualan",
+    "products": "Pilih produk",
+    "targetMargin": "Margin sasaran minimum (%) — pilihan",
+    "budget": "Bajet promosi (RM) — pilihan",
+    "advanced": "Tetapan lanjut",
+    "allowFree": "Benarkan produk percuma",
+    "allowStack": "Benarkan gabungan promosi",
+    "confirmPair": "Saya sahkan dua produk pertama sesuai digabungkan",
+    "find": "Cari Idea Promo",
+    "unknown": "Belum diketahui",
+    "noProducts": "Belum ada produk aktif.",
+    "addProduct": "Tambah produk",
+    "productError": "Data produk tidak dapat dibaca.",
+    "loadError": "Semak input dan data tempatan, kemudian cuba lagi.",
+    "transferError": "Promo tidak dapat dipindahkan. Semak produk dan draf terkini.",
+    "startHint": "Pilih produk sebenar untuk melihat cadangan berdasarkan peraturan.",
+    "ruleBasedNotice": "Skor ialah kesesuaian berdasarkan peraturan, bukan kebarangkalian jualan. Data psikologi masih belum disahkan.",
+    "bounded": "Carian dihadkan; keputusan bukan optimum global.",
+    "emptyTitle": "Belum ada cadangan yang sesuai.",
+    "emptyHint": "Semak produk, kos, stok dan syarat kewangan. Syarat tidak dilonggarkan secara automatik.",
+    "recommended": "Cadangan",
+    "alternative": "Pilihan lain",
+    "revenue": "Harga promo",
+    "contribution": "Sumbangan",
+    "margin": "Margin",
+    "score": "Skor kesesuaian {{score}} / 100 · liputan data {{coverage}}%",
+    "why": "Kenapa promo ini sesuai?",
+    "unavailable": "Tiada data",
+    "evidenceNotice": "Tiada sumber psikologi atau kes bisnes yang disahkan setakat ini.",
+    "use": "Guna Promo Ini",
+    "excludedTitle": "Promo yang belum sesuai atau perlukan input",
+    "draftChoiceTitle": "Draf sedia ada",
+    "draftChoiceHint": "Tambah cadangan pada draf atau mulakan draf baharu. Draf sedia ada tidak akan diganti tanpa pilihan boss.",
+    "addToDraft": "Tambah ke draf",
+    "replaceDraft": "Draf baharu",
+    "dimensions": {
+      "financial": "Kewangan",
+      "objective": "Matlamat",
+      "product": "Produk",
+      "psychology": "Bukti psikologi",
+      "business": "Konteks bisnes",
+      "operational": "Operasi",
+      "reference": "Rujukan bisnes"
+    },
+    "reasons": {
+      "complementarity_unconfirmed": "Keserasian produk belum disahkan.",
+      "below_cost": "Harga di bawah kos.",
+      "minimum_contribution": "Sumbangan di bawah minimum.",
+      "below_target_margin": "Margin di bawah sasaran.",
+      "promotion_budget": "Melebihi bajet promosi.",
+      "maximum_discount": "Melebihi had diskaun.",
+      "free_products_disabled": "Produk percuma tidak dibenarkan.",
+      "stacking_disabled": "Gabungan promosi tidak dibenarkan.",
+      "insufficient_stock": "Stok tidak mencukupi.",
+      "unknown_stock": "Stok belum diketahui.",
+      "deferred_rewards_disabled": "Ganjaran tertunda tidak dibenarkan.",
+      "configuration_input_required": "Konfigurasi lanjut diperlukan.",
+      "requires_input": "Maklumat tambahan diperlukan.",
+      "conditional": "Perlu semakan lanjut.",
+      "unsupported_financial_configuration": "Model kewangan belum disokong.",
+      "promotion_budget_required": "Bajet diperlukan untuk tawaran rugi.",
+      "sales_volume_assumption_required": "Matlamat untung perlukan andaian jumlah jualan sebelum diskaun boleh dinilai.",
+      "stock_information_required": "Maklumat stok diperlukan untuk habiskan inventori.",
+      "promotion_quantity_limit_required": "Had transaksi diperlukan untuk menguatkuasakan bajet.",
+      "additional_cost": "Kos tambahan dimasukkan.",
+      "discount_exceeds_subtotal": "Diskaun melebihi jumlah belian.",
+      "duplicate_discount": "Diskaun bertindih perlu disemak.",
+      "future_tracking_required": "Rekod pelanggan diperlukan.",
+      "price_above_normal": "Harga promo melebihi harga biasa.",
+      "sample_expenditure": "Sampel percuma ialah kos promosi.",
+      "tier_selection_required": "Pilihan pakej diperlukan.",
+      "unknown_promotion": "Jenis promosi tidak dikenal pasti.",
+      "worst_case_loss": "Senario kos tertinggi boleh menyebabkan kerugian.",
+      "zero_contribution": "Sumbangan transaksi ialah sifar."
+    },
+    "chooseGoal": "Pilih matlamat jualan",
+    "savings": "Penjimatan",
+    "quantityLimit": "Had transaksi promo — perlu jika bajet ditetapkan",
+    "ruleTrace": "{{count}} peraturan calon sepadan (belum disahkan)."
+  },
+  "ai": {
+    "title": "Cadangan AI",
+    "disclosure": "Jika boss jana cadangan AI, nama produk terpilih, kos, harga, jenis bisnes, matlamat dan kekangan akan dihantar kepada penyedia AI. Tiada data dihantar sehingga boss tekan butang di bawah.",
+    "reviewNotice": "Semak semua ayat promosi sebelum digunakan. Kiraan kewangan dibuat oleh aplikasi, bukan AI.",
+    "generate": "Jana Promo AI", "cancel": "Batal", "requesting": "Meminta cadangan AI…", "copy": "Salin teks", "copyLabel": "Teks promosi", "caption": "Kapsyen media sosial", "cta": "Seruan tindakan", "details": "Syarat dan langkah", "conditions": "Syarat", "steps": "Langkah", "assumptions": "Andaian", "psychology": "Konsep pengguna", "references": "Rujukan bisnes", "warnings": "Peringatan",
+    "usage": "Token penyedia: masuk {{input}}, keluar {{output}}",
+    "fallback": "AI tidak tersedia sekarang. Cadangan berdasarkan peraturan masih boleh digunakan.",
+    "errors": { "AI_DISABLED": "AI belum diaktifkan. Cadangan berdasarkan peraturan masih boleh digunakan.", "AI_GUARD_NOT_READY": "AI belum tersedia untuk penggunaan awam.", "AI_NOT_CONFIGURED": "AI belum dikonfigurasi.", "AI_RATE_LIMITED": "Had penggunaan AI telah dicapai. Cuba lagi kemudian.", "AI_TIMEOUT": "Permintaan AI tamat masa.", "AI_INVALID_RESPONSE": "Jawapan AI tidak sah. Cadangan tempatan masih tersedia.", "AI_CANCELLED": "Permintaan dibatalkan. Permintaan yang sudah dihantar mungkin masih digunakan oleh penyedia." }
+  },
+  "promptPreview": {
+    "title": "Prompt Preview",
+    "description": "Pratonton teknikal tempatan. Tiada data dihantar ke AI.",
+    "generate": "Jana Full Prompt",
+    "copy": "Salin Full Prompt",
+    "download": "Muat turun Prompt JSON",
+    "expand": "Lihat Full Prompt",
+    "fullPrompt": "Full Prompt yang dijana",
+    "copied": "Prompt disalin.",
+    "copyFailed": "Prompt tidak dapat disalin.",
+    "staleOrInvalid": "Produk atau cadangan telah berubah. Jana semula cadangan dahulu.",
+    "estimateNotice": "Anggaran token sahaja; had model ILMU belum disahkan.",
+    "OPTIONAL_CONTEXT_REDUCED": "Konteks pilihan diringkaskan untuk mematuhi had saiz.",
+    "summary": "Versi {{version}} · {{products}} produk · {{rules}} peraturan · {{psychology}} konsep · {{references}} rujukan · {{candidates}} calon · ~{{tokens}} token"
+  }
+}

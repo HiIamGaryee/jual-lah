@@ -1,0 +1,1278 @@
+{
+  "app": {
+    "name": "Jual Lah",
+    "tagline": "Buat Promo. Kira Untung. Terus Jual."
+  },
+  "setup": {
+    "title": "Development Status",
+    "step": "Step {{step}} of {{totalSteps}}",
+    "stepTitle": "Project Foundation",
+    "frontend": "Frontend",
+    "frontendOnline": "Frontend is running",
+    "backend": "Backend",
+    "backendOnline": "Backend connected",
+    "backendOffline": "Backend unreachable",
+    "backendChecking": "Checking backend connection...",
+    "database": "Database",
+    "databaseConnected": "MongoDB connected",
+    "databaseDisconnected": "MongoDB disconnected",
+    "databaseConnecting": "MongoDB connecting",
+    "databaseUnconfigured": "MongoDB not configured",
+    "devPreview": "Development preview — final design arrives in a later step."
+  },
+  "common": {
+    "language": "Language",
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "deleteConfirmation": "Are you sure? This action cannot be undone.",
+    "deleted": "Product deleted",
+    "saveFailed": "Connection failed",
+    "tryAgain": "Please try again",
+    "generating": "Generating recommendations",
+    "saved": "Product saved",
+    "priceTooLow": "Promotional price is too low",
+    "showcaseTitle": "Design System",
+    "showcaseBadge": "Development Only",
+    "devDataNotice": "All financial information on this page is development demonstration data — not real results.",
+    "carouselLabel": "Card examples",
+    "dialogTitle": "Dialog Example",
+    "dialogBody": "Centered dialog on large screens, bottom sheet on mobile.",
+    "openDialog": "Open Dialog",
+    "openSheet": "Open Bottom Sheet",
+    "confirmDelete": "Delete Product",
+    "deleteProduct": "Delete the sample product?",
+    "languageChanged": "Language changed",
+    "toastDemo": "Toast",
+    "fieldsTitle": "Form Fields",
+    "sampleProductName": "Nasi Lemak Wrap",
+    "samplePromoTitle": "Breakfast Combo Deal",
+    "samplePromoDesc": "Buy two breakfast sets together and save more.",
+    "retryHint": "Please try again."
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you are looking for does not exist or has been moved.",
+    "backHome": "Back to Home"
+  },
+  "member": {
+    "devPreviewBadge": "Development Preview",
+    "devPreviewNotice": "This member layout is still under development. Google sign-in arrives in Step 04.",
+    "comingSoon": "Coming soon",
+    "nav": {
+      "home": "Home",
+      "products": "My Products",
+      "promotions": "Promotion Ideas",
+      "builder": "Promotion Builder",
+      "recommendations": "AI Recommendations",
+      "references": "Business References",
+      "profit": "Profit Simulator",
+      "compare": "Promotion Comparison",
+      "poster": "Poster Maker",
+      "saved": "Saved Promotions",
+      "settings": "Settings",
+      "return": "Return to Public Website"
+    },
+    "workspaceTitle": "Business workspace",
+    "group": {
+      "workspace": "Workspace",
+      "account": "Business"
+    },
+    "home": {
+      "greeting": "Welcome, {{name}}!",
+      "heading": "What are you selling today?",
+      "headingWithBusiness": "{{business}}",
+      "heroEyebrow": "GET STARTED",
+      "heroTitle": "Build a new promotion.",
+      "heroDesc": "Attractive ideas, worthwhile pricing.",
+      "heroCta": "Build Promo"
+    },
+    "summary": {
+      "products": "My Products",
+      "saved": "Saved Promotions",
+      "modulePending": "This module will be available soon.",
+      "viewProducts": "View Products",
+      "viewSaved": "View Promotions"
+    },
+    "objectives": {
+      "title": "What's your target, boss?",
+      "sellMore": "Sell More",
+      "sellMoreDesc": "Add sales",
+      "clearStock": "Clear Stock",
+      "clearStockDesc": "Reduce balance",
+      "attract": "Attract Customers",
+      "attractDesc": "New customers",
+      "moreProfit": "More Profit",
+      "moreProfitDesc": "Protect margin",
+      "pendingNote": "Rule-based promotion ideas are available now. AI suggestions remain a Step 12 feature.",
+      "goal_increase_sales_volume": "Sell More",
+      "goal_clear_inventory": "Clear Stock",
+      "goal_attract_new_customers": "Attract Customers",
+      "goal_increase_profit": "More Profit"
+    },
+    "ideasPreview": {
+      "title": "Promotion Ideas",
+      "viewAll": "View All",
+      "libraryNote": "Introductory concepts. The full 30-promotion library arrives in Step 07.",
+      "libraryNoteFull": "From the full 30-promotion library."
+    },
+    "productsPreview": {
+      "title": "My Products",
+      "pendingTitle": "Product module not ready yet",
+      "pendingDesc": "Your real products will appear here. Product management is implemented in Step 06.",
+      "addProduct": "Add Product",
+      "emptyTitle": "No products yet.",
+      "emptyDesc": "Add your first product to start building promotions."
+    },
+    "savedPreview": {
+      "title": "My Promotions",
+      "pendingDesc": "Saved promotions will appear here once the saved module is implemented (Step 13)."
+    },
+    "help": {
+      "title": "New here?",
+      "description": "Add products and pick a promotion type that fits your business.",
+      "addProducts": "Add Products",
+      "viewIdeas": "View Promotion Ideas",
+      "backToDemo": "To Public Demo",
+      "dismiss": "Dismiss help"
+    },
+    "sidebar": {
+      "collapse": "Collapse menu",
+      "expand": "Expand menu",
+      "accountLabel": "Your account"
+    },
+    "modulePending": "This module is implemented in a later step.",
+    "recommendations": {
+      "goalSaved": "Target selected: {{goal}}. It will be used when suggestions become available.",
+      "noGoal": "Pick a target from the homepage to pre-fill the suggestion form.",
+      "pendingNote": "AI suggestions require ILMU AI integration (Step 12)."
+    },
+    "builder": {
+      "templateSelected": "Template selected: {{id}}. It will be used when the builder is ready.",
+      "noTemplate": "Pick a promotion type from the library to start.",
+      "pendingNote": "The Promotion Builder is implemented in Step 08."
+    }
+  },
+  "public": {
+    "loginTitle": "Sign in with Google",
+    "loginComingSoon": "Google sign-in will be implemented in Step 04.",
+    "privacyTitle": "Privacy Policy",
+    "privacyBody": "The full privacy policy will be published before production launch.",
+    "termsTitle": "Terms and Conditions",
+    "termsBody": "The full terms and conditions will be published before production launch.",
+    "aboutTitle": "About Jual Lah!",
+    "nav": {
+      "about": "About",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "login": "Sign In"
+    }
+  },
+  "promotionTypes": {
+    "combo": "Buy together, save more",
+    "bogo": "Buy one, get one free",
+    "addon": "Add an item at a special price",
+    "bulk": "Buy more, pay less per unit",
+    "gift": "Get a free gift with purchase"
+  },
+  "financial": {
+    "price": "Price",
+    "cost": "Cost",
+    "profit": "Profit",
+    "margin": "Margin",
+    "savings": "Saved",
+    "belowTarget": "below target",
+    "lowMargin": "Low margin"
+  },
+  "landing": {
+    "nav": {
+      "features": "Features",
+      "howItWorks": "How It Works",
+      "promotionIdeas": "Promotion Ideas",
+      "aboutUs": "About Us",
+      "startCta": "Get Started",
+      "tryDemo": "Try Demo"
+    },
+    "hero": {
+      "eyebrow": "FOR MALAYSIAN SMALL MERCHANTS",
+      "titleLine1": "Want to sell",
+      "titleLine2": "more?",
+      "description": "Create attractive promotions, check your profit and sell with confidence. All in one place.",
+      "primaryCta": "Make a Promotion",
+      "secondaryCta": "See How It Works",
+      "supportLine": "No more headaches over promo pricing.",
+      "promoCardLabel": "Promotion",
+      "comboName": "Combo Deal",
+      "comboItems": "Nasi Lemak + Iced Tea",
+      "profitLabel": "Profit / set",
+      "marginLabel": "Margin",
+      "exampleLabel": "Example figures"
+    },
+    "problem": {
+      "eyebrow": "MERCHANT PROBLEMS",
+      "title": "Want a promo, but afraid of losing money?",
+      "description": "Sometimes a price looks attractive to customers, but may not be worthwhile for the merchant.",
+      "one": "Don't know what promo to make.",
+      "oneDesc": "So many promotion types, but it's hard to pick one that suits your own products.",
+      "two": "Unsure how much profit is left.",
+      "twoDesc": "The price came down, but product costs stay the same.",
+      "three": "Sell more, not just cheaper.",
+      "threeDesc": "Merchants need ideas that attract customers without ignoring profit."
+    },
+    "features": {
+      "eyebrow": "WHAT CAN IT DO?",
+      "titleLine1": "Small business.",
+      "titleLine2": "Big ideas.",
+      "description": "Everything a boss needs to build promotions with confidence.",
+      "builder": "Build Promotions.",
+      "builderDesc": "Combine products, pick a promo type and set your own price.",
+      "builderCta": "Try It Now",
+      "addPromo": "Add Promo",
+      "profit": "Check Profit.",
+      "profitDesc": "Review cost, selling price and margin before deciding.",
+      "ai": "Ideas for the Boss.",
+      "aiDesc": "Get promotion suggestions based on your products and sales goals.",
+      "aiEyebrow": "IN PLANNING",
+      "aiCard1": "Combo Deal — match products",
+      "aiCard2": "Buy 1 Free 1 — attract customers",
+      "aiCard3": "Tiered pricing — more options",
+      "aiPlannedNote": "AI suggestions will be available once integration is complete (Step 12).",
+      "ideas": "Many Ways to Sell.",
+      "ideasDesc": "Choose from many promotion types suited to small businesses.",
+      "references": "See What Others Do.",
+      "referencesDesc": "Get inspiration from promotion examples that fit your business.",
+      "poster": "Make Posters. Start Selling.",
+      "posterDesc": "Turn promotion ideas into materials you can share with customers.",
+      "exampleLabel": "Example",
+      "comboName": "Combo Deal"
+    },
+    "how": {
+      "eyebrow": "EASY",
+      "titleLine1": "3 steps.",
+      "titleLine2": "Start right away.",
+      "stepOne": "Add Products",
+      "stepOneDesc": "Add product names, costs and selling prices.",
+      "stepTwo": "Pick a Promo",
+      "stepTwoDesc": "Choose a promotion type or get a suitable suggestion.",
+      "stepThree": "Check & Sell",
+      "stepThreeDesc": "Review profit, pick your price and start selling.",
+      "cta": "Give It a Try"
+    },
+    "stepVisual": {
+      "cost": "Cost",
+      "price": "Price",
+      "contribution": "Profit"
+    },
+    "demo": {
+      "eyebrow": "LIVE CALCULATION",
+      "title": "Try the math yourself.",
+      "description": "See how much profit your promo price makes.",
+      "products": {
+        "nasiLemak": "Nasi Lemak",
+        "tehAis": "Iced Tea",
+        "karipap": "Curry Puff"
+      },
+      "costLabel": "Cost:",
+      "priceLabel": "Price:",
+      "quantityLabel": "Quantity",
+      "promoPriceLabel": "Promo price (RM)",
+      "promoPriceHint": "Selling price for one promo set.",
+      "extraCostLabel": "Extra cost (RM)",
+      "extraCostHint": "E.g. packaging, sauce, containers.",
+      "targetMarginLabel": "Target margin (%)",
+      "targetMarginHint": "The minimum margin you want to hit.",
+      "reset": "Reset",
+      "contributionLabel": "Profit / promotion",
+      "originalPrice": "Normal price (combined)",
+      "totalCost": "Total cost",
+      "breakEven": "Break-even price",
+      "targetPrice": "Minimum target price",
+      "savings": "Customer savings",
+      "savingsNegative": "Promo price is higher than the normal price",
+      "status": {
+        "noSelection": "Select at least one product to start calculating.",
+        "belowCost": "Promo price is below cost.",
+        "belowTarget": "Margin has not reached the target.",
+        "onTarget": "Promo price meets the target margin."
+      },
+      "disclaimer": "This estimate is based only on the costs you enter. Rent, workers and other expenses may not be included."
+    },
+    "promotions": {
+      "eyebrow": "PROMOTION IDEAS",
+      "title": "Not just discounts.",
+      "description": "There are many ways to make customers more interested in your products.",
+      "carouselLabel": "Promotion ideas",
+      "exampleLabel": "Example",
+      "goalLabel": "Goal",
+      "moreLabel": "See more",
+      "ideaLabel": "Idea",
+      "dialogNote": "This is an introductory concept. Full rules will be available in the member app.",
+      "dialogCta": "Sign Up",
+      "combo": "Combo Deal",
+      "comboDesc": "Sell several products together at a better price.",
+      "comboExample": "Nasi Lemak + Iced Tea",
+      "comboGoal": "Raise value per sale",
+      "bogo": "Buy 1 Free 1",
+      "bogoDesc": "Buy one, get one free.",
+      "bogoExample": "Buy 1 curry puff, get 1 free",
+      "bogoGoal": "Move stock faster",
+      "addon": "Cheap Add-on",
+      "addonDesc": "Add another item at a special price.",
+      "addonExample": "+Iced tea for RM1.50",
+      "addonGoal": "Raise average spend",
+      "bulk": "Buy More, Save",
+      "bulkDesc": "Buy more, pay less per unit.",
+      "bulkExample": "3 pieces for RM10",
+      "bulkGoal": "Sell higher quantities",
+      "gift": "Free Gift",
+      "giftDesc": "Get a gift with purchase.",
+      "giftExample": "Free sticker set",
+      "giftGoal": "Catch customer attention",
+      "limited": "Limited Promo",
+      "limitedDesc": "A genuine limited-time offer.",
+      "limitedExample": "Fridays only",
+      "limitedGoal": "Create urgency",
+      "duo": "Duo Set",
+      "duoDesc": "A package suited for two people.",
+      "duoExample": "Duo set RM12",
+      "duoGoal": "Attract sharing customers",
+      "tiered": "Tiered Pricing",
+      "tieredDesc": "Small, medium and large size options.",
+      "tieredExample": "Small/Medium/Large",
+      "tieredGoal": "Give customers options"
+    },
+    "ai": {
+      "eyebrow": "SMART BEHIND THE SCENES",
+      "titleLine1": "Better-fitting ideas.",
+      "titleLine2": "Not guesswork.",
+      "description": "Jual Lah is designed to understand your products, costs and sales goals before suggesting suitable promotions.",
+      "supporting": "Suggestions will draw on purchase psychology knowledge, promotion rules and ILMU AI.",
+      "plannedNote": "The AI architecture is being planned — knowledge collection (Step 10), decision engine (Step 11) and ILMU AI integration (Step 12).",
+      "pipelineLabel": "Promotion suggestion flow",
+      "pipeline": {
+        "products": "Your Products",
+        "rules": "Smart Rules",
+        "ilmu": "ILMU AI",
+        "suggestions": "Promotion Suggestions",
+        "profitCheck": "Profit Check"
+      }
+    },
+    "merchants": {
+      "eyebrow": "MADE FOR SMALL BOSSES",
+      "title": "Whatever you sell.",
+      "description": "Jual Lah suits many kinds of small Malaysian businesses.",
+      "categories": {
+        "pasarMalam": "Night Market",
+        "gerai": "Food Stall",
+        "bakery": "Home Bakery",
+        "kuih": "Kuih Seller",
+        "minuman": "Beverages",
+        "runcit": "Corner Shop",
+        "aksesori": "Accessories",
+        "online": "Online Seller"
+      }
+    },
+    "about": {
+      "eyebrow": "OUR STORY",
+      "titleLine1": "Small tools.",
+      "titleLine2": "Real impact.",
+      "description": "Jual Lah is a project built to explore how practical technology can help Malaysian small traders make better promotion decisions.",
+      "context": "Built as an ILMUcode: Jom Bina project.",
+      "cta": "About Us"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Got questions, boss?",
+      "whatIs": {
+        "question": "What is Jual Lah?",
+        "answer": "Jual Lah is a tool to help small traders create promotions and check the financial impact of their offers."
+      },
+      "whoFor": {
+        "question": "Who can use Jual Lah?",
+        "answer": "It is designed for Malaysian small traders, food stalls, home businesses and small retail sellers."
+      },
+      "needMarketing": {
+        "question": "Do I need marketing skills?",
+        "answer": "No. The interface is designed around simple product information and sales goals."
+      },
+      "howProfit": {
+        "question": "How is profit calculated?",
+        "answer": "The system subtracts entered costs from the promotional selling price. Other business expenses must be included where relevant."
+      },
+      "guaranteedSales": {
+        "question": "Will my sales definitely increase?",
+        "answer": "No. Promotion effectiveness depends on customers, products, pricing, competition and other business conditions."
+      },
+      "mobile": {
+        "question": "Can I use it on my phone?",
+        "answer": "Yes. The website is designed for mobile, tablet and desktop use."
+      },
+      "needAccount": {
+        "question": "Do I need an account?",
+        "answer": "The public demo can be used without an account. Personal products and saved promotions will use the member account system."
+      },
+      "aiQuestion": {
+        "question": "Does Jual Lah use AI?",
+        "answer": "ILMU AI integration is planned to provide contextual promotion recommendations, supported by structured knowledge and financial validation."
+      }
+    },
+    "finalCta": {
+      "titleLine1": "Ready, boss?",
+      "description": "Make more attractive promotions without forgetting to count profit.",
+      "secondaryCta": "Try the Demo"
+    },
+    "footer": {
+      "tagline": "Buat Promo. Kira Untung. Terus Jual.",
+      "description": "A promotion planning and profit-checking tool for Malaysian small traders.",
+      "productColumn": "Product",
+      "aboutColumn": "About",
+      "legalColumn": "Legal",
+      "projectContext": "An ILMUcode: Jom Bina project.",
+      "privacy": "Privacy Policy",
+      "terms": "Terms and Conditions",
+      "madeFor": "Made for Malaysian small traders.",
+      "bottomNote": "Profit kept in check."
+    }
+  },
+  "auth": {
+    "brandEyebrow": "FOR MALAYSIAN MERCHANTS",
+    "brandTitleLine1": "Small business.",
+    "brandTitleLine2": "Big dreams.",
+    "heading": "Hi, boss!",
+    "description": "Sign in and let's build your first promotion.",
+    "loadingSdk": "Preparing Google sign-in...",
+    "verifying": "Verifying your account",
+    "sdkError": "Google sign-in could not be loaded.",
+    "notConfiguredHint": "Google sign-in is not configured for this environment yet.",
+    "authUnavailable": "Authentication unavailable",
+    "dbUnavailable": "The database is currently unavailable.",
+    "invalidCredential": "Invalid Google account. Please try again.",
+    "sessionExpired": "Session expired. Please sign in again.",
+    "accountDisabled": "This account has been disabled.",
+    "rateLimited": "Too many attempts. Please try again later.",
+    "network": "Connection failed. Check your internet.",
+    "popupClosed": "The sign-in window was closed before finishing.",
+    "generic": "Sign-in was unsuccessful. Please try again.",
+    "agreePrefix": "By signing in, you agree to our",
+    "backHome": "Back to homepage",
+    "welcomeNew": "Welcome to Jual Lah!",
+    "welcomeBack": "Welcome back, boss!",
+    "welcomeTitle": "Hi, {{name}}!",
+    "bossFallback": "boss",
+    "accountMenu": "Account menu",
+    "myAccount": "My Account",
+    "logout": "Sign out",
+    "logoutSuccess": "You have signed out.",
+    "logoutUnconfirmed": "Signed out on this device, but server revocation could not be confirmed.",
+    "homeUnderConstruction": "The full dashboard arrives in a later step. Your products and promotions will be securely stored under this account."
+  },
+  "privacyPage": {
+    "intro": "This policy describes implemented functionality. Full legal content will be completed before public launch (see Step 15).",
+    "sections": [
+      {
+        "headingKey": "h1",
+        "bodyKey": "b1"
+      },
+      {
+        "headingKey": "h2",
+        "bodyKey": "b2"
+      },
+      {
+        "headingKey": "h3",
+        "bodyKey": "b3"
+      },
+      {
+        "headingKey": "h4",
+        "bodyKey": "b4"
+      },
+      {
+        "headingKey": "h5",
+        "bodyKey": "b5"
+      },
+      {
+        "headingKey": "h6",
+        "bodyKey": "b6"
+      }
+    ],
+    "h1": "Local workspace",
+    "b1": "Google Login is not required. This workspace is local to this browser and is not an authenticated cloud account.",
+    "h2": "Business information",
+    "b2": "The business name, category and onboarding choices you enter are stored in this browser. They are not automatically synchronized between devices.",
+    "h3": "Preferences",
+    "b3": "Language and layout preferences are stored in this browser.",
+    "h6": "AI recommendations",
+    "b6": "If you choose Generate AI Promotion, selected product details including costs and prices, business category, goal and constraints are sent through a secure function to the configured AI provider. The provider may process or retain data under its own terms. Local rule-based recommendations do not send this data.",
+    "h4": "Site data",
+    "b4": "Clearing browser site data may remove local records. Keep a backup of important information.",
+    "h5": "Local backups",
+    "b5": "You can export a JSON backup containing your business profile, products and language preference. The file is generated in your browser and is not uploaded. Importing a backup replaces local records after confirmation."
+  },
+  "termsPage": {
+    "intro": "These terms describe implemented functionality. Full terms will be completed before public launch.",
+    "sections": [
+      {
+        "headingKey": "h1",
+        "bodyKey": "b1"
+      },
+      {
+        "headingKey": "h2",
+        "bodyKey": "b2"
+      },
+      {
+        "headingKey": "h3",
+        "bodyKey": "b3"
+      },
+      {
+        "headingKey": "h4",
+        "bodyKey": "b4"
+      }
+    ],
+    "h1": "The service",
+    "b1": "Jual Lah is a promotion planning and profit-checking tool for small traders. Figures in the public demo and landing page are examples, not guarantees of results.",
+    "h2": "Local workspace",
+    "b2": "This local workspace is available without Google Login. Protect access to your device and browser data.",
+    "h3": "Financial calculations",
+    "b3": "All profit calculations are based only on the costs you enter. Other business expenses (rent, workers, utilities) may not be included.",
+    "h4": "Availability and AI",
+    "b4": "Local records may be lost when site data is cleared. AI suggestions are not active yet. The service is provided as-is without warranty."
+  },
+  "onboarding": {
+    "title": "Let's know your business.",
+    "subtitle": "So we can suggest promotions that fit you better.",
+    "businessName": "Business Name",
+    "businessNamePlaceholder": "E.g. Kak Siti's Stall",
+    "optionalHint": "Optional — leave empty if you have no business name.",
+    "categoryLabel": "What do you sell, boss?",
+    "skip": "Skip",
+    "save": "Save",
+    "bossFallback": "boss"
+  },
+  "categories": {
+    "food": "Food",
+    "beverage": "Beverages",
+    "bakery": "Bakery & Kuih",
+    "clothing": "Clothing",
+    "accessories": "Accessories",
+    "grocery": "Grocery",
+    "beauty": "Beauty",
+    "handmade": "Handmade",
+    "services": "Services",
+    "other": "Other"
+  },
+  "settings": {
+    "eyebrow": "ACCOUNT",
+    "title": "Settings",
+    "description": "Update your profile information and account preferences.",
+    "profileSection": "Profile",
+    "displayName": "Display name",
+    "businessName": "Business name",
+    "save": "Save",
+    "reset": "Reset",
+    "saved": "Settings saved.",
+    "saveFailed": "Settings failed to save. Please try again.",
+    "preferencesSection": "Preferences",
+    "languageHint": "Language is saved to your account and used across your devices.",
+    "languageSaved": "Language updated.",
+    "language_ms": "Bahasa Melayu",
+    "language_en": "English",
+    "language_zh": "中文",
+    "readOnlySection": "Fixed information",
+    "email": "Email",
+    "googleId": "Google account",
+    "managedByGoogle": "Verified by Google",
+    "accountCreated": "Account created"
+  },
+  "products": {
+    "title": "My Products",
+    "description": "Manage all your business products and prices here.",
+    "addCta": "Add Product",
+    "archivedBadge": "Archived",
+    "searchLabel": "Search products",
+    "searchPlaceholder": "Search products...",
+    "sortLabel": "Sort",
+    "allCategories": "All",
+    "summary": {
+      "totalActive": "Total Products",
+      "categories": "Categories",
+      "totalSaved": "Saved Products",
+      "unavailable": "Unavailable"
+    },
+    "statusTabs": {
+      "label": "Product status",
+      "active": "Active",
+      "archived": "Archived"
+    },
+    "categoryFiltersLabel": "Filter categories",
+    "sorts": {
+      "sortNewest": "Newest",
+      "sortOldest": "Oldest",
+      "sortNameAsc": "Name A–Z",
+      "sortNameDesc": "Name Z–A",
+      "sortPriceLow": "Price: low to high",
+      "sortPriceHigh": "Price: high to low",
+      "sortProfitHigh": "Highest profit"
+    },
+    "units": {
+      "unit": "unit",
+      "piece": "piece",
+      "pack": "pack",
+      "set": "set",
+      "cup": "cup",
+      "bottle": "bottle",
+      "box": "box",
+      "kg": "kg",
+      "gram": "gram",
+      "litre": "litre",
+      "service": "service"
+    },
+    "card": {
+      "cost": "Cost",
+      "price": "Price",
+      "profit": "Profit",
+      "margin": "Margin",
+      "marginUnavailable": "Margin unavailable",
+      "belowCost": "Warning: this product sells below cost.",
+      "breakEven": "Selling price equals cost.",
+      "stock": "Stock"
+    },
+    "form": {
+      "addTitle": "Add Product",
+      "editTitle": "Edit Product",
+      "description": "Enter your product details.",
+      "sectionDetails": "Product Details",
+      "sectionPricing": "Pricing",
+      "sectionExtra": "Extra (Optional)",
+      "name": "Product Name",
+      "namePlaceholder": "E.g. Kopi Susu",
+      "category": "Category",
+      "unit": "Product Unit",
+      "cost": "Cost Per Unit (RM)",
+      "costHint": "How much does one unit cost to make or buy?",
+      "price": "Selling Price Per Unit (RM)",
+      "priceHint": "How much do you charge customers?",
+      "stock": "Available Stock (Optional)",
+      "stockPlaceholder": "E.g. 50",
+      "stockHint": "An estimate for future stock-clearance promotions.",
+      "descriptionLabel": "Notes (Optional)",
+      "descriptionPlaceholder": "E.g. Kopi susu with Melaka sugar.",
+      "costPreview": "Cost per unit",
+      "pricePreview": "Selling price",
+      "profitPreview": "Profit per unit",
+      "marginPreview": "Profit margin",
+      "hintProfit": "This product makes a profit.",
+      "hintBreakEven": "Selling price equals cost.",
+      "hintLoss": "Warning: this product sells below cost.",
+      "hintZeroPrice": "Margin unavailable.",
+      "saveNew": "Save Product",
+      "saveEdit": "Save Changes"
+    },
+    "validation": {
+      "REQUIRED": "Product name is required.",
+      "TOO_LONG": "Too long.",
+      "INVALID": "Invalid value."
+    },
+    "actions": {
+      "menuLabel": "Actions for {{name}}",
+      "edit": "Edit",
+      "archive": "Archive",
+      "restore": "Restore",
+      "delete": "Delete"
+    },
+    "detail": {
+      "cost": "Cost per unit",
+      "price": "Selling price per unit",
+      "profit": "Profit per unit",
+      "margin": "Profit margin",
+      "unit": "Unit",
+      "stock": "Available stock",
+      "description": "Notes",
+      "created": "Created",
+      "updated": "Last updated"
+    },
+    "delete": {
+      "title": "Delete Product?",
+      "description": "This product will be removed from your product list.",
+      "confirm": "Delete Product"
+    },
+    "empty": {
+      "title": "No products yet.",
+      "description": "Add your first product to start building promotions.",
+      "noResults": "No products found.",
+      "clearSearch": "Clear search",
+      "noArchived": "No archived products."
+    },
+    "pagination": {
+      "prev": "Previous",
+      "next": "Next"
+    },
+    "errors": {
+      "loadFailed": "Could not load products.",
+      "saveFailed": "Failed to save the product. Please try again."
+    },
+    "notifications": {
+      "created": "Product saved.",
+      "updated": "Product updated.",
+      "deleted": "Product deleted.",
+      "archived": "Product archived.",
+      "restored": "Product restored.",
+      "actionFailed": "Action failed. Please try again.",
+      "deleteFailed": "Failed to delete the product. Please try again."
+    }
+  },
+  "promotionCategories": {
+    "bundle": "Package",
+    "quantity": "Quantity",
+    "discount": "Discount",
+    "gift": "Free Gift",
+    "time_based": "Time-based",
+    "customer_acquisition": "Customer Acquisition",
+    "retention": "Retention",
+    "upgrade": "Upgrade",
+    "seasonal": "Seasonal",
+    "custom_selection": "Custom Selection"
+  },
+  "promotions": {
+    "eyebrow": "IDEAS FOR YOUR BUSINESS",
+    "title": "Promotion Ideas.",
+    "description": "Pick one. Adapt it to your business. Start selling.",
+    "searchLabel": "Search promotion types",
+    "searchPlaceholder": "Search promotion types...",
+    "featuredTitle": "Not just discounts.",
+    "featuredDesc": "Find new ways to attract customers.",
+    "featuredForBusiness": "Suits {{business}}: {{name}}",
+    "featuredCta": "View This Promotion",
+    "goalFilterTitle": "Sales Objective",
+    "categoryFilterTitle": "Promotion Type",
+    "businessFilterTitle": "Business Type",
+    "allCategories": "All",
+    "allBusinesses": "All Businesses",
+    "useMyBusiness": "Filter by my business ({{business}})",
+    "resultCount": "{{count}} promotion ideas",
+    "resetFilters": "Reset Filters",
+    "goals": {
+      "all": "All",
+      "goalSellMore": "Sell More",
+      "goalAov": "Increase Basket Value",
+      "goalAttract": "Attract New Customers",
+      "goalClearStock": "Clear Stock",
+      "goalProfit": "More Profit",
+      "goalRepeat": "Repeat Customers"
+    },
+    "card": {
+      "exampleLabel": "Example",
+      "viewLabel": "View Details"
+    },
+    "empty": {
+      "noResults": "No promotions found.",
+      "hint": "Try changing the search or filters."
+    },
+    "errors": {
+      "loadFailed": "Could not load promotion ideas."
+    },
+    "detail": {
+      "loading": "Loading promotion...",
+      "backToLibrary": "Back to Promotion Ideas",
+      "notFoundTitle": "Promotion not found",
+      "notFoundDesc": "This promotion link is invalid or has moved.",
+      "guideTitle": "Quick Guide",
+      "whatIsIt": "What is this promotion?",
+      "whenToUse": "When is it suitable?",
+      "howToDo": "How to do it?",
+      "examplesTitle": "Example Offers",
+      "promoPrice": "Promo Price",
+      "exampleDisclaimer": "These examples are illustrations — not actual merchant results.",
+      "cautionsTitle": "What to watch out for",
+      "trackingNote": "This promotion needs manual tracking by you — the app does not yet track redemption automatically.",
+      "psychologyTitle": "Why might this attract customers?",
+      "psychologyLimitation": "Limitation",
+      "psychologyEvidence": "Evidence status",
+      "psychologyPendingNote": "Psychology mappings are still preliminary. Real research references arrive after the Step 10 review.",
+      "referencesPending": "Real business references are not yet available — added after verified case collection.",
+      "relatedTitle": "Related Ideas",
+      "relatedNote": "Suggestions based on shared traits — not a guarantee they can be combined.",
+      "useCtaTitle": "Ready to use {{name}}?",
+      "useCtaDesc": "Bring this promotion into the Promotion Builder to pick your products and prices.",
+      "useCta": "Use This Promotion",
+      "builderPendingNote": "The Promotion Builder arrives in Step 08.",
+      "suitableBusinesses": "Suitable for",
+      "yourBusiness": "Your business"
+    }
+  },
+  "psychologyCandidates": {
+    "anchoring_effect": "Anchoring Effect",
+    "zero_price_effect": "Zero Price Effect",
+    "quantity_anchoring": "Quantity Anchoring",
+    "choice_and_autonomy": "Choice & Autonomy",
+    "mental_accounting": "Mental Accounting",
+    "time_limited_offers": "Time-limited Offers",
+    "temporal_incentives": "Temporal Incentives",
+    "genuine_scarcity": "Genuine Scarcity",
+    "group_consumption_context": "Group Consumption",
+    "price_sensitivity": "Price Sensitivity",
+    "goal_gradient_effect": "Goal Gradient",
+    "trial_incentives": "Trial Incentives",
+    "future_purchase_incentives": "Return Incentives",
+    "social_influence": "Social Influence",
+    "curiosity_and_uncertainty": "Curiosity",
+    "perceived_risk_reduction": "Risk Reduction",
+    "product_trial_and_reciprocity": "Trial & Reciprocity",
+    "relative_value": "Relative Value",
+    "complementarity": "Complementarity",
+    "contextual_relevance": "Contextual Relevance",
+    "social_consumption": "Social Consumption",
+    "spending_thresholds": "Spending Thresholds",
+    "scarcity_effect": "Scarcity Effect",
+    "decision_simplicity": "Decision Simplicity",
+    "compromise_effect": "Compromise Effect"
+  },
+  "evidenceStatus": {
+    "pending_review": "Pending review",
+    "provisional": "Preliminary",
+    "verified": "Verified"
+  },
+  "builder": {
+    "eyebrow": "BUILD PROMO",
+    "title": "Build Promo.",
+    "description": "Combine ideas. Create your own offers.",
+    "loading": "Preparing the builder...",
+    "addCta": "Add Promo",
+    "limitReached": "Maximum of 10 promotion blocks per campaign.",
+    "empty": {
+      "title": "No promotions yet.",
+      "hint": "Add your first promotion to start."
+    },
+    "campaign": {
+      "name": "Promo Name",
+      "namePlaceholder": "E.g. Evening Combo Deal",
+      "goal": "What is your target?",
+      "description": "Promo Notes",
+      "start": "Start date",
+      "end": "End date",
+      "periodHint": "This period only describes the offer — it does not activate automatically."
+    },
+    "combination": {
+      "title": "Combination mode",
+      "modeIndependent": "Independent Offers",
+      "modeIndependentDesc": "Each promotion runs separately.",
+      "modeCombined": "Combined Offer",
+      "modeCombinedDesc": "Multiple promotions on one purchase (requires review).",
+      "modeAlternative": "Customer Picks One",
+      "modeAlternativeDesc": "The customer can use only one promotion."
+    },
+    "selector": {
+      "title": "Add Promo",
+      "description": "Pick a promotion type for your campaign.",
+      "searchLabel": "Search promotion types",
+      "searchPlaceholder": "Search promotion types..."
+    },
+    "fields": {
+      "quantity": "Quantity",
+      "addProduct": "Add Product",
+      "removeProduct": "Remove {{name}}",
+      "until": "Until",
+      "selectOption": "Select...",
+      "tiersHint": "Configure packages via the tiered package fields."
+    },
+    "products": {
+      "searchLabel": "Search products",
+      "searchPlaceholder": "Search products...",
+      "cost": "Cost",
+      "price": "Price",
+      "selected": "Selected",
+      "noMatch": "No matching products.",
+      "empty": "No products added yet.",
+      "addProduct": "Add Product",
+      "loadFailed": "Could not load products."
+    },
+    "status": {
+      "complete": "Complete",
+      "incomplete": "Incomplete",
+      "needsReview": "Needs Review"
+    },
+    "blocks": {
+      "moveUp": "Move {{name}} up",
+      "moveDown": "Move {{name}} down",
+      "duplicate": "Duplicate {{name}}",
+      "remove": "Remove {{name}}",
+      "trackingNote": "This promotion needs manual tracking by you — the app does not yet track redemption automatically."
+    },
+    "conflicts": {
+      "emptySelection": "Empty product selection in this block.",
+      "zeroQuantity": "Zero reward quantity in this block.",
+      "conflictingPrices": "The same product has two different fixed prices.",
+      "duplicateDiscount": "Duplicate discount on the same product.",
+      "notStackableCombined": "This promotion cannot be combined in combined mode.",
+      "requiresReview": "This combination requires review.",
+      "dateOutsideCampaign": "A block date falls outside the campaign period."
+    },
+    "summary": {
+      "title": "Campaign Summary",
+      "name": "Name",
+      "goal": "Target",
+      "blocks": "Promotions",
+      "products": "Products",
+      "incomplete": "Incomplete",
+      "compatibility": "Compatibility",
+      "requiresReview": "Requires review",
+      "ok": "OK",
+      "readyNote": "The promotion setup can be sent for profit checking."
+    },
+    "cta": {
+      "checkProfit": "Check Profit",
+      "incomplete": "Some fields are incomplete. Complete them before continuing.",
+      "pending": "Profit checking arrives in Step 09.",
+      "pendingNote": "Profit has not been checked."
+    },
+    "validation": {
+      "REQUIRED": "This field is required.",
+      "TOO_LONG": "Too long.",
+      "NO_BLOCKS": "Add at least one promotion.",
+      "TOO_MANY_BLOCKS": "Limit of 10 promotion blocks.",
+      "DATE_ORDER": "The end date cannot be earlier than the start date."
+    },
+    "localDraft": {
+      "saved": "Draft saved on this device",
+      "unsaved": "Unsaved changes",
+      "error": "Draft could not be saved",
+      "invalid": "Local draft is damaged",
+      "invalidHint": "Original data has been preserved. Save a storage copy before starting a new draft.",
+      "saveError": "Draft could not be saved.",
+      "replaceConfirmation": "Replace the current draft? Unexported changes will be lost.",
+      "newDraft": "New draft",
+      "incomingTitle": "Promotion selected",
+      "incomingDescription": "Add this promotion to the current draft or start a new draft.",
+      "addToDraft": "Add to draft",
+      "startNew": "Start new draft"
+    },
+    "packageTiers": {
+      "label": "Package name",
+      "price": "Package price (RM)",
+      "remove": "Remove package",
+      "add": "Add package"
+    }
+  },
+  "profit": {
+    "disclaimer": "Profit estimate based on entered costs. Other expenses may not be included.",
+    "calculating": "Calculating...",
+    "error": "Could not calculate profit.",
+    "outdated": "Inputs have changed — press calculate again for current results.",
+    "status": {
+      "calculated": "Calculated",
+      "conditional": "Conditional estimate",
+      "requires_input": "More information needed",
+      "incompatible": "Incompatible combination",
+      "unsupported": "Unsupported",
+      "invalid": "Invalid configuration"
+    },
+    "result": {
+      "title": "Financial Result",
+      "contribution": "Profit / transaction",
+      "margin": "Margin",
+      "normalValue": "Normal value",
+      "discount": "Discount",
+      "revenue": "Customer payment",
+      "savings": "Customer savings",
+      "breakEven": "Break-even price",
+      "minTarget": "Minimum target price"
+    },
+    "breakdown": {
+      "paidProducts": "Paid products",
+      "freeProducts": "Free products",
+      "additional": "Additional costs",
+      "total": "Total variable cost"
+    },
+    "volume": {
+      "cannotRecover": "Promotion profit is zero or negative — additional transactions cannot match the original profit.",
+      "requiredMessage": "Boss needs to sell at least {{required}} sets to match the profit of {{baseline}} sets at normal price.",
+      "additional": "additional sets",
+      "notPrediction": "This is a mathematical requirement, not a sales forecast."
+    },
+    "warnings": {
+      "priceAboveNormal": "Promo price exceeds the normal value.",
+      "belowCost": "Selling below cost.",
+      "zeroContribution": "Zero profit.",
+      "belowTargetMargin": "Margin below target.",
+      "unknownStock": "Stock quantity unknown.",
+      "insufficientStock": "Insufficient stock for this scenario.",
+      "unknownPromotion": "Unknown promotion.",
+      "duplicateDiscountOnFixedPrice": "Duplicate discount on a fixed price.",
+      "worstCaseLoss": "Worst-case cost exceeds the package price.",
+      "futureTrackingNote": "This promotion needs manual tracking — the app does not yet track redemption.",
+      "sampleExpenditureNote": "Samples are promotional expenditure, not sales.",
+      "tierSelectionRequired": "Select a package for an exact calculation.",
+      "additionalCostNote": "Additional costs included in the calculation."
+    },
+    "trace": {
+      "title": "Calculation Breakdown",
+      "toggle": "View calculation breakdown",
+      "stages": {
+        "scenario": "Transaction scenario established",
+        "price_override": "Promo price applied",
+        "quantity_pricing": "Quantity pricing applied",
+        "addon": "Add-on resolved",
+        "line_discount": "Line discount applied",
+        "order_discount": "Order discount applied",
+        "reward": "Reward resolved",
+        "fees": "Fees & additional costs applied",
+        "contribution": "Profit computed"
+      }
+    },
+    "check": {
+      "title": "Check Profit",
+      "description": "Exact calculation from your real products and prices.",
+      "backToBuilder": "Back to Build Promo",
+      "noDraftTitle": "No promotion configuration",
+      "noDraftDesc": "Build a promotion first in Build Promo to check profit here.",
+      "blockLabel": "Block {{index}}",
+      "productsInvolved": "Products involved",
+      "baselineLabel": "How many sets at normal price?",
+      "calculate": "Calculate Now",
+      "compareAction": "Compare Promotions"
+    },
+    "simulator": {
+      "eyebrow": "PROFIT SIMULATOR",
+      "title": "Profit Simulator",
+      "description": "Calculate profit before you set the promo price.",
+      "products": "Select Products",
+      "normalTotal": "Normal value",
+      "proposedPrice": "Proposed promo price (RM)",
+      "priceHint": "Selling price for one transaction set.",
+      "targetMargin": "Target margin (%)",
+      "calculate": "Calculate Profit",
+      "idleHint": "Pick products and enter a price to start calculating."
+    },
+    "compare": {
+      "eyebrow": "COMPARE PROMOS",
+      "title": "Compare Promos.",
+      "description": "Which one is more worthwhile for you, boss?",
+      "scenarioLabel": "Scenario {{index}}",
+      "bundlePrice": "Package price (RM)",
+      "addScenario": "Add Scenario",
+      "run": "Compare Now",
+      "duplicate": "Duplicate scenario",
+      "remove": "Remove scenario",
+      "copy": "(copy)",
+      "noDraftTitle": "No promotion configuration",
+      "differingContents": "Scenarios have different product contents — compare carefully.",
+      "chartTitle": "Cost vs Profit",
+      "cost": "Cost",
+      "contribution": "Profit",
+      "bestContribution": "Highest profit",
+      "bestMargin": "Highest margin",
+      "lowestPayment": "Lowest payment",
+      "mostSavings": "Biggest savings",
+      "meetsTarget": "Meets target",
+      "additionalTx": "Additional transactions",
+      "idleHint": "Set a price for each scenario and press Compare."
+    },
+    "localSimulation": {
+      "title": "Campaign simulation",
+      "hint": "Based on the transaction count you enter, not a demand forecast.",
+      "transactions": "Transactions",
+      "fixedCost": "Fixed campaign cost (RM)",
+      "calculate": "Calculate simulation",
+      "error": "Simulation input is invalid or cannot be calculated.",
+      "revenue": "Total revenue",
+      "cost": "Total variable cost",
+      "contribution": "Total contribution",
+      "afterCost": "After campaign cost",
+      "chooseOffer": "Choose an offer to calculate",
+      "selectOffer": "Select an offer",
+      "packaging": "Packaging (RM)",
+      "delivery": "Delivery (RM)",
+      "otherCost": "Other costs (RM)",
+      "productChanged": "Product information changed. Recalculate for current results.",
+      "chooseTier": "Choose package tier",
+      "selectTier": "Select a tier",
+      "acceptAddOn": "Customer accepts add-on {{id}}",
+      "confirmEligibility": "Customer eligibility for {{id}} confirmed"
+    },
+    "localErrors": {
+      "PRODUCT_NOT_FOUND": "A referenced product is missing. Check the draft.",
+      "PRODUCT_ARCHIVED": "A product is archived. Select an active product.",
+      "PRODUCT_DATA_INVALID": "Product data is damaged. Restore it before calculating.",
+      "PRODUCT_STORAGE_UNAVAILABLE": "Product storage is unavailable.",
+      "SELECT_ALTERNATIVE_OFFER": "Select one alternative offer.",
+      "SELECT_INDEPENDENT_OFFER": "Select one independent offer.",
+      "PROMOTION_NOT_FOUND": "Promotion type was not found.",
+      "SCENARIO_NOT_CALCULATED": "Scenario cannot yet be calculated."
+    }
+  },
+  "localWorkspace": {
+    "title": "My Business Workspace",
+    "profile": "Business profile",
+    "salesGoal": "Primary sales goal",
+    "optional": "Optional",
+    "productsPending": "Product information will be available after the local product migration.",
+    "migrationTitle": "This workspace feature is being migrated",
+    "migrationDescription": "This feature still relies on the previous server. It will return in the next migration step.",
+    "selectedTemplate": "Selected promotion: {{template}}",
+    "browsePromotions": "Browse promotion ideas",
+    "privacyNotice": "Merchant data in this local workspace is stored in this browser. It is not automatically synchronized between devices. Clearing site data may remove it. Google Login is not required; this workspace is not an authenticated cloud account. Future AI recommendations may send necessary inputs to the configured AI service.",
+    "storageError": "Browser storage could not be read or saved. Existing records were not overwritten."
+  },
+  "localSettings": {
+    "description": "Manage your local business profile and browser data.",
+    "languageHint": "Language is saved in this browser.",
+    "storageTitle": "Local storage",
+    "storageNotice": "Your business data is stored in this browser and does not sync between devices. Clearing site data can remove it.",
+    "productCount": "Saved products",
+    "workspaceId": "Workspace ID",
+    "persistence": "Storage status",
+    "backupTitle": "Backup and restore",
+    "backupNotice": "Export a JSON backup before clearing browser data. Import replaces this workspace and its products after confirmation.",
+    "export": "Export backup",
+    "import": "Import backup",
+    "exportFailed": "Could not export the local data.",
+    "invalidBackup": "This backup file is invalid or too large.",
+    "imported": "Backup restored.",
+    "importFailed": "Could not restore the backup. Existing records were preserved where possible.",
+    "confirmImport": "Replace local business data?",
+    "importWarning": "This will replace the current business profile and products. A recovery copy is kept in this browser when storage permits.",
+    "exportDate": "Export date",
+    "schemaVersion": "Backup version",
+    "aboutTitle": "About",
+    "status": {
+      "saved": "Saved locally",
+      "missing": "Not saved yet",
+      "invalid": "Stored data is invalid",
+      "unavailable": "Browser storage unavailable",
+      "write-failed": "Changes are not saved"
+    },
+    "missingDraftProducts": "The draft has {{count}} missing product references. Correct the selections after import."
+  },
+  "knowledgeReferences": {
+    "title": "Promotion Inspiration.",
+    "description": "Explore promotion examples and adapt them for your business.",
+    "search": "Search promotion examples",
+    "businessFilter": "Business category",
+    "promotionFilter": "Promotion type",
+    "allBusinesses": "All businesses",
+    "allPromotions": "All promotions",
+    "verifiedTitle": "Verified business references",
+    "noVerified": "No verified business references yet.",
+    "noVerifiedHint": "Public source review is still pending. The examples below are illustrative only.",
+    "exampleTitle": "Local illustrative examples",
+    "exampleNotice": "Original examples for inspiration. Check your real costs and terms before using them.",
+    "noExamples": "No matching examples.",
+    "illustrative": "Illustrative",
+    "usePromotion": "Use This Promotion",
+    "originalSource": "Original source",
+    "loadError": "Reference data could not be loaded."
+  },
+  "recommendations": {
+    "title": "Find Promotion Ideas.",
+    "description": "Find promotions suited to your products and business goals.",
+    "contextTitle": "Business & Goal",
+    "businessType": "Business type",
+    "salesGoal": "Sales goal",
+    "products": "Select products",
+    "targetMargin": "Minimum target margin (%) — optional",
+    "budget": "Promotion budget (RM) — optional",
+    "advanced": "Advanced settings",
+    "allowFree": "Allow free products",
+    "allowStack": "Allow promotion combinations",
+    "confirmPair": "I confirm the first two products suit a bundle",
+    "find": "Find Promotion Ideas",
+    "unknown": "Unknown",
+    "noProducts": "No active products yet.",
+    "addProduct": "Add product",
+    "productError": "Product data could not be read.",
+    "loadError": "Check inputs and local data, then try again.",
+    "transferError": "Could not transfer promotion. Check current products and draft.",
+    "startHint": "Select real products to see rule-based suggestions.",
+    "ruleBasedNotice": "Scores describe rule-based suitability, not sales probability. Psychology research is unverified.",
+    "bounded": "Search was bounded; results are not a global optimum.",
+    "emptyTitle": "No suitable suggestions yet.",
+    "emptyHint": "Check products, costs, stock and financial constraints. Safeguards are not relaxed automatically.",
+    "recommended": "Recommended",
+    "alternative": "Alternative",
+    "revenue": "Promotion price",
+    "contribution": "Contribution",
+    "margin": "Margin",
+    "score": "Suitability score {{score}} / 100 · data coverage {{coverage}}%",
+    "why": "Why does this fit?",
+    "unavailable": "Unavailable",
+    "evidenceNotice": "No verified psychology source or business case is available yet.",
+    "use": "Use This Promotion",
+    "excludedTitle": "Offers needing input or excluded",
+    "draftChoiceTitle": "Existing draft",
+    "draftChoiceHint": "Add this suggestion to your draft or start a new one. Your existing draft is not replaced without your choice.",
+    "addToDraft": "Add to draft",
+    "replaceDraft": "New draft",
+    "dimensions": {
+      "financial": "Financial",
+      "objective": "Sales goal",
+      "product": "Product",
+      "psychology": "Psychology evidence",
+      "business": "Business context",
+      "operational": "Operations",
+      "reference": "Business references"
+    },
+    "reasons": {
+      "complementarity_unconfirmed": "Product complementarity is unconfirmed.",
+      "below_cost": "Price is below cost.",
+      "minimum_contribution": "Contribution is below the minimum.",
+      "below_target_margin": "Margin is below target.",
+      "promotion_budget": "Exceeds promotion budget.",
+      "maximum_discount": "Exceeds discount limit.",
+      "free_products_disabled": "Free products are disabled.",
+      "stacking_disabled": "Promotion combinations are disabled.",
+      "insufficient_stock": "Insufficient stock.",
+      "unknown_stock": "Stock is unknown.",
+      "deferred_rewards_disabled": "Deferred rewards are disabled.",
+      "configuration_input_required": "More configuration is required.",
+      "requires_input": "More information is required.",
+      "conditional": "Further review is required.",
+      "unsupported_financial_configuration": "Financial model is unsupported.",
+      "promotion_budget_required": "A budget is required for a loss-making offer.",
+      "sales_volume_assumption_required": "Profit objective needs a sales-volume assumption before a discount can be assessed.",
+      "stock_information_required": "Stock information is required for inventory clearance.",
+      "promotion_quantity_limit_required": "A transaction limit is required to enforce the budget.",
+      "additional_cost": "Additional cost is included.",
+      "discount_exceeds_subtotal": "Discount exceeds the basket value.",
+      "duplicate_discount": "Overlapping discounts need review.",
+      "future_tracking_required": "Customer tracking is required.",
+      "price_above_normal": "Promotion price exceeds the normal price.",
+      "sample_expenditure": "Free samples are promotion expenditure.",
+      "tier_selection_required": "A package tier must be selected.",
+      "unknown_promotion": "Promotion type is unknown.",
+      "worst_case_loss": "The highest-cost scenario may lose money.",
+      "zero_contribution": "Transaction contribution is zero."
+    },
+    "chooseGoal": "Choose a sales goal",
+    "savings": "Customer savings",
+    "quantityLimit": "Promotion transaction limit — required when setting a budget",
+    "ruleTrace": "{{count}} provisional candidate rules matched."
+  },
+  "ai": {
+    "title": "AI Recommendations",
+    "disclosure": "If you generate AI recommendations, selected product names, costs, prices, business type, goal and constraints will be sent to the AI provider. Nothing is sent until you press the button below.",
+    "reviewNotice": "Review all promotion copy before use. The application, not AI, calculates financial results.",
+    "generate": "Generate AI Promotion", "cancel": "Cancel", "requesting": "Requesting AI recommendations…", "copy": "Copy text", "copyLabel": "Promotion copy", "caption": "Social media caption", "cta": "Call to action", "details": "Conditions and steps", "conditions": "Conditions", "steps": "Steps", "assumptions": "Assumptions", "psychology": "Consumer concepts", "references": "Business references", "warnings": "Warnings",
+    "usage": "Provider tokens: input {{input}}, output {{output}}",
+    "fallback": "AI is unavailable right now. Rule-based recommendations remain available.",
+    "errors": { "AI_DISABLED": "AI is not enabled. Rule-based recommendations remain available.", "AI_GUARD_NOT_READY": "AI is not ready for public use.", "AI_NOT_CONFIGURED": "AI is not configured.", "AI_RATE_LIMITED": "The AI usage limit has been reached. Try later.", "AI_TIMEOUT": "The AI request timed out.", "AI_INVALID_RESPONSE": "The AI response was invalid. Local recommendations remain available.", "AI_CANCELLED": "Request cancelled. A submitted provider request may still be charged." }
+  },
+  "promptPreview": {
+    "title": "Prompt Preview",
+    "description": "Local technical preview. No data is sent to AI.",
+    "generate": "Generate Full Prompt",
+    "copy": "Copy Full Prompt",
+    "download": "Download Prompt JSON",
+    "expand": "View Full Prompt",
+    "fullPrompt": "Generated Full Prompt",
+    "copied": "Prompt copied.",
+    "copyFailed": "Could not copy prompt.",
+    "staleOrInvalid": "Products or recommendations changed. Generate recommendations again.",
+    "estimateNotice": "Token estimate only; the ILMU model limit is unverified.",
+    "OPTIONAL_CONTEXT_REDUCED": "Optional context was shortened to fit the size limit.",
+    "summary": "Version {{version}} · {{products}} products · {{rules}} rules · {{psychology}} concepts · {{references}} references · {{candidates}} candidates · ~{{tokens}} tokens"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026.12-step10",
+  "records": [
+    {
+      "legacyId": "anchoring_effect",
+      "psychologyId": "PSY-001",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "zero_price_effect",
+      "psychologyId": "PSY-005",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "quantity_anchoring",
+      "psychologyId": "PSY-020",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "choice_and_autonomy",
+      "psychologyId": "PSY-025",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "mental_accounting",
+      "psychologyId": "PSY-014",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "time_limited_offers",
+      "psychologyId": "PSY-008",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "temporal_incentives",
+      "psychologyId": "PSY-008",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "genuine_scarcity",
+      "psychologyId": "PSY-007",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "group_consumption_context",
+      "psychologyId": "PSY-040",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "price_sensitivity",
+      "psychologyId": "PSY-039",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "goal_gradient_effect",
+      "psychologyId": "PSY-029",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "trial_incentives",
+      "psychologyId": "PSY-028",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "future_purchase_incentives",
+      "psychologyId": "PSY-030",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "social_influence",
+      "psychologyId": "PSY-009",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "curiosity_and_uncertainty",
+      "psychologyId": "PSY-032",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "perceived_risk_reduction",
+      "psychologyId": "PSY-027",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "product_trial_and_reciprocity",
+      "psychologyId": "PSY-028",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "relative_value",
+      "psychologyId": "PSY-015",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "complementarity",
+      "psychologyId": "PSY-026",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "contextual_relevance",
+      "psychologyId": "PSY-036",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "social_consumption",
+      "psychologyId": "PSY-040",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "spending_thresholds",
+      "psychologyId": "PSY-020",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "scarcity_effect",
+      "psychologyId": "PSY-007",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "decision_simplicity",
+      "psychologyId": "PSY-024",
+      "mappingStatus": "pending_review"
+    },
+    {
+      "legacyId": "compromise_effect",
+      "psychologyId": "PSY-016",
+      "mappingStatus": "pending_review"
+    }
+  ]
+}
