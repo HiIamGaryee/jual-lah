@@ -21,7 +21,7 @@ describe('local JSON backup', () => {
     products.createProduct(product);
     const backup = createBackup();
     expect(backup).toMatchObject({ format: 'jual-lah-backup', schemaVersion: 1, products: [{ name: 'Kuih' }] });
-    expect(Object.keys(backup)).toEqual(['format', 'schemaVersion', 'exportedAt', 'workspace', 'products', 'preferences', 'draft']);
+    expect(Object.keys(backup)).toEqual(['format', 'schemaVersion', 'exportedAt', 'workspace', 'products', 'preferences', 'draft', 'savedPromotions', 'posterPreferences']);
     expect(parseBackup(JSON.stringify(backup))).toEqual(backup);
   });
 

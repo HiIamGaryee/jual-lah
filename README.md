@@ -4,6 +4,8 @@ Run `npm run dev` for the frontend only, or `npm run build` for the shared packa
 
 Step 12A generates a local Full Prompt and validates the AI response contract. The collapsed Prompt Preview on `/app/recommendations` can copy or download the request without contacting an AI provider. See [AI prompt engine](docs/AI-PROMPT-ENGINE.md).
 
+Step 13 adds local Saved Promotions (`/app/saved`) and a Poster Maker (`/app/poster`) with eight templates, six export sizes and on-device PNG/JPG export. Posters never show internal costs or margins, and photos stay in the browser (IndexedDB). See [Saved promotions](docs/SAVED-PROMOTIONS.md) and [Poster Maker](docs/POSTER-MAKER.md).
+
 Step 12B adds an optional Vercel `/api/recommend` function and AI result panel. Public AI is disabled by default until provider compatibility, credentials, budget, and enforceable platform abuse controls are verified. Local recommendations work without it. See [ILMU integration](docs/ILMU-AI-INTEGRATION.md).
 
 The local workspace supports product CRUD, dashboard summaries, settings, a 30-type promotion library, a draft builder, deterministic profit evaluation, simulation, and comparison. Browser storage holds merchant products and drafts; static promotion knowledge comes from `shared/promotions.json`, generated into `client/public/data/promotions.json`. JSON backup includes the current draft when present. Clearing site data can remove merchant records.

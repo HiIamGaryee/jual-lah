@@ -58,11 +58,11 @@ login and Atlas verification are pending real credentials.
 
 Authenticated homepage at `/app`: welcome header (real name + optional
 business name), orange hero CTA to the builder (honest pending state until
-Step 08), summary cards with truthful module-pending states (products →
-Step 06, saved promotions → Step 13 — never fake zeros), four sales-objective
+Step 08), summary cards with real local counts (products, non-archived saved
+promotions; unreadable storage shows an error, never a fake zero), four sales-objective
 quick actions that navigate to `/app/recommendations?goal=<validated id>`,
 promotion-ideas preview carousel (shared dataset with the public landing),
-product/saved previews with pending states, and a dismissible help card
+product/saved previews from real local records, and a dismissible help card
 (persisted locally, non-sensitive).
 
 `/app/onboarding`: single-page, skippable business setup (name + 10 validated
@@ -83,7 +83,7 @@ are never displayed as a zero count), and dialogs: Add/Edit (shared form with
 a live navy profit-preview panel recalculating client-side as prices change),
 Detail (localized dates/currency, no raw IDs) and a two-step destructive
 delete confirmation. The dashboard now shows the real active product count
-and up to four recent products; saved-promotion summary stays pending (Step 13).
+and up to four recent products; the saved-promotion count is real since Step 13.
 
 Model: `products` collection — owner `userId`, stable category/unit ids,
 `costPriceSen`/`sellingPriceSen` (integer sen), optional informational
@@ -206,3 +206,7 @@ Migration 01 provides a local workspace and static promotion JSON. Migration 02 
 ## Step 11 local recommendations
 
 `/app/recommendations` uses the local product repository, validated static knowledge, and `@jual-lah/shared/intelligence` to produce bounded deterministic candidates. Current executable generation covers P01, P02, P05, P06, P07 and validated P01+P07 combinations. Other canonical types are shown as requiring input or conditional rather than presented as calculated. Hard financial constraints apply before heuristic suitability scoring; provisional psychology gets no verified-evidence points. Candidate transfer rechecks current product data and protects existing drafts. The optional AI action calls `/api/recommend` only after an explicit click; local recommendations never require it. See `docs/INTELLIGENCE-ENGINE.md` and `docs/ILMU-AI-INTEGRATION.md`.
+
+## Saved promotions and Poster Maker (Step 13)
+
+`/app/saved` lists locally saved promotions (draft, ready, archived) with search, status/type filters, sorting and actions: view, edit, duplicate, recalculate, create poster, archive/restore and delete. Each record keeps a dated, historical financial snapshot. Product cost or price changes mark it outdated, and deleted or archived products mark it for review. `/app/poster` renders eight original templates in six export sizes with native Canvas, using the same layout plan for preview and PNG/JPG export. Optional merchant photos are stored in IndexedDB. Internal costs, contribution and margins never reach the poster. See [SAVED-PROMOTIONS.md](SAVED-PROMOTIONS.md) and [POSTER-MAKER.md](POSTER-MAKER.md).
