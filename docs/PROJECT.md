@@ -210,3 +210,7 @@ Migration 01 provides a local workspace and static promotion JSON. Migration 02 
 ## Saved promotions and Poster Maker (Step 13)
 
 `/app/saved` lists locally saved promotions (draft, ready, archived) with search, status/type filters, sorting and actions: view, edit, duplicate, recalculate, create poster, archive/restore and delete. Each record keeps a dated, historical financial snapshot. Product cost or price changes mark it outdated, and deleted or archived products mark it for review. `/app/poster` renders eight original templates in six export sizes with native Canvas, using the same layout plan for preview and PNG/JPG export. Optional merchant photos are stored in IndexedDB. Internal costs, contribution and margins never reach the poster. See [SAVED-PROMOTIONS.md](SAVED-PROMOTIONS.md) and [POSTER-MAKER.md](POSTER-MAKER.md).
+
+## Final QA (Step 15)
+
+See `docs/FINAL-QA-REPORT.md` for the feature inventory, findings, and evidence levels. Knowledge URLs must be http(s). Motion respects `prefers-reduced-motion` via `MotionConfig`. Browser and device verification remain pending.

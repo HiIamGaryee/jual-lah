@@ -74,3 +74,7 @@ The active recommendation route loads actual local products and static knowledge
 ## Step 13 — saved promotions and posters
 
 Saved promotions use the reserved key `jual-lah:saved-promotions:v1` through the existing `readVersioned`/`writeVersioned` envelope. Poster preferences and the manual poster draft use `jual-lah:poster-preferences:v1`. Poster photos are IndexedDB blobs (`jual-lah-poster-assets` → `assets`), and LocalStorage keeps only their IDs. The builder origin (rule-based or AI source and accepted copy) is session-scoped (`jual-lah:builder-origin:v1`). Backups gained optional `savedPromotions` and `posterPreferences` sections while staying at schema version 1. Older backups import unchanged and leave existing saved promotions in place. Photo files are not part of JSON backups. No Express, MongoDB, cloud storage or AI request is involved. The reserved-route placeholder page was removed now that both routes are implemented. Verification: automated tests only; real image export and runtime viewport checks are pending.
+
+## Step 15 — final QA
+
+Verification by terminal only: shared/client typecheck and lint passed, 244/244 client tests passed (25 files), `npm run build:client` passed. The main chunk is now 857.56 kB (gzip 272.17 kB), down from 899.84 kB. No secrets were found in `client/dist`. Storage keys and backup schema are unchanged. Browser, viewport and real image export remain NOT VERIFIED. Details: `FINAL-QA-REPORT.md`.
