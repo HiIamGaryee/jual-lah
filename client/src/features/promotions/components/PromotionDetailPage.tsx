@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { InvalidRouteRedirect } from '@/pages/errors/route-recovery';
+import { useNavigate, useParams } from 'react-router-dom';
 import { m as motion } from 'motion/react';
-import { ArrowLeft, ArrowRight, ChevronDown, ChevronUp, Info, ShieldAlert } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronDown, ChevronUp, ShieldAlert } from 'lucide-react';
 import { usePromotionLibrary } from '../hooks/usePromotionLibrary';
 import { relatedPromotions } from '../utils/promotion-filters';
 import { PromotionIdeaCard } from './PromotionIdeaCard';
@@ -28,7 +29,6 @@ import { knowledgeService } from '@/features/knowledge/services/knowledge.servic
 export default function PromotionDetailPage(): JSX.Element {
   const { t } = useTranslation('common');
   const { slug } = useParams<{ slug: string }>();
-  const navigate = useNavigate();
   const locale = useUiStore((state) => state.locale);
   const { data, status, retry } = usePromotionLibrary();
   const [psychologyOpen, setPsychologyOpen] = useState(false);
@@ -67,25 +67,7 @@ export default function PromotionDetailPage(): JSX.Element {
   }
 
   if (!promotion) {
-    // Invalid slug — honest not-found state, no redirect elsewhere.
-    return (
-      <div className="flex flex-col gap-4">
-        <Button variant="outline" size="sm" onClick={() => navigate('/app/promotions')} className="w-fit">
-          <ArrowLeft aria-hidden />
-          {t('promotions.detail.backToLibrary')}
-        </Button>
-        <Card variant="cream-light" padding="lg" className="items-center py-10 text-center">
-          <span className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-brand-cream">
-            <Info className="size-7 text-brand-navy" aria-hidden />
-          </span>
-          <h1 className="text-card-heading">{t('promotions.detail.notFoundTitle')}</h1>
-          <p className="mt-1 text-small-text text-muted-foreground">{t('promotions.detail.notFoundDesc')}</p>
-          <Button asChild variant="primary" size="lg" className="mt-4">
-            <Link to="/app/promotions">{t('promotions.detail.backToLibrary')}</Link>
-          </Button>
-        </Card>
-      </div>
-    );
+    return <InvalidRouteRedirect kind="promotion" />;
   }
 
   return <PromotionDetail promotion={promotion} locale={locale} onTogglePsychology={() => setPsychologyOpen((o) => !o)} psychologyOpen={psychologyOpen} allPromotions={data?.promotions ?? []} knowledge={knowledge} />;

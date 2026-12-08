@@ -3,6 +3,20 @@ import '@/config/i18n';
 import { AppRouter } from '@/router';
 import { Toaster } from 'sonner';
 import { LazyMotion, MotionConfig, domAnimation } from 'motion/react';
+import { useEffect, useState } from 'react';
+
+function ResponsiveToaster(): JSX.Element {
+  const [mobile, setMobile] = useState(() => typeof window !== 'undefined' && window.innerWidth < 640);
+  useEffect(() => {
+    const media = window.matchMedia?.('(max-width: 639px)');
+    if (!media) return;
+    const update = () => setMobile(media.matches);
+    update();
+    media.addEventListener('change', update);
+    return () => media.removeEventListener('change', update);
+  }, []);
+  return <Toaster position={mobile ? 'top-center' : 'bottom-right'} richColors />;
+}
 
 /**
  * Application root: i18n bootstrap, global routing and the Sonner toaster
@@ -15,7 +29,7 @@ export default function App(): JSX.Element {
     <LazyMotion features={domAnimation} strict>
       <MotionConfig reducedMotion="user">
         <AppRouter />
-        <Toaster position="top-center" richColors />
+        <ResponsiveToaster />
       </MotionConfig>
     </LazyMotion>
   );

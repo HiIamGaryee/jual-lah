@@ -3,6 +3,7 @@ import { MemberSidebar } from '@/components/navigation/member-sidebar';
 import { MobileBottomNavigation } from '@/components/navigation/mobile-bottom-navigation';
 import { useWorkspaceStore } from '@/stores/workspace.store';
 import { useTranslation } from 'react-i18next';
+import { OnboardingDialog } from '@/components/onboarding/OnboardingDialog';
 
 /**
  * Member workspace layout.
@@ -32,6 +33,7 @@ export function MemberLayout(): JSX.Element {
         </div>
       </main>
       <MobileBottomNavigation />
+      <OnboardingDialog />
     </div>
   );
 }

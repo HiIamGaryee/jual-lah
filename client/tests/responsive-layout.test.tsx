@@ -5,9 +5,11 @@ import { render, screen } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { MemberLayout } from '../src/layouts/member-layout';
 import { Carousel } from '../src/components/layout/carousel';
+import { useWorkspaceStore } from '../src/stores/workspace.store';
 
 describe('member layout width boundaries', () => {
   it('keeps the sidebar outside a constrained, independently scrolling main pane', () => {
+    useWorkspaceStore.setState((state) => ({ workspace: { ...state.workspace, onboardingStatus: 'completed' } }));
     render(<MemoryRouter initialEntries={['/app']}><Routes>
       <Route path="/app" element={<MemberLayout />}><Route index element={<div>Workspace content</div>} /></Route>
     </Routes></MemoryRouter>);
@@ -17,6 +19,12 @@ describe('member layout width boundaries', () => {
     expect(main).toHaveClass('min-w-0', 'flex-1', 'overflow-y-auto');
     expect(sidebar).toHaveClass('shrink-0', 'lg:w-[248px]');
     expect(main).toContainElement(screen.getByText('Workspace content'));
+  });
+
+  it('sizes the onboarding dialog inside the viewport with a scrolling body', () => {
+    const source = readFileSync(resolve(__dirname, '../src/components/onboarding/OnboardingDialog.tsx'), 'utf8');
+    ['w-[calc(100%-32px)]', 'max-h-[calc(100dvh-32px)]', 'sm:max-w-[640px]', 'sm:max-h-[90dvh]', 'min-h-0 flex-1', 'overflow-y-auto overflow-x-hidden', 'backdrop-blur-[4px]', 'minmax(0,1fr)']
+      .map((token) => expect(source).toContain(token));
   });
 
   it('contains horizontal carousel scrolling inside its own track', () => {

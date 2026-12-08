@@ -59,6 +59,12 @@
   "errors": {
     "notFoundTitle": "页面未找到",
     "notFoundBody": "您访问的页面不存在或已被移动。",
+    "invalidPageTitle": "无效页面",
+    "invalidPageBody": "您访问的页面不存在，已自动返回首页。",
+    "promotionNotFoundTitle": "未找到促销",
+    "promotionNotFoundBody": "您访问的促销不存在，已自动返回首页。",
+    "unexpectedTitle": "发生了错误。",
+    "unexpectedBody": "此页面无法加载。您保存的商家数据未被主动删除。",
     "backHome": "返回首页"
   },
   "member": {

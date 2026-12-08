@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { render, screen, cleanup, fireEvent, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
-import OnboardingPage from '@/pages/member/OnboardingPage';
+import { OnboardingDialog } from '@/components/onboarding/OnboardingDialog';
 import SettingsPage from '@/pages/member/SettingsPage';
 import { useAuthStore } from '@/features/auth/stores/auth.store';
 import { useUiStore } from '@/stores/ui.store';
@@ -49,7 +49,7 @@ function withAuth(user: AuthUser, token = 'tok'): void {
   useAuthStore.setState({ user, accessToken: token, status: 'authenticated', error: null });
 }
 
-describe('OnboardingPage', () => {
+describe('OnboardingDialog', () => {
   beforeEach(() => {
     vi.clearAllMocks();
     localStorage.clear();
@@ -63,9 +63,7 @@ describe('OnboardingPage', () => {
 
   it('renders the heading, subtitle and category grid', () => {
     render(
-      <MemoryRouter>
-        <OnboardingPage />
-      </MemoryRouter>,
+      <OnboardingDialog />,
     );
     expect(screen.getByText('Kenali bisnes boss.')).toBeInTheDocument();
     expect(screen.getByText(/cadangkan promo yang lebih sesuai/i)).toBeInTheDocument();
@@ -75,8 +73,8 @@ describe('OnboardingPage', () => {
     expect(screen.getByRole('combobox', { name: 'Matlamat jualan utama' })).toBeInTheDocument();
     expect(document.querySelector('select')).toBeNull();
     const food = screen.getByRole('button', { name: 'Makanan' });
-    expect(food).toHaveClass('h-[108px]', 'min-w-0', 'border-[1.5px]');
-    expect(food.parentElement).toHaveClass('grid-cols-2', 'min-[360px]:grid-cols-3', 'gap-3');
+    expect(food).toHaveClass('min-h-[88px]', 'min-w-0', 'p-3', 'rounded-2xl', 'text-[13px]');
+    expect(food.parentElement).toHaveClass('grid-cols-[repeat(2,minmax(0,1fr))]', 'min-[440px]:grid-cols-[repeat(3,minmax(0,1fr))]', 'gap-2.5');
     for (const icon of ['utensils', 'cup-soda', 'cake-slice', 'shirt', 'gem', 'shopping-basket', 'sparkles', 'scissors', 'briefcase-business', 'store']) {
       expect(document.querySelector(`.lucide-${icon}`)).toBeInTheDocument();
     }
@@ -84,7 +82,7 @@ describe('OnboardingPage', () => {
   });
 
   it('persists completion with business name and category', async () => {
-    render(<MemoryRouter><OnboardingPage /></MemoryRouter>);
+    render(<OnboardingDialog />);
     fireEvent.change(screen.getByLabelText('Nama Bisnes'), { target: { value: 'Gerai Kak Siti' } });
     fireEvent.click(screen.getByRole('button', { name: 'Makanan' }));
     fireEvent.click(screen.getByRole('button', { name: 'Simpan' }));
@@ -96,7 +94,7 @@ describe('OnboardingPage', () => {
   });
 
   it('persists skipped onboarding without an API call', async () => {
-    render(<MemoryRouter><OnboardingPage /></MemoryRouter>);
+    render(<OnboardingDialog />);
     fireEvent.click(screen.getByRole('button', { name: 'Langkau' }));
     await waitFor(() => expect(useWorkspaceStore.getState().workspace.onboardingStatus).toBe('skipped'));
     expect(completeOnboarding).not.toHaveBeenCalled();
@@ -105,9 +103,7 @@ describe('OnboardingPage', () => {
 
   it('toggles category selection off when re-selected', () => {
     render(
-      <MemoryRouter>
-        <OnboardingPage />
-      </MemoryRouter>,
+      <OnboardingDialog />,
     );
     const food = screen.getByRole('button', { name: 'Makanan' });
     fireEvent.click(food);
@@ -118,7 +114,7 @@ describe('OnboardingPage', () => {
   });
 
   it('keeps all six goals in the Radix menu and saves the selected identifier', async () => {
-    render(<MemoryRouter><OnboardingPage /></MemoryRouter>);
+    render(<OnboardingDialog />);
     fireEvent.click(screen.getByRole('combobox', { name: 'Matlamat jualan utama' }));
     expect(await screen.findAllByRole('option')).toHaveLength(7);
     fireEvent.click(screen.getByRole('option', { name: 'Tambah Nilai Pembelian' }));
@@ -155,6 +151,7 @@ describe('SettingsPage local workspace', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Simpan' }));
     await waitFor(() => expect(useWorkspaceStore.getState().workspace.displayName).toBe('Siti Baru'));
     expect(localStorage.getItem(STORAGE_KEYS.workspace)).toContain('Siti Baru');
+    expect(useWorkspaceStore.getState().workspace.onboardingStatus).toBe('completed');
     expect(updateProfile).not.toHaveBeenCalled();
     cleanup();
   });

@@ -59,6 +59,12 @@
   "errors": {
     "notFoundTitle": "Halaman tidak dijumpai",
     "notFoundBody": "Halaman yang anda cari tidak wujud atau telah dipindahkan.",
+    "invalidPageTitle": "Halaman Tidak Sah",
+    "invalidPageBody": "Halaman yang diminta tidak wujud. Anda telah dialihkan ke laman utama.",
+    "promotionNotFoundTitle": "Promo Tidak Dijumpai",
+    "promotionNotFoundBody": "Promo yang diminta tidak wujud. Anda telah dialihkan ke laman utama.",
+    "unexpectedTitle": "Sesuatu telah berlaku.",
+    "unexpectedBody": "Halaman ini tidak dapat dimuatkan. Data bisnes tersimpan tidak dipadam dengan sengaja.",
     "backHome": "Kembali ke Utama"
   },
   "member": {

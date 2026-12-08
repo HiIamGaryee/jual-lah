@@ -275,18 +275,18 @@ describe('PromotionDetailPage', () => {
     cleanup();
   });
 
-  it('shows a not-found state for an invalid slug (no redirect)', async () => {
+  it('redirects an invalid promotion slug to the homepage', async () => {
     render(
       <MemoryRouter initialEntries={['/app/promotions/not-a-real-slug']}>
         <Routes>
+          <Route path="/" element={<span>Public homepage</span>} />
           <Route path="/app/promotions/:slug" element={<PromotionDetailPage />} />
         </Routes>
       </MemoryRouter>,
     );
     await waitFor(() => {
-      expect(screen.getByText('Promo tidak dijumpai')).toBeInTheDocument();
+      expect(screen.getByText('Public homepage')).toBeInTheDocument();
     });
-    expect(screen.getByText(/pautan promo ini tidak sah/i)).toBeInTheDocument();
     cleanup();
   });
 
